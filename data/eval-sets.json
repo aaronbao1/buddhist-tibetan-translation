@@ -1,0 +1,90 @@
+{
+ "registry": "tibetan-eval-sets",
+ "registry_version": 1,
+ "updated": "2026-12-01",
+ "language": "bo",
+ "description": "Master machine-readable registry of work-disjoint Classical Tibetan translation & evaluation datasets.",
+ "datasets": [
+  {
+   "id": "mitra-bo-wd",
+   "title": "Work-disjoint MITRA-parallel Tibetan-English benchmark (4 collections x 16 test)",
+   "path": "data/processed/mitra-bo-wd.json",
+   "manifest": "data/manifests/mitra-bo-wd-splits.json",
+   "role": "reference-backed evaluation (test=64; dev=40, val=24, pool=rest)",
+   "counts": {
+    "test": 64,
+    "dev": 40,
+    "val": 24,
+    "pool": 225
+   }
+  },
+  {
+   "id": "bo-eval-val-v1",
+   "title": "Tibetan judge validation pool (strictly from mitra-bo dev+val ONLY)",
+   "path": "data/processed/bo-eval-val-v1.json",
+   "manifest": "data/manifests/bo-eval-val-v1-splits.json",
+   "role": "zero-circularity judge validation (T-EvalVal: perturbations, T-Traps, natural pairs)",
+   "counts": {
+    "total": 64,
+    "dev": 40,
+    "val": 24
+   }
+  },
+  {
+   "id": "bo-gen-v1",
+   "title": "General unseen canonical Derge Kangyur/Tengyur benchmark (8 strata x 12, not_found)",
+   "path": "data/processed/bo-gen-v1.json",
+   "manifest": "data/manifests/bo-gen-v1-splits.json",
+   "role": "sealed general unseen canonical translation evaluation (includes core64 stratified flag)",
+   "counts": {
+    "total": 96,
+    "core64": 64
+   }
+  },
+  {
+   "id": "bo-hard-v1",
+   "title": "Hard 6-stratum unseen canonical Tibetan benchmark (H1-H6 x 10, not_found)",
+   "path": "data/processed/bo-hard-v1.json",
+   "manifest": "data/manifests/bo-hard-v1-splits.json",
+   "role": "high-headroom discrimination benchmark across archaic, debate, apparatus, tantra, verse, and root+commentary regimes",
+   "counts": {
+    "total": 60,
+    "strata": 6
+   }
+  },
+  {
+   "id": "v42-doc-showcase",
+   "title": "Complete short unseen Derge Tengyur works with Pedurma Durchen footnotes",
+   "path": "data/processed/v42_doc_showcase/manifest.json",
+   "role": "end-to-end Arm B v4.2 bilingual .docx + ledger + work-file deliverable test",
+   "docs": [
+    {
+     "toh_id": "D1149",
+     "file": "data/processed/v42_doc_showcase/D1149.json",
+     "sha256": "3b4f93c9d2e086eb525e46589e518394bfb67af2a7799f493d97301634a4a42d",
+     "stratum": "B09-stotra-jataka-epistle",
+     "title_bo": "གཎྜཱིའི་བསྟོད་པ་ཚིགས་སུ་བཅད་པ",
+     "chunk_count": 16,
+     "syllables": 2429,
+     "pedurma_notes_attached": 48
+    },
+    {
+     "toh_id": "D1155",
+     "file": "data/processed/v42_doc_showcase/D1155.json",
+     "sha256": "40121636c0de9224247babc89465008886cb776b7079103dda9b3fa2b26ca91d",
+     "stratum": "B09-stotra-jataka-epistle",
+     "title_bo": "ཡོན་ཏན་མཐའ་ཡས་པར་བསྟོད་པ",
+     "chunk_count": 21,
+     "syllables": 3144,
+     "pedurma_notes_attached": 63
+    }
+   ]
+  },
+  {
+   "id": "lexicon-bo-sqlite",
+   "title": "Offline Tibetan Buddhist philological lexicon (12 dictionaries, 238k entries, 49 false friends)",
+   "path": "data/processed/lexicon_bo/lexicon.sqlite",
+   "role": "offline zero-LLM-call evidence arming for J2 evidence-armed-judge"
+  }
+ ]
+}

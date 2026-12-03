@@ -1,0 +1,1177 @@
+{
+ "bo-gen-v1": {
+  "seed": 20261202,
+  "dataset_file": "data/processed/bo-gen-v1.json",
+  "dataset_sha256": "f8c9afa44fa27c6cc838bcd99de25313c4ade2cad9a6bcd3859528c8e00a1da2",
+  "counts": {
+   "total": 96,
+   "core64": 64,
+   "distinct_unseen_works": 96,
+   "not_found": 96,
+   "by_stratum": {
+    "B01-vinaya": 12,
+    "B02-prajnaparamita": 12,
+    "B03-mahayana-sutra": 12,
+    "B04-tantra-dharani": 12,
+    "B05-madhyamaka": 12,
+    "B06-yogacara-cittamatra": 12,
+    "B07-abhidharma": 12,
+    "B08-pramana-sutra-comm": 12
+   }
+  },
+  "items": [
+   {
+    "id": "bo_gen:B01:D4109:f177b.7",
+    "stratum": "B01-vinaya",
+    "work": "D4109",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4109_f177b.7",
+     "D4109_f178a.2"
+    ],
+    "src_sha256": "32bca642fbe8d651"
+   },
+   {
+    "id": "bo_gen:B01:D4110:f210a.3",
+    "stratum": "B01-vinaya",
+    "work": "D4110",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4110_f210a.3",
+     "D4110_f210a.5"
+    ],
+    "src_sha256": "6fb812e3841124e0"
+   },
+   {
+    "id": "bo_gen:B01:D4125:f131b.5",
+    "stratum": "B01-vinaya",
+    "work": "D4125",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4125_f131b.5",
+     "D4125_f131b.7"
+    ],
+    "src_sha256": "72a01150cd884fe5"
+   },
+   {
+    "id": "bo_gen:B01:D4128:f12a.3",
+    "stratum": "B01-vinaya",
+    "work": "D4128",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4128_f12a.3",
+     "D4128_f12a.5"
+    ],
+    "src_sha256": "d8602d5cbf391e86"
+   },
+   {
+    "id": "bo_gen:B01:D4130:f50b.7",
+    "stratum": "B01-vinaya",
+    "work": "D4130",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4130_f50b.7",
+     "D4130_f51a.1"
+    ],
+    "src_sha256": "e1762930f34d05e0"
+   },
+   {
+    "id": "bo_gen:B01:D4132:f64b.2",
+    "stratum": "B01-vinaya",
+    "work": "D4132",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4132_f64b.2",
+     "D4132_f64b.4"
+    ],
+    "src_sha256": "70dd81bd112caa30"
+   },
+   {
+    "id": "bo_gen:B01:D4138:f144b.7",
+    "stratum": "B01-vinaya",
+    "work": "D4138",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4138_f144b.7",
+     "D4138_f145a.2"
+    ],
+    "src_sha256": "d148ef85722860ca"
+   },
+   {
+    "id": "bo_gen:B01:D4139:f153a.4",
+    "stratum": "B01-vinaya",
+    "work": "D4139",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4139_f153a.4",
+     "D4139_f153a.5"
+    ],
+    "src_sha256": "b094facbfbd312d8"
+   },
+   {
+    "id": "bo_gen:B01:D4143:f168b.6",
+    "stratum": "B01-vinaya",
+    "work": "D4143",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4143_f168b.6",
+     "D4143_f168b.7"
+    ],
+    "src_sha256": "13686be92428851d"
+   },
+   {
+    "id": "bo_gen:B01:D4144:f180a.3",
+    "stratum": "B01-vinaya",
+    "work": "D4144",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4144_f180a.3",
+     "D4144_f180a.6"
+    ],
+    "src_sha256": "1f3b3612ee7a79b5"
+   },
+   {
+    "id": "bo_gen:B01:D4147:f248a.6",
+    "stratum": "B01-vinaya",
+    "work": "D4147",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4147_f248a.6",
+     "D4147_f248b.1"
+    ],
+    "src_sha256": "3efdcf626a278603"
+   },
+   {
+    "id": "bo_gen:B01:D4149:f254a.3",
+    "stratum": "B01-vinaya",
+    "work": "D4149",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4149_f254a.3",
+     "D4149_f254a.5"
+    ],
+    "src_sha256": "05b909df03966a80"
+   },
+   {
+    "id": "bo_gen:B02:D13:f15b.4",
+    "stratum": "B02-prajnaparamita",
+    "work": "D13",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D13_f15b.4",
+     "D13_f15b.6"
+    ],
+    "src_sha256": "920d3d532a0f9b51"
+   },
+   {
+    "id": "bo_gen:B02:D14:f61b.1",
+    "stratum": "B02-prajnaparamita",
+    "work": "D14",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D14_f61b.1",
+     "D14_f61b.3"
+    ],
+    "src_sha256": "6f377fef11b6c350"
+   },
+   {
+    "id": "bo_gen:B02:D15:f106b.7",
+    "stratum": "B02-prajnaparamita",
+    "work": "D15",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D15_f106b.7",
+     "D15_f107a.2"
+    ],
+    "src_sha256": "201df83b7302dd96"
+   },
+   {
+    "id": "bo_gen:B02:D16:f127a.5",
+    "stratum": "B02-prajnaparamita",
+    "work": "D16",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D16_f127a.5",
+     "D16_f127a.7"
+    ],
+    "src_sha256": "6160397211e9bac8"
+   },
+   {
+    "id": "bo_gen:B02:D17:f138a.6",
+    "stratum": "B02-prajnaparamita",
+    "work": "D17",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D17_f138a.6",
+     "D17_f138b.2"
+    ],
+    "src_sha256": "c0f8c818d5e46a44"
+   },
+   {
+    "id": "bo_gen:B02:D32:f204a.5",
+    "stratum": "B02-prajnaparamita",
+    "work": "D32",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D32_f204a.5",
+     "D32_f204b.1"
+    ],
+    "src_sha256": "da097fdef7c7ee33"
+   },
+   {
+    "id": "bo_gen:B02:D33:f258a.6",
+    "stratum": "B02-prajnaparamita",
+    "work": "D33",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D33_f258a.6",
+     "D33_f258b.1"
+    ],
+    "src_sha256": "3e027977404a31ce"
+   },
+   {
+    "id": "bo_gen:B02:D35:f267a.4",
+    "stratum": "B02-prajnaparamita",
+    "work": "D35",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D35_f267a.4",
+     "D35_f267a.6"
+    ],
+    "src_sha256": "941a660024c043c6"
+   },
+   {
+    "id": "bo_gen:B02:D3792:f67a.2",
+    "stratum": "B02-prajnaparamita",
+    "work": "D3792",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3792_f67a.2",
+     "D3792_f67a.5"
+    ],
+    "src_sha256": "ead9a4d27608f75e"
+   },
+   {
+    "id": "bo_gen:B02:D3793:f128a.7",
+    "stratum": "B02-prajnaparamita",
+    "work": "D3793",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3793_f128a.7",
+     "D3793_f128b.3"
+    ],
+    "src_sha256": "3ee816af662acc4f"
+   },
+   {
+    "id": "bo_gen:B02:D3795:f262a.1",
+    "stratum": "B02-prajnaparamita",
+    "work": "D3795",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3795_f262a.1",
+     "D3795_f262a.4"
+    ],
+    "src_sha256": "a68ce716162684da"
+   },
+   {
+    "id": "bo_gen:B02:D39:f279b.3",
+    "stratum": "B02-prajnaparamita",
+    "work": "D39",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D39_f279b.3",
+     "D39_f279b.5"
+    ],
+    "src_sha256": "6f41b4292449ad0c"
+   },
+   {
+    "id": "bo_gen:B03:D187:f178b.1",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D187",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D187_f178b.1",
+     "D187_f178b.3"
+    ],
+    "src_sha256": "3bdefbdef447578f"
+   },
+   {
+    "id": "bo_gen:B03:D204:f86a.5",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D204",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D204_f86a.5",
+     "D204_f86a.7"
+    ],
+    "src_sha256": "1671ec7816722453"
+   },
+   {
+    "id": "bo_gen:B03:D243:f8b.1",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D243",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D243_f8b.1",
+     "D243_f8b.3"
+    ],
+    "src_sha256": "74be1e057154ced9"
+   },
+   {
+    "id": "bo_gen:B03:D272:f25b.3",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D272",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D272_f25b.3",
+     "D272_f25b.4"
+    ],
+    "src_sha256": "e05a3e4617d1b432"
+   },
+   {
+    "id": "bo_gen:B03:D274:f33b.5",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D274",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D274_f33b.5",
+     "D274_f34a.1"
+    ],
+    "src_sha256": "eaf0c54d049875d0"
+   },
+   {
+    "id": "bo_gen:B03:D304:f129b.3",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D304",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D304_f129b.3",
+     "D304_f129b.5"
+    ],
+    "src_sha256": "9ec6fa938b98fe97"
+   },
+   {
+    "id": "bo_gen:B03:D351:f61b.3",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D351",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D351_f61b.3",
+     "D351_f61b.5"
+    ],
+    "src_sha256": "41b4ab85c114abbb"
+   },
+   {
+    "id": "bo_gen:B03:D356:f218a.6",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D356",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D356_f218a.6",
+     "D356_f218b.2"
+    ],
+    "src_sha256": "175b57ebd26d00f9"
+   },
+   {
+    "id": "bo_gen:B03:D359:f280a.2",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D359",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D359_f280a.2",
+     "D359_f280a.4"
+    ],
+    "src_sha256": "63cbb078587df270"
+   },
+   {
+    "id": "bo_gen:B03:D359a:f287b.7",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D359a",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D359a_f287b.7",
+     "D359a_f288a.3"
+    ],
+    "src_sha256": "971cadf9bd29cf42"
+   },
+   {
+    "id": "bo_gen:B03:D45:f37a.2",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D45",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D45_f37a.2",
+     "D45_f37a.4"
+    ],
+    "src_sha256": "c3048da2889f4bd4"
+   },
+   {
+    "id": "bo_gen:B03:D50:f24b.1",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D50",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D50_f24b.1",
+     "D50_f24b.4"
+    ],
+    "src_sha256": "eebbbe7a037be7eb"
+   },
+   {
+    "id": "bo_gen:B04:D1271:f97a.6",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1271",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1271_f97a.6",
+     "D1271_f97b.1"
+    ],
+    "src_sha256": "a59c782049cddfbe"
+   },
+   {
+    "id": "bo_gen:B04:D1292:f153b.4",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1292",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1292_f153b.4",
+     "D1292_f153b.5"
+    ],
+    "src_sha256": "16ae58828d00e25e"
+   },
+   {
+    "id": "bo_gen:B04:D1308:f221a.6",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1308",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1308_f221a.6",
+     "D1308_f221b.1"
+    ],
+    "src_sha256": "edf8b97a9f20eb8c"
+   },
+   {
+    "id": "bo_gen:B04:D1336:f309a.5",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1336",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1336_f309a.5",
+     "D1336_f309b.1"
+    ],
+    "src_sha256": "ffed5a3b91f725c4"
+   },
+   {
+    "id": "bo_gen:B04:D1644:f277a.7",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1644",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1644_f277a.7",
+     "D1644_f277b.1"
+    ],
+    "src_sha256": "74e8b17e7e1549ed"
+   },
+   {
+    "id": "bo_gen:B04:D1848:f68a.5",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1848",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D1848_f68a.5",
+     "D1848_f68a.7"
+    ],
+    "src_sha256": "0795edd763bf4f5f"
+   },
+   {
+    "id": "bo_gen:B04:D2651:f301a.4",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2651",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D2651_f301a.4",
+     "D2651_f301a.6"
+    ],
+    "src_sha256": "136a4b2aa4319449"
+   },
+   {
+    "id": "bo_gen:B04:D2661:f336a.2",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2661",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D2661_f336a.2",
+     "D2661_f336a.4"
+    ],
+    "src_sha256": "90893e476fcb3719"
+   },
+   {
+    "id": "bo_gen:B04:D3712:f103b.6",
+    "stratum": "B04-tantra-dharani",
+    "work": "D3712",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3712_f103b.6",
+     "D3712_f103b.7"
+    ],
+    "src_sha256": "4356bd5e7648f96c"
+   },
+   {
+    "id": "bo_gen:B04:D517:f53b.2",
+    "stratum": "B04-tantra-dharani",
+    "work": "D517",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D517_f53b.2",
+     "D517_f53b.3"
+    ],
+    "src_sha256": "1005963d8afa42af"
+   },
+   {
+    "id": "bo_gen:B04:D907:f238a.5",
+    "stratum": "B04-tantra-dharani",
+    "work": "D907",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D907_f238a.5",
+     "D907_f239a.3"
+    ],
+    "src_sha256": "4c5521f704b5de25"
+   },
+   {
+    "id": "bo_gen:B04:D919:f263a.1",
+    "stratum": "B04-tantra-dharani",
+    "work": "D919",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D919_f263a.1",
+     "D919_f263a.3"
+    ],
+    "src_sha256": "894f5df8608d6291"
+   },
+   {
+    "id": "bo_gen:B05:D3831:f114b.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3831",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3831_f114b.2",
+     "D3831_f114b.4"
+    ],
+    "src_sha256": "0e5da2c35883ca62"
+   },
+   {
+    "id": "bo_gen:B05:D3845:f283a.5",
+    "stratum": "B05-madhyamaka",
+    "work": "D3845",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3845_f283a.5",
+     "D3845_f283a.7"
+    ],
+    "src_sha256": "c10f17731b7bd202"
+   },
+   {
+    "id": "bo_gen:B05:D3859:f131a.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3859",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3859_f131a.2",
+     "D3859_f131a.4"
+    ],
+    "src_sha256": "53ef3a895207b0f8"
+   },
+   {
+    "id": "bo_gen:B05:D3873:f335b.5",
+    "stratum": "B05-madhyamaka",
+    "work": "D3873",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3873_f335b.5",
+     "D3873_f335b.7"
+    ],
+    "src_sha256": "e9bc2d9d8565f959"
+   },
+   {
+    "id": "bo_gen:B05:D3891:f33a.7",
+    "stratum": "B05-madhyamaka",
+    "work": "D3891",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3891_f33a.7",
+     "D3891_f33b.1"
+    ],
+    "src_sha256": "852ceee5d3e2a3ed"
+   },
+   {
+    "id": "bo_gen:B05:D3894:f51a.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3894",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3894_f51a.2",
+     "D3894_f51a.4"
+    ],
+    "src_sha256": "8565709ceb4c5ac7"
+   },
+   {
+    "id": "bo_gen:B05:D3896:f83b.6",
+    "stratum": "B05-madhyamaka",
+    "work": "D3896",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3896_f83b.6",
+     "D3896_f84a.1"
+    ],
+    "src_sha256": "ea42782ed3b9d15b"
+   },
+   {
+    "id": "bo_gen:B05:D3897:f256b.4",
+    "stratum": "B05-madhyamaka",
+    "work": "D3897",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3897_f256b.4",
+     "D3897_f256b.5"
+    ],
+    "src_sha256": "8c6cb86b448f2fa1"
+   },
+   {
+    "id": "bo_gen:B05:D3940:f81a.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3940",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3940_f81a.2",
+     "D3940_f81a.4"
+    ],
+    "src_sha256": "2cccb88bbec83b61"
+   },
+   {
+    "id": "bo_gen:B05:D3945:f235b.6",
+    "stratum": "B05-madhyamaka",
+    "work": "D3945",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3945_f235b.6",
+     "D3945_f235b.7"
+    ],
+    "src_sha256": "310cd2ce250aab81"
+   },
+   {
+    "id": "bo_gen:B05:D3953:f298b.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3953",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3953_f298b.2",
+     "D3953_f298b.4"
+    ],
+    "src_sha256": "f09d76f5e7336f77"
+   },
+   {
+    "id": "bo_gen:B05:D3959:f311b.2",
+    "stratum": "B05-madhyamaka",
+    "work": "D3959",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3959_f311b.2",
+     "D3959_f311b.4"
+    ],
+    "src_sha256": "f101e3ea5e4ea6c5"
+   },
+   {
+    "id": "bo_gen:B06:D4026:f188a.5",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4026",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4026_f188a.5",
+     "D4026_f188a.7"
+    ],
+    "src_sha256": "03a9462411197661"
+   },
+   {
+    "id": "bo_gen:B06:D4029:f72b.4",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4029",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4029_f72b.4",
+     "D4029_f72b.6"
+    ],
+    "src_sha256": "76cc1beae88cc494"
+   },
+   {
+    "id": "bo_gen:B06:D4031:f185b.1",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4031",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4031_f185b.1",
+     "D4031_f185b.2"
+    ],
+    "src_sha256": "c1418d5220174803"
+   },
+   {
+    "id": "bo_gen:B06:D4033:f340a.4",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4033",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4033_f340a.4",
+     "D4033_f340a.6"
+    ],
+    "src_sha256": "990415a6b2df70cf"
+   },
+   {
+    "id": "bo_gen:B06:D4043:f111a.7",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4043",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4043_f111a.7",
+     "D4043_f111b.1"
+    ],
+    "src_sha256": "c0ed5645b24df3aa"
+   },
+   {
+    "id": "bo_gen:B06:D4050:f146a.1",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4050",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4050_f146a.1",
+     "D4050_f146a.4"
+    ],
+    "src_sha256": "35a285f05b252ffe"
+   },
+   {
+    "id": "bo_gen:B06:D4052:f338a.3",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4052",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4052_f338a.3",
+     "D4052_f338a.5"
+    ],
+    "src_sha256": "84090083a0bac3bd"
+   },
+   {
+    "id": "bo_gen:B06:D4057:f5b.6",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4057",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4057_f5b.6",
+     "D4057_f6a.2"
+    ],
+    "src_sha256": "787ff6c30c24772c"
+   },
+   {
+    "id": "bo_gen:B06:D4065:f175b.6",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4065",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4065_f175b.6",
+     "D4065_f176a.1"
+    ],
+    "src_sha256": "64bb9bbd3001d61d"
+   },
+   {
+    "id": "bo_gen:B06:D4067:f13b.7",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4067",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4067_f13b.7",
+     "D4067_f14a.2"
+    ],
+    "src_sha256": "d461cfec4058e3a8"
+   },
+   {
+    "id": "bo_gen:B06:D4078:f132a.6",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4078",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4078_f132a.6",
+     "D4078_f132b.1"
+    ],
+    "src_sha256": "536f5c37623fe258"
+   },
+   {
+    "id": "bo_gen:B06:D4083:f208b.6",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4083",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4083_f208b.6",
+     "D4083_f209a.2"
+    ],
+    "src_sha256": "f5d608ab63a6c7c8"
+   },
+   {
+    "id": "bo_gen:B07:D4086:f69b.5",
+    "stratum": "B07-abhidharma",
+    "work": "D4086",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4086_f69b.5",
+     "D4086_f69b.6"
+    ],
+    "src_sha256": "4f9d0913b18b3cae"
+   },
+   {
+    "id": "bo_gen:B07:D4087:f161a.4",
+    "stratum": "B07-abhidharma",
+    "work": "D4087",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4087_f161a.4",
+     "D4087_f161a.6"
+    ],
+    "src_sha256": "7b9ca9f1879c8c9d"
+   },
+   {
+    "id": "bo_gen:B07:D4091:f181a.3",
+    "stratum": "B07-abhidharma",
+    "work": "D4091",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4091_f181a.3",
+     "D4091_f181a.4"
+    ],
+    "src_sha256": "8b035b493fa9cea4"
+   },
+   {
+    "id": "bo_gen:B07:D4093:f201b.1",
+    "stratum": "B07-abhidharma",
+    "work": "D4093",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4093_f201b.1",
+     "D4093_f201b.2"
+    ],
+    "src_sha256": "185f912443767f69"
+   },
+   {
+    "id": "bo_gen:B07:D4094:f121a.3",
+    "stratum": "B07-abhidharma",
+    "work": "D4094",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4094_f121a.3",
+     "D4094_f121a.5"
+    ],
+    "src_sha256": "bcf6b70dca0649d7"
+   },
+   {
+    "id": "bo_gen:B07:D4095:f150a.6",
+    "stratum": "B07-abhidharma",
+    "work": "D4095",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4095_f150a.6",
+     "D4095_f150a.7"
+    ],
+    "src_sha256": "572da69ee1c10bb2"
+   },
+   {
+    "id": "bo_gen:B07:D4096:f228b.4",
+    "stratum": "B07-abhidharma",
+    "work": "D4096",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4096_f228b.4",
+     "D4096_f228b.6"
+    ],
+    "src_sha256": "88ea20eea496c214"
+   },
+   {
+    "id": "bo_gen:B07:D4097:f274a.7",
+    "stratum": "B07-abhidharma",
+    "work": "D4097",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4097_f274a.7",
+     "D4097_f302a.7"
+    ],
+    "src_sha256": "233f72a043f564ec"
+   },
+   {
+    "id": "bo_gen:B07:D4098:f306a.3",
+    "stratum": "B07-abhidharma",
+    "work": "D4098",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4098_f306a.3",
+     "D4098_f306a.4"
+    ],
+    "src_sha256": "d44de233d0750e8e"
+   },
+   {
+    "id": "bo_gen:B07:D4100:f191b.6",
+    "stratum": "B07-abhidharma",
+    "work": "D4100",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4100_f191b.6",
+     "D4100_f191b.7"
+    ],
+    "src_sha256": "59c8ee5b4a5772a7"
+   },
+   {
+    "id": "bo_gen:B07:D4101:f222b.6",
+    "stratum": "B07-abhidharma",
+    "work": "D4101",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4101_f222b.6",
+     "D4101_f223a.1"
+    ],
+    "src_sha256": "f6ef7df4710eb037"
+   },
+   {
+    "id": "bo_gen:B07:D4103:f250a.7",
+    "stratum": "B07-abhidharma",
+    "work": "D4103",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4103_f250a.7",
+     "D4103_f250b.3"
+    ],
+    "src_sha256": "b4c3e20f3a1be834"
+   },
+   {
+    "id": "bo_gen:B08:D3982:f14b.7",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3982",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3982_f14b.7",
+     "D3982_f15a.1"
+    ],
+    "src_sha256": "f1ed8a51d211073d"
+   },
+   {
+    "id": "bo_gen:B08:D3984:f16b.1",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3984",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3984_f16b.1",
+     "D3984_f16b.2"
+    ],
+    "src_sha256": "36039cc54605d39d"
+   },
+   {
+    "id": "bo_gen:B08:D3986:f33a.2",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3986",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3986_f33a.2",
+     "D3986_f33a.3"
+    ],
+    "src_sha256": "45e82a5b72351695"
+   },
+   {
+    "id": "bo_gen:B08:D3987:f59a.7",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3987",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3987_f59a.7",
+     "D3987_f59b.2"
+    ],
+    "src_sha256": "222f2c96aad286b3"
+   },
+   {
+    "id": "bo_gen:B08:D3988:f64a.5",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3988",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3988_f64a.5",
+     "D3988_f64a.7"
+    ],
+    "src_sha256": "77ff341ccf027473"
+   },
+   {
+    "id": "bo_gen:B08:D3991:f72b.3",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3991",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D3991_f72b.3",
+     "D3991_f72b.5"
+    ],
+    "src_sha256": "886b1c8fe2fc2c91"
+   },
+   {
+    "id": "bo_gen:B08:D4010:f150b.6",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4010",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4010_f150b.6",
+     "D4010_f151a.1"
+    ],
+    "src_sha256": "cdea7232750b028b"
+   },
+   {
+    "id": "bo_gen:B08:D4013:f208a.2",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4013",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4013_f208a.2",
+     "D4013_f208a.5"
+    ],
+    "src_sha256": "8c6196ddb0fe8001"
+   },
+   {
+    "id": "bo_gen:B08:D4014:f248a.7",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4014",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4014_f248a.7",
+     "D4014_f248b.2"
+    ],
+    "src_sha256": "dfedb1fb424e27dc"
+   },
+   {
+    "id": "bo_gen:B08:D4015:f264a.3",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4015",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4015_f264a.3",
+     "D4015_f264a.5"
+    ],
+    "src_sha256": "6911ca7b9e206321"
+   },
+   {
+    "id": "bo_gen:B08:D4216:f312b.2",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4216",
+    "core64": true,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4216_f312b.2",
+     "D4216_f312b.3"
+    ],
+    "src_sha256": "59f43837832b6903"
+   },
+   {
+    "id": "bo_gen:B08:D4222:f150b.6",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4222",
+    "core64": false,
+    "en_translation": "not_found",
+    "lineheads": [
+     "D4222_f150b.6",
+     "D4222_f151a.1"
+    ],
+    "src_sha256": "70446372d77a8834"
+   }
+  ]
+ }
+}

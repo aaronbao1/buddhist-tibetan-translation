@@ -1,0 +1,31 @@
+#!/bin/sh
+# Wait until the agy Gemini Flash quota answers again, then run the remaining Flash benchmark runs in priority
+# order. Every run is resumable, so whatever the next quota window does not cover can simply be run again later.
+cd "$(dirname "$0")/.." || exit 1
+B=bench/zh-v1; J=agy:gemini-3.8-flash-low
+probe() { uv run python -c "
+from mitra_eval.backends import complete
+complete('$J', 'Return only valid JSON.', 'Return exactly: {\"ok\": true}', cache_dir=None, retries=1, timeout=60)" >/dev/null 2>&1; }
+until probe; do sleep 600; done
+echo "=== $(date) quota is back"
+export JOBS=8
+set -e   # a batch exits 3 when the quota runs out again: stop there
+scripts/bench-batch $B dev $J mqm da-noref bdrc                 # finish the baselines and the reference question
+scripts/bench-batch $B natural $J da-anchored bdrc da-noref mqm-guided
+for arm in baseline@opus st-refine@sonnet ce-C@sonnet po-gepa@sonnet; do   # E12 arms against their baseline
+  uv run meval compare runs/e12-zh-test-all --candidate "$arm" --baseline baseline@sonnet --judge $J --jobs 8 --skip-failures \
+    --ledger runs/e12-zh-test-all/compare-ledger.jsonl --json > "runs/e12-zh-test-all/compare-$arm-flash.json"
+done
+scripts/bench-batch $B natural agy:gemini-3.8-flash-medium da  # thinking, on real pairs
+SAMPLE=1 scripts/bench-batch $B natural $J da                  # repeats, on real pairs
+SAMPLE=2 scripts/bench-batch $B natural $J da
+scripts/bench-batch $B trap $J mqm da-noref bdrc pair pair-choice   # typo vs meaning error
+scripts/bench-batch $B dev $J pair pair-choice
+SAMPLE=1 scripts/bench-batch $B dev $J da                      # test-retest
+scripts/bench-batch $B dev $J mqm-guided
+scripts/bench-batch $B dev agy:gemini-3.8-flash-medium da      # thinking ladder
+scripts/bench-batch $B trap $J mqm-guided
+SAMPLE=2 scripts/bench-batch $B dev $J da                      # with samples 0 and 1: the mean of three
+scripts/bench-batch $B dev agy:gemini-3.8-flash-high da
+scripts/bench-batch $B dev $J pair-noref
+echo "=== $(date) all queued Flash runs attempted"

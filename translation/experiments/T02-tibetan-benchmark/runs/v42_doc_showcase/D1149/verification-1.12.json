@@ -1,0 +1,75 @@
+{
+  "all_passed": true,
+  "passed_count": 17,
+  "total": 17,
+  "checks": {
+    "chunk_ledger": {
+      "passed": true,
+      "detail": "bo=16, en=16, expected=16"
+    },
+    "tibetan_intact": {
+      "passed": true,
+      "detail": "in_len=9516, out_len=9516, raw_fn_tokens=False"
+    },
+    "markers": {
+      "passed": true,
+      "detail": "src=0, bo=0, en=1"
+    },
+    "inline_variants": {
+      "passed": true,
+      "detail": "src=1, kept=1"
+    },
+    "source_footnotes_kept": {
+      "passed": true,
+      "detail": "expected=48, kept=48"
+    },
+    "footnoted_variants": {
+      "passed": true,
+      "detail": "missing_decisions=0, missing_footnotes=0"
+    },
+    "gemini_coverage": {
+      "passed": true,
+      "detail": "unavailable=4/16"
+    },
+    "working_file": {
+      "passed": true,
+      "detail": "chunks_recorded=16"
+    },
+    "term_consistency": {
+      "passed": true,
+      "detail": "ledger_terms=196"
+    },
+    "review_coverage": {
+      "passed": true,
+      "detail": "heavy_unreviewed=[]"
+    },
+    "tags_and_footnotes": {
+      "passed": true,
+      "detail": "bad_tags=0, missing_serious_fn=0, code_leak=0"
+    },
+    "doubt_marks": {
+      "passed": true,
+      "detail": "marks=12, open_items=12"
+    },
+    "quotations": {
+      "passed": true,
+      "detail": "unbalanced_quote_chunks=0, search_quotes=False"
+    },
+    "footnote_form": {
+      "passed": true,
+      "detail": "xml_footnotes=173, doc_refs=173, expected=173, bad_en_positions=0, raw_fn_tokens=False"
+    },
+    "styles_and_labels": {
+      "passed": true,
+      "detail": "bad_styles=0, label=False, emdash=False, paren_skt_bo=False"
+    },
+    "sanskrit_iast": {
+      "passed": true,
+      "detail": "unfootnoted_asterisk_chunks=0"
+    },
+    "visual_pdf": {
+      "passed": true,
+      "detail": "not_requested"
+    }
+  }
+}

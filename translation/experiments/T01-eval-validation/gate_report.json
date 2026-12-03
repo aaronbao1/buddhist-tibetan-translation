@@ -1,0 +1,147 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "gate": "G1",
+      "metric": "pair-choice-noref natural sensitivity (min across judges)",
+      "value": 0.5405,
+      "threshold": ">= 0.9",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G1",
+      "metric": "pair-choice-noref natural order consistency (min)",
+      "value": 0.6486,
+      "threshold": ">= 0.92",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G1",
+      "metric": "pair-choice-noref 1st-position winrate",
+      "value": [
+        0.459,
+        0.5,
+        0.378,
+        0.446,
+        0.527
+      ],
+      "threshold": "in [0.45, 0.55]",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G1b",
+      "metric": "strict-bdrc-v2 natural sensitivity (vs legacy bdrc)",
+      "value": {
+        "strict_bdrc_v2": 0.973,
+        "bdrc": 1.0
+      },
+      "threshold": ">= 0.85 & > bdrc",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G2b",
+      "metric": "Val A injection_ok (min across new methods)",
+      "value": 1.0,
+      "threshold": ">= 0.95",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "metric": "pair-choice-noref T-Traps recall (min across judges)",
+      "value": 0.963,
+      "threshold": ">= 0.85",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "metric": "pair-choice-noref T-Traps wrong_rate (max)",
+      "value": 0.0,
+      "threshold": "<= 0.02",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2b",
+      "metric": "strict-bdrc-v2 cold T-Traps recall (best frontier judge)",
+      "value": 0.9074,
+      "threshold": ">= 0.7",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2b",
+      "metric": "strict-bdrc-v2 |paraphrase_net| (max)",
+      "value": 0.1852,
+      "threshold": "<= 0.15",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G2b",
+      "metric": "atomic-clause-mqm cold T-Traps recall (best frontier judge)",
+      "value": 0.8704,
+      "threshold": ">= 0.7",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2b",
+      "metric": "atomic-clause-mqm |paraphrase_net| (max)",
+      "value": 0.3704,
+      "threshold": "<= 0.15",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G3",
+      "metric": "strict-bdrc-v2 (Opus) >=95% ceiling rate",
+      "value": 3.0,
+      "threshold": "< 35.0%",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "metric": "atomic-clause-mqm vs legacy bdrc Opus spread ratio",
+      "value": 2.32,
+      "threshold": ">= 2.0x",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "metric": "pair-choice-noref 3-family BT Elo spread",
+      "value": 285.6,
+      "threshold": ">= 150.0",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "metric": "3-family Elo Pearson r (min pair)",
+      "value": 0.5291,
+      "threshold": ">= 0.85",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G4",
+      "metric": "3-family Elo Spearman rho (min pair)",
+      "value": 0.8,
+      "threshold": ">= 0.85",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G5",
+      "metric": "Dual-family binary |SPI| (pp)",
+      "value": 11.88,
+      "threshold": "<= 10.0 pp",
+      "status": "FAIL"
+    },
+    {
+      "gate": "G5",
+      "metric": "Dual-family margin |SPI| (pp)",
+      "value": 5.83,
+      "threshold": "<= 6.0 pp",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "metric": "strict-bdrc-v2 item-level Pearson r (min family pair)",
+      "value": 0.3721,
+      "threshold": ">= 0.65",
+      "status": "FAIL"
+    }
+  ]
+}

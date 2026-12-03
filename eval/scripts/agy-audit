@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Drop-in wrapper for `agy` that logs each call's token usage, including thinking_tokens.
+
+    MEVAL_AGY_BIN=scripts/agy-audit MEVAL_AGY_AUDIT=runs/<run>/judges/<judge>/agy-usage.jsonl uv run meval ...
+
+Used to prove a judge ran with zero reasoning: the backend stores output and thinking tokens as one sum.
+"""
+import json, os, subprocess, sys
+
+p = subprocess.run(["agy", *sys.argv[1:]], capture_output=True, text=True)
+sys.stdout.write(p.stdout)
+sys.stderr.write(p.stderr)
+log = os.environ.get("MEVAL_AGY_AUDIT")
+if log:
+    try:
+        d = json.loads(p.stdout[p.stdout.index("{"):])
+        row = {"model": sys.argv[sys.argv.index("--model") + 1], "status": d.get("status"), **d.get("usage", {})}
+    except Exception as e:  # noqa: BLE001
+        row = {"status": f"unparsed: {e}", "exit": p.returncode}
+    with open(log, "a", encoding="utf-8") as f:
+        f.write(json.dumps(row) + "\n")
+sys.exit(p.returncode)

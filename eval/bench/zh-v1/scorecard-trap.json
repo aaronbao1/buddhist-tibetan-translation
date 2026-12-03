@@ -1,0 +1,1556 @@
+{
+ "bdrc@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9499509803921569,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.913978494623656,
+    0.9766666666666666
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 33.526315789473685
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.8125,
+    "tie": 0.09375,
+    "wrong": 0.09375,
+    "mean_drop": 6.375
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.029411764705882353,
+    "wrong": 0.0,
+    "mean_drop": 13.470588235294118
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 13.5
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9666666666666667,
+    "tie": 0.03333333333333333,
+    "wrong": 0.0,
+    "mean_drop": 22.4
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.03125,
+  "base": {
+   "mean": 93.26315789473684,
+   "sd": 2.711420394187633,
+   "share_ge_95": 0.5,
+   "distinct_values": 20
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9755.5,
+   "out_tok_per_call": 344.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 7.06
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "bdrc@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.8281693061840121,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7561497326203208,
+    0.8979166666666666
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 7.552631578947368
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.46875,
+    "tie": 0.4375,
+    "wrong": 0.09375,
+    "mean_drop": 1.65625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.11764705882352941,
+    "wrong": 0.0,
+    "mean_drop": 3.6470588235294117
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.07692307692307693,
+    "wrong": 0.0,
+    "mean_drop": 4.230769230769231
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.8666666666666667,
+    "tie": 0.13333333333333333,
+    "wrong": 0.0,
+    "mean_drop": 4.233333333333333
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.15,
+  "base": {
+   "mean": 98.8157894736842,
+   "sd": 0.7558635061234248,
+   "share_ge_95": 1.0,
+   "distinct_values": 9
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9755.5,
+   "out_tok_per_call": 344.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 7.06
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-anchored@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9620343137254903,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.9310344827586207,
+    0.9870428422152561
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 28.973684210526315
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.90625,
+    "tie": 0.0625,
+    "wrong": 0.03125,
+    "mean_drop": 9.0625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.029411764705882353,
+    "wrong": 0.0,
+    "mean_drop": 10.029411764705882
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 9.307692307692308
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9333333333333333,
+    "tie": 0.06666666666666667,
+    "wrong": 0.0,
+    "mean_drop": 24.033333333333335
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.03125,
+  "base": {
+   "mean": 92.02631578947368,
+   "sd": 5.264013088415895,
+   "share_ge_95": 0.15789473684210525,
+   "distinct_values": 21
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 3078.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.14646464646464646,
+   "secs_per_call": 9.004999999999999
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-noref@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.937160633484163,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8902200956937799,
+    0.9777777777777779
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 20.31578947368421
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.8125,
+    "tie": 0.125,
+    "wrong": 0.0625,
+    "mean_drop": 4.1875
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.058823529411764705,
+    "wrong": 0.029411764705882353,
+    "mean_drop": 8.235294117647058
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9615384615384616,
+    "tie": 0.038461538461538464,
+    "wrong": 0.0,
+    "mean_drop": 8.576923076923077
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 14.366666666666667
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.04375,
+  "base": {
+   "mean": 95.15789473684211,
+   "sd": 2.2771902792404144,
+   "share_ge_95": 0.6052631578947368,
+   "distinct_values": 24
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9736.0,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.35858585858585856,
+   "secs_per_call": 5.25
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.8988273001508296,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8313881520778071,
+    0.95004095004095
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.5
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.6875,
+    "tie": 0.1875,
+    "wrong": 0.125,
+    "mean_drop": 3.5
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.058823529411764705,
+    "wrong": 0.029411764705882353,
+    "mean_drop": 6.970588235294118
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9615384615384616,
+    "tie": 0.038461538461538464,
+    "wrong": 0.0,
+    "mean_drop": 7.730769230769231
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9333333333333333,
+    "tie": 0.03333333333333333,
+    "wrong": 0.03333333333333333,
+    "mean_drop": 12.666666666666666
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0625,
+  "base": {
+   "mean": 94.07894736842105,
+   "sd": 2.9413707773522018,
+   "share_ge_95": 0.42105263157894735,
+   "distinct_values": 24
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9835.0,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.20202020202020202,
+   "secs_per_call": 5.26
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@claude-cli_claude-haiku-5-5": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.6485519369691196,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.5547149122807018,
+    0.7385644339236463
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.8157894736842105,
+    "tie": 0.05263157894736842,
+    "wrong": 0.13157894736842105,
+    "mean_drop": 16.789473684210527
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.46875,
+    "tie": 0.21875,
+    "wrong": 0.3125,
+    "mean_drop": 1.28125
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.7941176470588235,
+    "tie": 0.14705882352941177,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 9.911764705882353
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.7307692307692307,
+    "tie": 0.15384615384615385,
+    "wrong": 0.11538461538461539,
+    "mean_drop": 11.423076923076923
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.43333333333333335,
+    "tie": 0.2,
+    "wrong": 0.36666666666666664,
+    "mean_drop": 0.5333333333333333
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.15,
+  "base": {
+   "mean": 81.39473684210526,
+   "sd": 10.325083085390723,
+   "share_ge_95": 0.0,
+   "distinct_values": 22
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 1817.5,
+   "out_tok_per_call": 9.0,
+   "long_reply_share": 0.494949494949495,
+   "secs_per_call": 3.23
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@claude-cli_claude-sonnet-5-5": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.7521498174168453,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6348006704861543,
+    0.8380843576495751
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9210526315789473,
+    "tie": 0.0,
+    "wrong": 0.07894736842105263,
+    "mean_drop": 18.31578947368421
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.53125,
+    "tie": 0.25,
+    "wrong": 0.21875,
+    "mean_drop": -1.71875
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.7058823529411765,
+    "tie": 0.23529411764705882,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 7.176470588235294
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.7692307692307693,
+    "tie": 0.07692307692307693,
+    "wrong": 0.15384615384615385,
+    "mean_drop": 5.384615384615385
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.8333333333333334,
+    "tie": 0.1,
+    "wrong": 0.06666666666666667,
+    "mean_drop": 11.766666666666667
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.13125,
+  "base": {
+   "mean": 77.8157894736842,
+   "sd": 16.792628807648555,
+   "share_ge_95": 0.0,
+   "distinct_values": 21
+  },
+  "cost": {
+   "calls": 200,
+   "calls_per_variant": 1.25,
+   "in_tok_per_call": 1834.0,
+   "out_tok_per_call": 9.0,
+   "long_reply_share": 0.025510204081632654,
+   "secs_per_call": 3.5
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9541006787330317,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8940092165898618,
+    0.9939393939393939
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 27.105263157894736
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.90625,
+    "tie": 0.03125,
+    "wrong": 0.0625,
+    "mean_drop": 6.75
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.029411764705882353,
+    "wrong": 0.029411764705882353,
+    "mean_drop": 11.941176470588236
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.038461538461538464,
+    "wrong": 0.038461538461538464,
+    "mean_drop": 10.423076923076923
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 18.733333333333334
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.01875,
+  "base": {
+   "mean": 94.42105263157895,
+   "sd": 5.279710812193014,
+   "share_ge_95": 0.7631578947368421,
+   "distinct_values": 21
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9891.0,
+   "out_tok_per_call": 86.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.24
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.8319513574660633,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7760075757575757,
+    0.8854161477145348
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 23.81578947368421
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.53125,
+    "tie": 0.40625,
+    "wrong": 0.0625,
+    "mean_drop": 3.4375
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.11764705882352941,
+    "wrong": 0.0,
+    "mean_drop": 10.5
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.8461538461538461,
+    "tie": 0.15384615384615385,
+    "wrong": 0.0,
+    "mean_drop": 5.769230769230769
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.1,
+    "wrong": 0.0,
+    "mean_drop": 16.033333333333335
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.15,
+  "base": {
+   "mean": 97.97368421052632,
+   "sd": 4.183217359787126,
+   "share_ge_95": 0.8947368421052632,
+   "distinct_values": 13
+  },
+  "cost": {
+   "calls": 198,
+   "calls_per_variant": 1.2375,
+   "in_tok_per_call": 9891.0,
+   "out_tok_per_call": 86.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.24
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@claude-cli_claude-haiku-5-5": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.8512715329046598,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7619695791202143,
+    0.9394248083551988
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.0,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 33.078947368421055
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.6875,
+    "tie": 0.09375,
+    "wrong": 0.21875,
+    "mean_drop": 5.09375
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.029411764705882353,
+    "wrong": 0.08823529411764706,
+    "mean_drop": 13.558823529411764
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.8461538461538461,
+    "tie": 0.038461538461538464,
+    "wrong": 0.11538461538461539,
+    "mean_drop": 9.5
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.8666666666666667,
+    "tie": 0.03333333333333333,
+    "wrong": 0.1,
+    "mean_drop": 17.366666666666667
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0375,
+  "base": {
+   "mean": 85.89473684210526,
+   "sd": 9.397058536652533,
+   "share_ge_95": 0.05263157894736842,
+   "distinct_values": 29
+  },
+  "cost": {
+   "calls": 206,
+   "calls_per_variant": 1.2875,
+   "in_tok_per_call": 2041,
+   "out_tok_per_call": 889,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.44
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@claude-cli_claude-haiku-5-5:mqm_score": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.843820552512503,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7416078658183921,
+    0.9302296554020693
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.0,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 20.13157894736842
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.6875,
+    "tie": 0.125,
+    "wrong": 0.1875,
+    "mean_drop": 1.65625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.0,
+    "wrong": 0.08823529411764706,
+    "mean_drop": 12.411764705882353
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.8461538461538461,
+    "tie": 0.0,
+    "wrong": 0.15384615384615385,
+    "mean_drop": 5.730769230769231
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.8,
+    "tie": 0.06666666666666667,
+    "wrong": 0.13333333333333333,
+    "mean_drop": 16.0
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0375,
+  "base": {
+   "mean": 94.8157894736842,
+   "sd": 8.604941246191952,
+   "share_ge_95": 0.7894736842105263,
+   "distinct_values": 32
+  },
+  "cost": {
+   "calls": 206,
+   "calls_per_variant": 1.2875,
+   "in_tok_per_call": 2041,
+   "out_tok_per_call": 889,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.44
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair-choice@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9947368421052631,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.9828571428571429,
+    1.0
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 96.05263157894737
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 98.07692307692308
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 98.33333333333333
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.00625,
+  "pairwise": {
+   "first_position_winrate": 0.501577287066246,
+   "order_consistency": 0.975,
+   "game_tie_rate": 0.009375
+  },
+  "cost": {
+   "calls": 320,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 10033.0,
+   "out_tok_per_call": 47.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.555
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9240400492180678,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8717740831964971,
+    0.9724999999999999
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9473684210526315,
+    "tie": 0.05263157894736842,
+    "wrong": 0.0,
+    "mean_drop": 22.263157894736842
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.8125,
+    "tie": 0.125,
+    "wrong": 0.0625,
+    "mean_drop": 5.46875
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.029411764705882353,
+    "wrong": 0.0,
+    "mean_drop": 10.132352941176471
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.07692307692307693,
+    "wrong": 0.0,
+    "mean_drop": 10.307692307692308
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9666666666666667,
+    "tie": 0.03333333333333333,
+    "wrong": 0.0,
+    "mean_drop": 17.316666666666666
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0625,
+  "pairwise": {
+   "first_position_winrate": 0.525,
+   "order_consistency": 0.9375,
+   "game_tie_rate": 0.0
+  },
+  "cost": {
+   "calls": 320,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9918.0,
+   "out_tok_per_call": 18.0,
+   "long_reply_share": 0.053125,
+   "secs_per_call": 5.44
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@claude-cli_claude-haiku-5-5": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.6877948122568865,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6150793650793651,
+    0.7622841587227777
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.7894736842105263,
+    "tie": 0.21052631578947367,
+    "wrong": 0.0,
+    "mean_drop": 48.44736842105263
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.53125,
+    "tie": 0.40625,
+    "wrong": 0.0625,
+    "mean_drop": 6.515625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.11764705882352941,
+    "wrong": 0.0,
+    "mean_drop": 19.441176470588236
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.7692307692307693,
+    "tie": 0.19230769230769232,
+    "wrong": 0.038461538461538464,
+    "mean_drop": 20.653846153846153
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.4666666666666667,
+    "tie": 0.4666666666666667,
+    "wrong": 0.06666666666666667,
+    "mean_drop": 14.266666666666667
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.275,
+  "pairwise": {
+   "first_position_winrate": 0.6129032258064516,
+   "order_consistency": 0.68125,
+   "game_tie_rate": 0.03125
+  },
+  "cost": {
+   "calls": 320,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2088.0,
+   "out_tok_per_call": 129.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 3.17
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@claude-cli_claude-sonnet-5-5": {
+  "items": 38,
+  "cells": 159,
+  "sensitivity": 0.8860570175438596,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8347121657466484,
+    0.9379310344827587
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9473684210526315,
+    "tie": 0.05263157894736842,
+    "wrong": 0.0,
+    "mean_drop": 34.60526315789474
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.65625,
+    "tie": 0.21875,
+    "wrong": 0.125,
+    "mean_drop": 7.0625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.367647058823529
+   },
+   "trap_entity_swap": {
+    "n": 25,
+    "role": "error",
+    "detect": 0.96,
+    "tie": 0.04,
+    "wrong": 0.0,
+    "mean_drop": 17.96
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.8666666666666667,
+    "tie": 0.13333333333333333,
+    "wrong": 0.0,
+    "mean_drop": 18.116666666666667
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0880503144654088,
+  "pairwise": {
+   "first_position_winrate": 0.5394321766561514,
+   "order_consistency": 0.89937106918239,
+   "game_tie_rate": 0.006269592476489028
+  },
+  "cost": {
+   "calls": 319,
+   "calls_per_variant": 1.99375,
+   "in_tok_per_call": 2100,
+   "out_tok_per_call": 19,
+   "long_reply_share": 0.050156739811912224,
+   "secs_per_call": 3.93
+  },
+  "retest": null,
+  "coverage": 0.99375
+ },
+ "seg@agy_gemini-3.8-flash-low": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9060641422560927,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8445648844333056,
+    0.9596348884381338
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.0,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 17.24736842105263
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.75,
+    "tie": 0.125,
+    "wrong": 0.125,
+    "mean_drop": 6.390625
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.029411764705882353,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 8.882352941176471
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9615384615384616,
+    "tie": 0.0,
+    "wrong": 0.038461538461538464,
+    "mean_drop": 7.403846153846154
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.9333333333333333,
+    "tie": 0.06666666666666667,
+    "wrong": 0.0,
+    "mean_drop": 16.066666666666666
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.04375,
+  "base": {
+   "mean": 96.72105263157896,
+   "sd": 4.495035735162493,
+   "share_ge_95": 0.868421052631579,
+   "distinct_values": 12
+  },
+  "cost": {
+   "calls": 199,
+   "calls_per_variant": 1.24375,
+   "in_tok_per_call": 10042,
+   "out_tok_per_call": 133,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.26
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@agy_gemini-3.8-flash-low:holistic": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.9377798285306025,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8818547465606288,
+    0.9800000000000001
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.0,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 20.42105263157895
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.8125,
+    "tie": 0.0625,
+    "wrong": 0.125,
+    "mean_drop": 8.34375
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.058823529411764705,
+    "wrong": 0.0,
+    "mean_drop": 11.911764705882353
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.9615384615384616,
+    "tie": 0.0,
+    "wrong": 0.038461538461538464,
+    "mean_drop": 10.461538461538462
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.166666666666668
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.025,
+  "base": {
+   "mean": 94.6842105263158,
+   "sd": 5.410055273372151,
+   "share_ge_95": 0.868421052631579,
+   "distinct_values": 22
+  },
+  "cost": {
+   "calls": 199,
+   "calls_per_variant": 1.24375,
+   "in_tok_per_call": 10042,
+   "out_tok_per_call": 133,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.26
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-haiku-5-5": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.8559038858458363,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7964328298887122,
+    0.9110079575596817
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 18.094736842105263
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.78125,
+    "tie": 0.125,
+    "wrong": 0.09375,
+    "mean_drop": 6.828125
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.029411764705882353,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 8.452941176470588
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.8461538461538461,
+    "tie": 0.038461538461538464,
+    "wrong": 0.11538461538461539,
+    "mean_drop": 6.865384615384615
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.7666666666666667,
+    "tie": 0.13333333333333333,
+    "wrong": 0.1,
+    "mean_drop": 12.533333333333333
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.06875,
+  "base": {
+   "mean": 96.35263157894737,
+   "sd": 4.885086695460037,
+   "share_ge_95": 0.8157894736842105,
+   "distinct_values": 13
+  },
+  "cost": {
+   "calls": 199,
+   "calls_per_variant": 1.24375,
+   "in_tok_per_call": 2174,
+   "out_tok_per_call": 843,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.04
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-haiku-5-5:holistic": {
+  "items": 38,
+  "cells": 160,
+  "sensitivity": 0.85486802413273,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7976321787222789,
+    0.9095159742218566
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "trap_negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 24.92105263157895
+   },
+   "trap_mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.8125,
+    "tie": 0.09375,
+    "wrong": 0.09375,
+    "mean_drop": 6.3125
+   },
+   "trap_term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.029411764705882353,
+    "wrong": 0.08823529411764706,
+    "mean_drop": 8.558823529411764
+   },
+   "trap_entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 0.8461538461538461,
+    "tie": 0.07692307692307693,
+    "wrong": 0.07692307692307693,
+    "mean_drop": 5.730769230769231
+   },
+   "trap_agent_swap": {
+    "n": 30,
+    "role": "error",
+    "detect": 0.7333333333333333,
+    "tie": 0.13333333333333333,
+    "wrong": 0.13333333333333333,
+    "mean_drop": 12.666666666666666
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.0625,
+  "base": {
+   "mean": 87.34210526315789,
+   "sd": 6.993516982062269,
+   "share_ge_95": 0.05263157894736842,
+   "distinct_values": 26
+  },
+  "cost": {
+   "calls": 199,
+   "calls_per_variant": 1.24375,
+   "in_tok_per_call": 2174,
+   "out_tok_per_call": 843,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.04
+  },
+  "retest": null,
+  "coverage": 1.0
+ }
+}

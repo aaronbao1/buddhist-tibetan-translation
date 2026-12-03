@@ -1,0 +1,61 @@
+diff -ru a/src/mitra_eval/cli.py b/src/mitra_eval/cli.py
+--- a/src/mitra_eval/cli.py	2026-11-10 04:19:09
++++ b/src/mitra_eval/cli.py	2026-11-10 04:19:09
+@@ -50,7 +50,8 @@
+     for lg, rows in lb["per_lang"].items():
+         out += ["", f"## {lg}", "", "| system | Elo | 95% CI |", "|---|---|---|"]
+         for r in sorted(rows.values(), key=lambda r: -r["elo"]):
+-            out.append(f"| {r['system']} | {r['elo']:.0f} | {r['ci_lo']:.0f}–{r['ci_hi']:.0f} |")
++            ci = f"{r['ci_lo']:.0f}–{r['ci_hi']:.0f}" if r["ci_lo"] is not None else "–"
++            out.append(f"| {r['system']} | {r['elo']:.0f} | {ci} |")
+     return "\n".join(out) + "\n"
+ 
+ 
+diff -ru a/src/mitra_eval/elo.py b/src/mitra_eval/elo.py
+--- a/src/mitra_eval/elo.py	2026-11-10 04:19:09
++++ b/src/mitra_eval/elo.py	2026-11-10 04:19:09
+@@ -19,6 +19,8 @@
+     names = sorted(systems or {s for g in games for s in (g[1], g[2])})
+     idx = {s: i for i, s in enumerate(names)}
+     k = len(names)
++    if k == 0:
++        return {}
+     wins = [prior] * k                 # virtual: `prior` wins against the anchor ...
+     pair_n = defaultdict(float)
+     for _, a, b, res in games:
+diff -ru a/src/mitra_eval/judge.py b/src/mitra_eval/judge.py
+--- a/src/mitra_eval/judge.py	2026-11-10 04:19:09
++++ b/src/mitra_eval/judge.py	2026-11-10 04:19:09
+@@ -54,7 +54,7 @@
+         if sev not in WEIGHTS:
+             raise JudgeError(f"unknown severity {sev!r}")
+         span = str(e.get("span", ""))
+-        cat = str(e.get("category", ""))
++        cat = str(e.get("category", "")).lower()
+         out.append({"category": cat, "severity": sev, "span": span, "explanation": str(e.get("explanation", "")),
+                     "span_found": bool(span) and (span in hyp or ("omission" in cat and span in src))})
+     return {"errors": out, "mqm_penalty": sum(WEIGHTS[e["severity"]] for e in out)}
+diff -ru a/src/mitra_eval/prompts.py b/src/mitra_eval/prompts.py
+--- a/src/mitra_eval/prompts.py	2026-11-10 04:19:09
++++ b/src/mitra_eval/prompts.py	2026-11-10 04:19:09
+@@ -3,7 +3,8 @@
+ 
+ ABSOLUTE follows GEMBA-DA (Kocmi & Federmann 2023, reference-based variant), rescaled to 1-100 as Sebastian
+ describes. MQM follows GEMBA-MQM's categories and severities, asking for errors before the score (AutoMQM).
+-PAIRWISE is Sebastian's arena format: source + reference + two translations, a 1-100 score for each.
++PAIRWISE is the arena format from Sebastian's email: source + reference + two translations, a 1-100 score
++for each. (His public leaderboard page only says the judge is asked which is better; his prompt is not public.)
+ """
+ 
+ from __future__ import annotations
+diff -ru a/src/mitra_eval/run.py b/src/mitra_eval/run.py
+--- a/src/mitra_eval/run.py	2026-11-10 04:19:09
++++ b/src/mitra_eval/run.py	2026-11-10 04:19:09
+@@ -120,6 +120,7 @@
+ 
+ def leaderboard(rows: list[dict], *, boots: int = 200, systems: set[str] | None = None) -> dict:
+     names = sorted(systems or {s for r in rows for s in (r["a"], r["b"])})
++    rows = [r for r in rows if r["a"] in names and r["b"] in names]  # summary stats cover the same games as the board
+     gs = games(rows, systems=set(names))
+     board = elo.table(gs, names, boots=boots)
+     pw = defaultdict(list)

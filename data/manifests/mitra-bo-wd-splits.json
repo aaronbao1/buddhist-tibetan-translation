@@ -1,0 +1,880 @@
+{
+ "mitra-bo-wd": {
+  "seed": 20261201,
+  "dataset_file": "data/processed/mitra-bo-wd.json",
+  "dataset_sha256": "49cc107a5ff2b9d98271b91ce75073d1bf524e7be8ed6ae0e69ed89bdd05f228",
+  "source_sha256": "14819028b9de9826aedd47c598860199abf689dd9f274765e98d9c467df4bc9d",
+  "hygiene_excluded_count": 20,
+  "hygiene_excluded": [
+   {
+    "package_id": "84000__001",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__002",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__006",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__019",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__027",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__040",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__041",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__047",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__056",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__059",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__060",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__061",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__077",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__092",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__093",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__094",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "84000__095",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "Khyentse_Vision_Project__099",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "Lotsawa_House__020",
+    "reason": "title_or_colophon_boundary"
+   },
+   {
+    "package_id": "Tsadra_Foundation__081",
+    "reason": "title_or_colophon_boundary"
+   }
+  ],
+  "total_work_clusters": 293,
+  "counts": {
+   "test": 64,
+   "dev": 40,
+   "val": 24,
+   "pool": 225
+  },
+  "test_by_collection": {
+   "84000": 16,
+   "Khyentse_Vision_Project": 16,
+   "Lotsawa_House": 16,
+   "Tsadra_Foundation": 16
+  },
+  "splits": {
+   "test": [
+    {
+     "id": "bo_mitra:84000__003:B",
+     "group": "cluster:84000__003",
+     "stratum": "84000",
+     "src_sha256": "3d9cccbfc1da4986"
+    },
+    {
+     "id": "bo_mitra:84000__007:B",
+     "group": "cluster:84000__007",
+     "stratum": "84000",
+     "src_sha256": "7bd8ec0a50b2a7ca"
+    },
+    {
+     "id": "bo_mitra:84000__017:B",
+     "group": "cluster:84000__017",
+     "stratum": "84000",
+     "src_sha256": "7426b2284b3dfc4f"
+    },
+    {
+     "id": "bo_mitra:84000__018:B",
+     "group": "cluster:84000__018",
+     "stratum": "84000",
+     "src_sha256": "b1a7f56e7d9c057e"
+    },
+    {
+     "id": "bo_mitra:84000__032:B",
+     "group": "cluster:Tsadra_Foundation__024",
+     "stratum": "84000",
+     "src_sha256": "1b0108c90775f72f"
+    },
+    {
+     "id": "bo_mitra:84000__037:B",
+     "group": "cluster:84000__037",
+     "stratum": "84000",
+     "src_sha256": "ab9a12d05de1bf47"
+    },
+    {
+     "id": "bo_mitra:84000__044:B",
+     "group": "cluster:84000__044",
+     "stratum": "84000",
+     "src_sha256": "27e47f1e62a83898"
+    },
+    {
+     "id": "bo_mitra:84000__046:B",
+     "group": "cluster:84000__046",
+     "stratum": "84000",
+     "src_sha256": "83266528b5d963bb"
+    },
+    {
+     "id": "bo_mitra:84000__066:B",
+     "group": "cluster:84000__066",
+     "stratum": "84000",
+     "src_sha256": "17a72e817a6fdae6"
+    },
+    {
+     "id": "bo_mitra:84000__067:B",
+     "group": "cluster:84000__067",
+     "stratum": "84000",
+     "src_sha256": "b0a5f60f3b66b833"
+    },
+    {
+     "id": "bo_mitra:84000__068:B",
+     "group": "cluster:84000__068",
+     "stratum": "84000",
+     "src_sha256": "09c7f2013267e4c7"
+    },
+    {
+     "id": "bo_mitra:84000__076:B",
+     "group": "cluster:84000__076",
+     "stratum": "84000",
+     "src_sha256": "709df184f5f3fe4d"
+    },
+    {
+     "id": "bo_mitra:84000__079:B",
+     "group": "cluster:84000__079",
+     "stratum": "84000",
+     "src_sha256": "f80c5cbfcd1d00e6"
+    },
+    {
+     "id": "bo_mitra:84000__080:B",
+     "group": "cluster:84000__080",
+     "stratum": "84000",
+     "src_sha256": "5c324259ac5fbd6f"
+    },
+    {
+     "id": "bo_mitra:84000__088:B",
+     "group": "cluster:84000__088",
+     "stratum": "84000",
+     "src_sha256": "285bc5eff7a06628"
+    },
+    {
+     "id": "bo_mitra:84000__096:B",
+     "group": "cluster:84000__096",
+     "stratum": "84000",
+     "src_sha256": "00977290b266893c"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__002:B",
+     "group": "cluster:Khyentse_Vision_Project__002",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "557b0730978da468"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__005:B",
+     "group": "cluster:Khyentse_Vision_Project__005",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "1a10519e6ca29476"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__012:B",
+     "group": "cluster:Khyentse_Vision_Project__075",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "20a1e1c502fb9c0b"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__015:B",
+     "group": "cluster:Khyentse_Vision_Project__015",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "a3116ba8d1738a31"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__038:B",
+     "group": "cluster:Khyentse_Vision_Project__038",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "db3d4fbc7988c367"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__048:B",
+     "group": "cluster:Khyentse_Vision_Project__048",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "0aebee347a61b152"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__049:B",
+     "group": "cluster:Khyentse_Vision_Project__049",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "f3f2a2abade66b82"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__053:B",
+     "group": "cluster:Khyentse_Vision_Project__053",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "28b479e3ebbcd7cb"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__060:B",
+     "group": "cluster:Khyentse_Vision_Project__060",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "d8f863f809ec3592"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__071:B",
+     "group": "cluster:Khyentse_Vision_Project__071",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "388de8a57adf8450"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__073:B",
+     "group": "cluster:Khyentse_Vision_Project__073",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "b04c76d2e21d34b9"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__078:B",
+     "group": "cluster:Khyentse_Vision_Project__078",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "038fb2e19201c346"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__079:B",
+     "group": "cluster:Khyentse_Vision_Project__079",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "7f00d317d74bc308"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__084:B",
+     "group": "cluster:Lotsawa_House__087",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "22255f5ebff6d68b"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__089:B",
+     "group": "cluster:Khyentse_Vision_Project__089",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "5ac9d2f1c065c657"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__095:B",
+     "group": "cluster:Tsadra_Foundation__069",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "7067b6ccd90f3a5d"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__001:B",
+     "group": "cluster:Lotsawa_House__001",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "d8475e354c066f39"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__009:B",
+     "group": "cluster:Lotsawa_House__009",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "0ef229678d2df0fb"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__026:B",
+     "group": "cluster:Lotsawa_House__026",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "d1806f7e825ae767"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__035:B",
+     "group": "cluster:Lotsawa_House__035",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "40d3202cf507f5db"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__036:B",
+     "group": "cluster:Lotsawa_House__036",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "113029542f5df02d"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__043:B",
+     "group": "cluster:Lotsawa_House__043",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "9bb53ecfb2aa7c65"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__046:B",
+     "group": "cluster:Lotsawa_House__046",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "f5a61701bab62a9c"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__048:B",
+     "group": "cluster:Lotsawa_House__048",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "ee3d92628283489e"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__057:B",
+     "group": "cluster:Lotsawa_House__057",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "9cf39fddf21cc561"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__058:B",
+     "group": "cluster:Lotsawa_House__058",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "ba2d2dd09bc34e24"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__077:B",
+     "group": "cluster:Lotsawa_House__077",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "c8148acd7ec9e478"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__079:B",
+     "group": "cluster:Lotsawa_House__079",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "c8366d11bdba77fd"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__085:B",
+     "group": "cluster:Lotsawa_House__085",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "80dc73f943ce78b0"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__088:B",
+     "group": "cluster:Lotsawa_House__088",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "4d87550c5879d5bc"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__097:B",
+     "group": "cluster:Lotsawa_House__097",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "5c6c423f5a6f4948"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__100:B",
+     "group": "cluster:Tsadra_Foundation__100",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "377d4bed1308c968"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__004:B",
+     "group": "cluster:Tsadra_Foundation__004",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "d8150f577066de16"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__008:B",
+     "group": "cluster:Tsadra_Foundation__008",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "a4d64625052f9f9e"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__010:B",
+     "group": "cluster:Tsadra_Foundation__010",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "e6ccd5184ccfa133"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__018:B",
+     "group": "cluster:Tsadra_Foundation__018",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "b41223e87975ccfb"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__025:B",
+     "group": "cluster:Tsadra_Foundation__025",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "c3b200dc437eb10e"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__033:B",
+     "group": "cluster:Tsadra_Foundation__033",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "885b6abbf07fa721"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__035:B",
+     "group": "cluster:Tsadra_Foundation__035",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "36b541a87e231776"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__043:B",
+     "group": "cluster:Tsadra_Foundation__043",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "6892253b45962c83"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__048:B",
+     "group": "cluster:Tsadra_Foundation__048",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "4602a09742475d72"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__050:B",
+     "group": "cluster:Tsadra_Foundation__050",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "d57f0bfc6131191c"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__055:B",
+     "group": "cluster:Tsadra_Foundation__055",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "6df46692e914229a"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__056:B",
+     "group": "cluster:Tsadra_Foundation__056",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "23a783f89491ca1c"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__062:B",
+     "group": "cluster:Tsadra_Foundation__062",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "e06ce117e05b9aef"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__086:B",
+     "group": "cluster:Tsadra_Foundation__086",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "a79c135bde14df9c"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__091:B",
+     "group": "cluster:Tsadra_Foundation__091",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "e1c79b84eac3e33b"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__099:B",
+     "group": "cluster:Tsadra_Foundation__099",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "e403ba2896244047"
+    }
+   ],
+   "dev": [
+    {
+     "id": "bo_mitra:84000__045:B",
+     "group": "cluster:84000__045",
+     "stratum": "84000",
+     "src_sha256": "fbc532e57f863968"
+    },
+    {
+     "id": "bo_mitra:84000__054:B",
+     "group": "cluster:84000__054",
+     "stratum": "84000",
+     "src_sha256": "8a625193d33e6a58"
+    },
+    {
+     "id": "bo_mitra:84000__055:B",
+     "group": "cluster:84000__055",
+     "stratum": "84000",
+     "src_sha256": "57ed74644cda84c3"
+    },
+    {
+     "id": "bo_mitra:84000__057:B",
+     "group": "cluster:84000__057",
+     "stratum": "84000",
+     "src_sha256": "ae1faa775b0b73a6"
+    },
+    {
+     "id": "bo_mitra:84000__075:B",
+     "group": "cluster:84000__075",
+     "stratum": "84000",
+     "src_sha256": "7b12bee1eb6d43d9"
+    },
+    {
+     "id": "bo_mitra:84000__085:B",
+     "group": "cluster:84000__085",
+     "stratum": "84000",
+     "src_sha256": "b38120ca5658a5a8"
+    },
+    {
+     "id": "bo_mitra:84000__087:B",
+     "group": "cluster:84000__087",
+     "stratum": "84000",
+     "src_sha256": "b8fa1fd084251628"
+    },
+    {
+     "id": "bo_mitra:84000__091:B",
+     "group": "cluster:84000__091",
+     "stratum": "84000",
+     "src_sha256": "845ad76d51c7e3b2"
+    },
+    {
+     "id": "bo_mitra:84000__097:B",
+     "group": "cluster:84000__097",
+     "stratum": "84000",
+     "src_sha256": "9dd3685f56ded384"
+    },
+    {
+     "id": "bo_mitra:84000__098:B",
+     "group": "cluster:84000__098",
+     "stratum": "84000",
+     "src_sha256": "a38124248e5105c2"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__010:B",
+     "group": "cluster:Khyentse_Vision_Project__010",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "6f83b0f555553a67"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__027:B",
+     "group": "cluster:Khyentse_Vision_Project__027",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "cfa0d246c4eb03c4"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__042:B",
+     "group": "cluster:Khyentse_Vision_Project__042",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "c256b6ed3b48b25f"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__057:B",
+     "group": "cluster:Khyentse_Vision_Project__057",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "55ad24a38de4bcab"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__072:B",
+     "group": "cluster:Khyentse_Vision_Project__072",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "35342d49be18e4f2"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__076:B",
+     "group": "cluster:Khyentse_Vision_Project__076",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "d0c465805415afef"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__085:B",
+     "group": "cluster:Khyentse_Vision_Project__085",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "f31d38452d415f50"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__088:B",
+     "group": "cluster:Khyentse_Vision_Project__088",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "1d7b5b24a52b77fe"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__094:B",
+     "group": "cluster:Khyentse_Vision_Project__094",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "ae1403721f59d921"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__096:B",
+     "group": "cluster:Lotsawa_House__002",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "2e4c39965538de1a"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__013:B",
+     "group": "cluster:Lotsawa_House__013",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "221e3bbd18fa9513"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__016:B",
+     "group": "cluster:Lotsawa_House__016",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "0dc82354f36bcab2"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__049:B",
+     "group": "cluster:Lotsawa_House__049",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "97d4f209e0cce41e"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__062:B",
+     "group": "cluster:Lotsawa_House__062",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "f91db84108e0b84a"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__063:B",
+     "group": "cluster:Lotsawa_House__063",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "663cd80e76987123"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__064:B",
+     "group": "cluster:Lotsawa_House__064",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "37cdc1683cca8087"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__078:B",
+     "group": "cluster:Lotsawa_House__078",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "e551552929e260ac"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__080:B",
+     "group": "cluster:Lotsawa_House__080",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "9e17cbdebbdc15d8"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__091:B",
+     "group": "cluster:Lotsawa_House__091",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "2f2664a63559cddf"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__094:B",
+     "group": "cluster:Lotsawa_House__094",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "2d669b7fa25d2ca6"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__028:B",
+     "group": "cluster:Tsadra_Foundation__028",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "7381c65f7e75db17"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__031:B",
+     "group": "cluster:Tsadra_Foundation__031",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "a8f95abcab352cd6"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__032:B",
+     "group": "cluster:Tsadra_Foundation__032",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "b6379f2708a0d3fb"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__038:B",
+     "group": "cluster:Tsadra_Foundation__038",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "958b709c90604bb1"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__045:B",
+     "group": "cluster:Tsadra_Foundation__045",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "91a172fb5503f38d"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__052:B",
+     "group": "cluster:Tsadra_Foundation__052",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "f725b8d3064788e5"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__078:B",
+     "group": "cluster:Tsadra_Foundation__078",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "b6a7e7a22d8a01a9"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__083:B",
+     "group": "cluster:Tsadra_Foundation__083",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "34a563b342fd972c"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__085:B",
+     "group": "cluster:Tsadra_Foundation__085",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "6f8ee740cf8f9704"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__098:B",
+     "group": "cluster:Tsadra_Foundation__098",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "555c02620daabe41"
+    }
+   ],
+   "val": [
+    {
+     "id": "bo_mitra:84000__005:B",
+     "group": "cluster:Lotsawa_House__024",
+     "stratum": "84000",
+     "src_sha256": "a385f810c151112e"
+    },
+    {
+     "id": "bo_mitra:84000__012:B",
+     "group": "cluster:84000__012",
+     "stratum": "84000",
+     "src_sha256": "376a54b6184b5e2d"
+    },
+    {
+     "id": "bo_mitra:84000__031:B",
+     "group": "cluster:84000__031",
+     "stratum": "84000",
+     "src_sha256": "234e38609695fcce"
+    },
+    {
+     "id": "bo_mitra:84000__048:B",
+     "group": "cluster:84000__048",
+     "stratum": "84000",
+     "src_sha256": "7ac9a8fd8fdc63d2"
+    },
+    {
+     "id": "bo_mitra:84000__052:B",
+     "group": "cluster:84000__052",
+     "stratum": "84000",
+     "src_sha256": "1e3cd8e9e8651bed"
+    },
+    {
+     "id": "bo_mitra:84000__058:B",
+     "group": "cluster:84000__058",
+     "stratum": "84000",
+     "src_sha256": "cd11ee0ec4fc00fd"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__007:B",
+     "group": "cluster:Khyentse_Vision_Project__007",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "7882f7d089b4dcf8"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__018:B",
+     "group": "cluster:Khyentse_Vision_Project__018",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "f97072c40ae8801c"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__021:B",
+     "group": "cluster:Khyentse_Vision_Project__021",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "40dfc90000687a4f"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__036:B",
+     "group": "cluster:Lotsawa_House__073",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "22a541529a5368aa"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__052:B",
+     "group": "cluster:Khyentse_Vision_Project__052",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "b38c17e856154909"
+    },
+    {
+     "id": "bo_mitra:Khyentse_Vision_Project__098:B",
+     "group": "cluster:Khyentse_Vision_Project__098",
+     "stratum": "Khyentse_Vision_Project",
+     "src_sha256": "b0c0f7bd79b9a209"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__005:B",
+     "group": "cluster:Lotsawa_House__005",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "a975c49b22b26a74"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__008:B",
+     "group": "cluster:Lotsawa_House__008",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "33689b781683ca1d"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__032:B",
+     "group": "cluster:Lotsawa_House__032",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "58a4ecb9aecca2c4"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__056:B",
+     "group": "cluster:Lotsawa_House__056",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "2d79aad6e3b5f7c0"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__067:B",
+     "group": "cluster:Lotsawa_House__067",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "01890557c9ad6ca6"
+    },
+    {
+     "id": "bo_mitra:Lotsawa_House__074:B",
+     "group": "cluster:Lotsawa_House__074",
+     "stratum": "Lotsawa_House",
+     "src_sha256": "63704fb43d85c1a5"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__006:B",
+     "group": "cluster:Tsadra_Foundation__006",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "26037ebd066519fb"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__021:B",
+     "group": "cluster:Tsadra_Foundation__021",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "fc2e3abd2cffd6ec"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__047:B",
+     "group": "cluster:Tsadra_Foundation__047",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "3ab563d96b259fdd"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__060:B",
+     "group": "cluster:Tsadra_Foundation__060",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "b2d6867cc3408e84"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__079:B",
+     "group": "cluster:Tsadra_Foundation__079",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "e535227b193b77a4"
+    },
+    {
+     "id": "bo_mitra:Tsadra_Foundation__094:B",
+     "group": "cluster:Tsadra_Foundation__094",
+     "stratum": "Tsadra_Foundation",
+     "src_sha256": "4862e19771819b75"
+    }
+   ]
+  }
+ }
+}

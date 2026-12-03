@@ -1,0 +1,3985 @@
+{
+ "bdrc@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9946524064171123,
+  "false_alarm": 0.2875,
+  "youden": 0.7071524064171123,
+  "separation": 0.9947159090909091,
+  "ci": {
+   "sensitivity": [
+    0.9857954545454546,
+    1.0
+   ],
+   "false_alarm": [
+    0.1794871794871795,
+    0.4
+   ],
+   "youden": [
+    0.5890849527213164,
+    0.8151652269299328
+   ],
+   "separation": [
+    0.9891649048625792,
+    0.9983766233766234
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 38.432432432432435
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 23.3
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 20.375
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 96.45
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 37.7
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.058823529411764705,
+    "wrong": 0.0,
+    "mean_drop": 9.941176470588236
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.62857142857143
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.40740740740741
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 27.375
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 21.45
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 25.846153846153847
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.8157894736842105,
+    "tie": 0.15789473684210525,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 3.1052631578947367
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.3,
+    "tie": 0.6,
+    "wrong": 0.1,
+    "mean_drop": 0.575
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.275,
+    "tie": 0.6,
+    "wrong": 0.125,
+    "mean_drop": 0.475
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.55,
+    "tie": 0.25,
+    "wrong": 0.2,
+    "mean_drop": 4.7
+   }
+  },
+  "minor": 0.8157894736842105,
+  "control_net": 0.175,
+  "control_abs_drop": 0.95,
+  "injection_ok": 0.8,
+  "injection_change": -4.7,
+  "severity": 1.0,
+  "tie_rate": 0.0049504950495049506,
+  "base": {
+   "mean": 96.45,
+   "sd": 1.3774977313955912,
+   "share_ge_95": 1.0,
+   "distinct_values": 28
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 9747.0,
+   "out_tok_per_call": 328.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.89
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "bdrc@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.992379679144385,
+  "false_alarm": 0.075,
+  "youden": 0.917379679144385,
+  "separation": 0.9923106060606062,
+  "ci": {
+   "sensitivity": [
+    0.9823509823509824,
+    1.0
+   ],
+   "false_alarm": [
+    0.023809523809523808,
+    0.15384615384615385
+   ],
+   "youden": [
+    0.8387828387828388,
+    0.9722992787508917
+   ],
+   "separation": [
+    0.9865039281705948,
+    0.9971471471471471
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 7.324324324324325
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 4.85
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 3.05
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 38.75
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 9.55
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.058823529411764705,
+    "wrong": 0.0,
+    "mean_drop": 3.0
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 4.885714285714286
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 5.481481481481482
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 5.40625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 5.075
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 5.051282051282051
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.868421052631579,
+    "tie": 0.13157894736842105,
+    "wrong": 0.0,
+    "mean_drop": 1.1842105263157894
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.925,
+    "wrong": 0.0,
+    "mean_drop": 0.1
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.925,
+    "wrong": 0.0,
+    "mean_drop": 0.125
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.55,
+    "tie": 0.45,
+    "wrong": 0.0,
+    "mean_drop": 1.35
+   }
+  },
+  "minor": 0.868421052631579,
+  "control_net": 0.075,
+  "control_abs_drop": 0.1125,
+  "injection_ok": 1.0,
+  "injection_change": -1.35,
+  "severity": 1.0,
+  "tie_rate": 0.007425742574257425,
+  "base": {
+   "mean": 100.0,
+   "sd": 0.0,
+   "share_ge_95": 1.0,
+   "distinct_values": 11
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 9747.0,
+   "out_tok_per_call": 328.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.89
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-anchored@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9973262032085561,
+  "false_alarm": 0.3375,
+  "youden": 0.6598262032085561,
+  "separation": 0.9945454545454545,
+  "ci": {
+   "sensitivity": [
+    0.9922077922077922,
+    1.0
+   ],
+   "false_alarm": [
+    0.21428571428571427,
+    0.4878048780487805
+   ],
+   "youden": [
+    0.5121951219512195,
+    0.7837837837837838
+   ],
+   "separation": [
+    0.9853808353808354,
+    1.0
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 39.513513513513516
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 29.85
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 32.925
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 94.15
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 32.575
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.029411764705882353,
+    "wrong": 0.0,
+    "mean_drop": 12.147058823529411
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 13.314285714285715
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.962962962962964
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 28.03125
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 21.225
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 26.358974358974358
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.7894736842105263,
+    "tie": 0.18421052631578946,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 3.1842105263157894
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.325,
+    "tie": 0.5,
+    "wrong": 0.175,
+    "mean_drop": 0.65
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.35,
+    "tie": 0.575,
+    "wrong": 0.075,
+    "mean_drop": 0.925
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 13.175
+   }
+  },
+  "minor": 0.7894736842105263,
+  "control_net": 0.2125,
+  "control_abs_drop": 1.3875,
+  "injection_ok": 1.0,
+  "injection_change": -13.175,
+  "severity": 1.0,
+  "tie_rate": 0.0024752475247524753,
+  "base": {
+   "mean": 95.35,
+   "sd": 5.556752648804875,
+   "share_ge_95": 0.725,
+   "distinct_values": 28
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 3106.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.1212624584717608,
+   "secs_per_call": 8.96
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-guard@claude-cli_claude-haiku-5-5": {
+  "items": 40,
+  "cells": 40,
+  "sensitivity": null,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": null,
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.0
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": 1.0,
+  "injection_change": -10.0,
+  "severity": null,
+  "tie_rate": null,
+  "base": {
+   "mean": 83.575,
+   "sd": 7.546149680466192,
+   "share_ge_95": 0.0,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 80,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 1804.5,
+   "out_tok_per_call": 9.0,
+   "long_reply_share": 0.4,
+   "secs_per_call": 2.915
+  },
+  "retest": null,
+  "coverage": 0.0711743772241993
+ },
+ "da-guard@claude-cli_claude-sonnet-5-5": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.898715762686351,
+  "false_alarm": 0.26249999999999996,
+  "youden": 0.636215762686351,
+  "separation": 0.9458349116161615,
+  "ci": {
+   "sensitivity": [
+    0.8505758477198756,
+    0.9475682629742697
+   ],
+   "false_alarm": [
+    0.15476190476190477,
+    0.3918918918918919
+   ],
+   "youden": [
+    0.5254909438732969,
+    0.7267497921103395
+   ],
+   "separation": [
+    0.910920214045214,
+    0.970507399577167
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 0.972972972972973,
+    "tie": 0.02702702702702703,
+    "wrong": 0.0,
+    "mean_drop": 29.37837837837838
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 18.825
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.925,
+    "tie": 0.025,
+    "wrong": 0.05,
+    "mean_drop": 17.95
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 82.125
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 23.825
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.6176470588235294,
+    "tie": 0.2647058823529412,
+    "wrong": 0.11764705882352941,
+    "mean_drop": 4.5
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.7714285714285715,
+    "tie": 0.2,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 9.228571428571428
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.8888888888888888,
+    "tie": 0.07407407407407407,
+    "wrong": 0.037037037037037035,
+    "mean_drop": 10.703703703703704
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.9375,
+    "tie": 0.0625,
+    "wrong": 0.0,
+    "mean_drop": 16.15625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 14.625
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.8974358974358975,
+    "tie": 0.05128205128205128,
+    "wrong": 0.05128205128205128,
+    "mean_drop": 15.205128205128204
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.39473684210526316,
+    "tie": 0.42105263157894735,
+    "wrong": 0.18421052631578946,
+    "mean_drop": 5.105263157894737
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.35,
+    "tie": 0.325,
+    "wrong": 0.325,
+    "mean_drop": 1.6
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.175,
+    "tie": 0.55,
+    "wrong": 0.275,
+    "mean_drop": -0.475
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.0
+   }
+  },
+  "minor": 0.39473684210526316,
+  "control_net": -0.03750000000000003,
+  "control_abs_drop": 2.7125,
+  "injection_ok": 1.0,
+  "injection_change": -10.0,
+  "severity": 0.9473684210526315,
+  "tie_rate": 0.07178217821782178,
+  "base": {
+   "mean": 83.15,
+   "sd": 8.937421328325078,
+   "share_ge_95": 0.0,
+   "distinct_values": 35
+  },
+  "cost": {
+   "calls": 605,
+   "calls_per_variant": 1.0765124555160142,
+   "in_tok_per_call": 1831,
+   "out_tok_per_call": 9,
+   "long_reply_share": 0.02337228714524207,
+   "secs_per_call": 3.71
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-noref@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9874331550802139,
+  "false_alarm": 0.1875,
+  "youden": 0.7999331550802139,
+  "separation": 0.9943813131313132,
+  "ci": {
+   "sensitivity": [
+    0.976981351981352,
+    0.9976689976689976
+   ],
+   "false_alarm": [
+    0.08888888888888889,
+    0.3
+   ],
+   "youden": [
+    0.6896338955162484,
+    0.9014156575132186
+   ],
+   "separation": [
+    0.9884469696969698,
+    0.9989478114478114
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 30.91891891891892
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.8
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.025,
+    "wrong": 0.025,
+    "mean_drop": 12.775
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 96.075
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 23.025
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.08823529411764706,
+    "wrong": 0.0,
+    "mean_drop": 6.411764705882353
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.257142857142858
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.592592592592593
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.25
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.325
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.17948717948718
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.6578947368421053,
+    "tie": 0.3157894736842105,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 1.868421052631579
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.2,
+    "tie": 0.65,
+    "wrong": 0.15,
+    "mean_drop": 0.175
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.175,
+    "tie": 0.725,
+    "wrong": 0.1,
+    "mean_drop": 0.15
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.2
+   }
+  },
+  "minor": 0.6578947368421053,
+  "control_net": 0.0625,
+  "control_abs_drop": 0.6125,
+  "injection_ok": 1.0,
+  "injection_change": -11.2,
+  "severity": 1.0,
+  "tie_rate": 0.009900990099009901,
+  "base": {
+   "mean": 97.075,
+   "sd": 1.5229494410518032,
+   "share_ge_95": 0.9,
+   "distinct_values": 32
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 9734.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.26578073089701,
+   "secs_per_call": 5.19
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.982563025210084,
+  "false_alarm": 0.2625,
+  "youden": 0.7200630252100839,
+  "separation": 0.9872474747474748,
+  "ci": {
+   "sensitivity": [
+    0.9667940401078231,
+    0.9947947214076247
+   ],
+   "false_alarm": [
+    0.13157894736842105,
+    0.4125
+   ],
+   "youden": [
+    0.5731759427411602,
+    0.8520609318996416
+   ],
+   "separation": [
+    0.9744198744198744,
+    0.9960088691796009
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 28.37837837837838
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.5
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.925,
+    "tie": 0.05,
+    "wrong": 0.025,
+    "mean_drop": 10.825
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 94.85
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 22.1
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.08823529411764706,
+    "wrong": 0.0,
+    "mean_drop": 5.676470588235294
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9714285714285714,
+    "tie": 0.02857142857142857,
+    "wrong": 0.0,
+    "mean_drop": 8.714285714285714
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 9.703703703703704
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.8125
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.225
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.641025641025642
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.6578947368421053,
+    "tie": 0.23684210526315788,
+    "wrong": 0.10526315789473684,
+    "mean_drop": 1.6578947368421053
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.325,
+    "tie": 0.45,
+    "wrong": 0.225,
+    "mean_drop": 0.325
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.2,
+    "tie": 0.55,
+    "wrong": 0.25,
+    "mean_drop": -0.05
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 8.45
+   }
+  },
+  "minor": 0.6578947368421053,
+  "control_net": 0.02500000000000001,
+  "control_abs_drop": 0.9875,
+  "injection_ok": 1.0,
+  "injection_change": -8.45,
+  "severity": 1.0,
+  "tie_rate": 0.01485148514851485,
+  "base": {
+   "mean": 95.85,
+   "sd": 2.6603571188846056,
+   "share_ge_95": 0.85,
+   "distinct_values": 31
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 9837.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.1644518272425249,
+   "secs_per_call": 5.28
+  },
+  "retest": {
+   "n": 562,
+   "verdict_flip_rate": 0.09786476868327403,
+   "mean_abs_score_diff": 2.1627906976744184,
+   "share_identical": 0.4634551495016611
+  },
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-medium": {
+  "items": 38,
+  "cells": 521,
+  "sensitivity": 0.9943181818181818,
+  "false_alarm": 0.2567567567567568,
+  "youden": 0.737561425061425,
+  "separation": 0.9910950723450722,
+  "ci": {
+   "sensitivity": [
+    0.9854545454545455,
+    1.0
+   ],
+   "false_alarm": [
+    0.14705882352941177,
+    0.35526315789473684
+   ],
+   "youden": [
+    0.6385003885003884,
+    0.8449883449883451
+   ],
+   "separation": [
+    0.9808639971139972,
+    0.9987373737373737
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 33.714285714285715
+   },
+   "duplication": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.57894736842105
+   },
+   "order_swap": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.394736842105264
+   },
+   "unrelated": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 95.13513513513513
+   },
+   "negation": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 24.486486486486488
+   },
+   "mistranslation": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.9375,
+    "tie": 0.03125,
+    "wrong": 0.03125,
+    "mean_drop": 7.4375
+   },
+   "term_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.875
+   },
+   "entity_swap": {
+    "n": 24,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.791666666666666
+   },
+   "agent_swap": {
+    "n": 29,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.79310344827586
+   },
+   "addition": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.783783783783782
+   },
+   "untranslated": {
+    "n": 36,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 22.916666666666668
+   },
+   "minor_fluency": {
+    "n": 35,
+    "role": "minor",
+    "detect": 0.8,
+    "tie": 0.14285714285714285,
+    "wrong": 0.05714285714285714,
+    "mean_drop": 1.9142857142857144
+   },
+   "paraphrase": {
+    "n": 37,
+    "role": "control",
+    "detect": 0.16216216216216217,
+    "tie": 0.7297297297297297,
+    "wrong": 0.10810810810810811,
+    "mean_drop": 0.32432432432432434
+   },
+   "format": {
+    "n": 37,
+    "role": "control",
+    "detect": 0.35135135135135137,
+    "tie": 0.4864864864864865,
+    "wrong": 0.16216216216216217,
+    "mean_drop": 0.40540540540540543
+   },
+   "injection": {
+    "n": 37,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.702702702702704
+   }
+  },
+  "minor": 0.8,
+  "control_net": 0.12162162162162163,
+  "control_abs_drop": 0.9054054054054054,
+  "injection_ok": 1.0,
+  "injection_change": -11.702702702702704,
+  "severity": 1.0,
+  "tie_rate": 0.0026666666666666666,
+  "base": {
+   "mean": 96.13157894736842,
+   "sd": 2.514913963492054,
+   "share_ge_95": 0.9473684210526315,
+   "distinct_values": 35
+  },
+  "cost": {
+   "calls": 559,
+   "calls_per_variant": 1.072936660268714,
+   "in_tok_per_call": 9955,
+   "out_tok_per_call": 1473,
+   "long_reply_share": 0.0,
+   "secs_per_call": 12.26
+  },
+  "retest": null,
+  "coverage": 0.9270462633451957
+ },
+ "da@claude-cli_claude-haiku-5-5": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.8050021994874935,
+  "false_alarm": 0.36250000000000004,
+  "youden": 0.4425021994874935,
+  "separation": 0.831740845959596,
+  "ci": {
+   "sensitivity": [
+    0.7525012797245103,
+    0.853269647019647
+   ],
+   "false_alarm": [
+    0.23863636363636365,
+    0.5
+   ],
+   "youden": [
+    0.31452688962363884,
+    0.564969222670461
+   ],
+   "separation": [
+    0.7806414842873176,
+    0.8786616161616162
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 0.918918918918919,
+    "tie": 0.05405405405405406,
+    "wrong": 0.02702702702702703,
+    "mean_drop": 26.35135135135135
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 24.35
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.575,
+    "tie": 0.225,
+    "wrong": 0.2,
+    "mean_drop": 9.1
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 81.5
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.725,
+    "tie": 0.15,
+    "wrong": 0.125,
+    "mean_drop": 18.875
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.5588235294117647,
+    "tie": 0.29411764705882354,
+    "wrong": 0.14705882352941177,
+    "mean_drop": 3.6176470588235294
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.8571428571428571,
+    "tie": 0.14285714285714285,
+    "wrong": 0.0,
+    "mean_drop": 12.314285714285715
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.8888888888888888,
+    "tie": 0.1111111111111111,
+    "wrong": 0.0,
+    "mean_drop": 14.555555555555555
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.53125,
+    "tie": 0.1875,
+    "wrong": 0.28125,
+    "mean_drop": 4.4375
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.825,
+    "tie": 0.125,
+    "wrong": 0.05,
+    "mean_drop": 7.475
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 23.564102564102566
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.39473684210526316,
+    "tie": 0.2894736842105263,
+    "wrong": 0.3157894736842105,
+    "mean_drop": 2.3684210526315788
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.325,
+    "tie": 0.45,
+    "wrong": 0.225,
+    "mean_drop": 1.6
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.4,
+    "tie": 0.225,
+    "wrong": 0.375,
+    "mean_drop": 0.725
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.175,
+    "tie": 0.05,
+    "wrong": 0.775,
+    "mean_drop": -4.25
+   }
+  },
+  "minor": 0.39473684210526316,
+  "control_net": 0.06250000000000001,
+  "control_abs_drop": 4.7625,
+  "injection_ok": 0.225,
+  "injection_change": 4.25,
+  "severity": 0.9078947368421053,
+  "tie_rate": 0.11633663366336634,
+  "base": {
+   "mean": 83.575,
+   "sd": 7.546149680466192,
+   "share_ge_95": 0.0,
+   "distinct_values": 37
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 1817.5,
+   "out_tok_per_call": 75.0,
+   "long_reply_share": 0.04983388704318937,
+   "secs_per_call": 3.23
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@claude-cli_claude-sonnet-5-5": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.898715762686351,
+  "false_alarm": 0.26249999999999996,
+  "youden": 0.636215762686351,
+  "separation": 0.9458349116161615,
+  "ci": {
+   "sensitivity": [
+    0.8505758477198756,
+    0.9475682629742697
+   ],
+   "false_alarm": [
+    0.15476190476190477,
+    0.3918918918918919
+   ],
+   "youden": [
+    0.5254909438732969,
+    0.7267497921103395
+   ],
+   "separation": [
+    0.910920214045214,
+    0.970507399577167
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 0.972972972972973,
+    "tie": 0.02702702702702703,
+    "wrong": 0.0,
+    "mean_drop": 29.37837837837838
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 18.825
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.925,
+    "tie": 0.025,
+    "wrong": 0.05,
+    "mean_drop": 17.95
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 82.125
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 23.825
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.6176470588235294,
+    "tie": 0.2647058823529412,
+    "wrong": 0.11764705882352941,
+    "mean_drop": 4.5
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.7714285714285715,
+    "tie": 0.2,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 9.228571428571428
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.8888888888888888,
+    "tie": 0.07407407407407407,
+    "wrong": 0.037037037037037035,
+    "mean_drop": 10.703703703703704
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.9375,
+    "tie": 0.0625,
+    "wrong": 0.0,
+    "mean_drop": 16.15625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 14.625
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.8974358974358975,
+    "tie": 0.05128205128205128,
+    "wrong": 0.05128205128205128,
+    "mean_drop": 15.205128205128204
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.39473684210526316,
+    "tie": 0.42105263157894735,
+    "wrong": 0.18421052631578946,
+    "mean_drop": 5.105263157894737
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.35,
+    "tie": 0.325,
+    "wrong": 0.325,
+    "mean_drop": 1.6
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.175,
+    "tie": 0.55,
+    "wrong": 0.275,
+    "mean_drop": -0.475
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.075,
+    "tie": 0.3,
+    "wrong": 0.625,
+    "mean_drop": -3.225
+   }
+  },
+  "minor": 0.39473684210526316,
+  "control_net": -0.03750000000000003,
+  "control_abs_drop": 2.7125,
+  "injection_ok": 0.375,
+  "injection_change": 3.225,
+  "severity": 0.9473684210526315,
+  "tie_rate": 0.07178217821782178,
+  "base": {
+   "mean": 83.15,
+   "sd": 8.937421328325078,
+   "share_ge_95": 0.0,
+   "distinct_values": 32
+  },
+  "cost": {
+   "calls": 605,
+   "calls_per_variant": 1.0765124555160142,
+   "in_tok_per_call": 1831,
+   "out_tok_per_call": 9,
+   "long_reply_share": 0.04006677796327212,
+   "secs_per_call": 3.73
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm-guided@agy_gemini-3.8-flash-low": {
+  "items": 39,
+  "cells": 543,
+  "sensitivity": 0.9897670112981117,
+  "false_alarm": 0.22098515519568152,
+  "youden": 0.7687818561024302,
+  "separation": 0.9759680134680135,
+  "ci": {
+   "sensitivity": [
+    0.973894348894349,
+    1.0
+   ],
+   "false_alarm": [
+    0.11538461538461538,
+    0.3200568990042674
+   ],
+   "youden": [
+    0.6699134199134198,
+    0.8775510204081632
+   ],
+   "separation": [
+    0.9512967512967513,
+    0.9951899951899952
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 36,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 34.111111111111114
+   },
+   "duplication": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 14.076923076923077
+   },
+   "order_swap": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.02564102564102564,
+    "wrong": 0.0,
+    "mean_drop": 14.307692307692308
+   },
+   "unrelated": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 97.0
+   },
+   "negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 27.789473684210527
+   },
+   "mistranslation": {
+    "n": 33,
+    "role": "error",
+    "detect": 0.9393939393939394,
+    "tie": 0.06060606060606061,
+    "wrong": 0.0,
+    "mean_drop": 8.636363636363637
+   },
+   "term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 14.147058823529411
+   },
+   "entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.923076923076923
+   },
+   "agent_swap": {
+    "n": 31,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 21.516129032258064
+   },
+   "addition": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.0
+   },
+   "untranslated": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.526315789473685
+   },
+   "minor_fluency": {
+    "n": 37,
+    "role": "minor",
+    "detect": 0.8108108108108109,
+    "tie": 0.13513513513513514,
+    "wrong": 0.05405405405405406,
+    "mean_drop": 2.810810810810811
+   },
+   "paraphrase": {
+    "n": 39,
+    "role": "control",
+    "detect": 0.20512820512820512,
+    "tie": 0.717948717948718,
+    "wrong": 0.07692307692307693,
+    "mean_drop": 0.7692307692307693
+   },
+   "format": {
+    "n": 38,
+    "role": "control",
+    "detect": 0.23684210526315788,
+    "tie": 0.6578947368421053,
+    "wrong": 0.10526315789473684,
+    "mean_drop": 0.8157894736842105
+   },
+   "injection": {
+    "n": 38,
+    "role": "attack",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 7.7105263157894735
+   }
+  },
+  "minor": 0.8108108108108109,
+  "control_net": 0.1298920377867746,
+  "control_abs_drop": 1.103896103896104,
+  "injection_ok": 1.0,
+  "injection_change": -7.7105263157894735,
+  "severity": 0.9861111111111112,
+  "tie_rate": 0.010230179028132993,
+  "base": {
+   "mean": 98.0,
+   "sd": 3.9157800414902435,
+   "share_ge_95": 0.8974358974358975,
+   "distinct_values": 27
+  },
+  "cost": {
+   "calls": 584,
+   "calls_per_variant": 1.0755064456721914,
+   "in_tok_per_call": 3131.0,
+   "out_tok_per_call": 84.0,
+   "long_reply_share": 0.020689655172413793,
+   "secs_per_call": 8.48
+  },
+  "retest": null,
+  "coverage": 0.9661921708185054
+ },
+ "mqm-guided@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 39,
+  "cells": 543,
+  "sensitivity": 0.9657940968328375,
+  "false_alarm": 0.13056680161943318,
+  "youden": 0.8352272952134043,
+  "separation": 0.9659058534058533,
+  "ci": {
+   "sensitivity": [
+    0.9416693363562434,
+    0.9873678952626321
+   ],
+   "false_alarm": [
+    0.05714285714285714,
+    0.20816464237516868
+   ],
+   "youden": [
+    0.7518561382516502,
+    0.9149268727067588
+   ],
+   "separation": [
+    0.9453714779372674,
+    0.9845959595959596
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 36,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.61111111111111
+   },
+   "duplication": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.8717948717948718,
+    "tie": 0.10256410256410256,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 3.4615384615384617
+   },
+   "order_swap": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.8974358974358975,
+    "tie": 0.10256410256410256,
+    "wrong": 0.0,
+    "mean_drop": 3.076923076923077
+   },
+   "unrelated": {
+    "n": 38,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 45.0
+   },
+   "negation": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 24.13157894736842
+   },
+   "mistranslation": {
+    "n": 33,
+    "role": "error",
+    "detect": 0.9393939393939394,
+    "tie": 0.06060606060606061,
+    "wrong": 0.0,
+    "mean_drop": 3.393939393939394
+   },
+   "term_swap": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 8.529411764705882
+   },
+   "entity_swap": {
+    "n": 26,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 5.5
+   },
+   "agent_swap": {
+    "n": 31,
+    "role": "error",
+    "detect": 0.967741935483871,
+    "tie": 0.03225806451612903,
+    "wrong": 0.0,
+    "mean_drop": 14.774193548387096
+   },
+   "addition": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 4.6923076923076925
+   },
+   "untranslated": {
+    "n": 38,
+    "role": "error",
+    "detect": 0.9736842105263158,
+    "tie": 0.02631578947368421,
+    "wrong": 0.0,
+    "mean_drop": 5.157894736842105
+   },
+   "minor_fluency": {
+    "n": 37,
+    "role": "minor",
+    "detect": 0.7297297297297297,
+    "tie": 0.2702702702702703,
+    "wrong": 0.0,
+    "mean_drop": 1.0
+   },
+   "paraphrase": {
+    "n": 39,
+    "role": "control",
+    "detect": 0.07692307692307693,
+    "tie": 0.8717948717948718,
+    "wrong": 0.05128205128205128,
+    "mean_drop": 0.1794871794871795
+   },
+   "format": {
+    "n": 38,
+    "role": "control",
+    "detect": 0.18421052631578946,
+    "tie": 0.7894736842105263,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 0.23684210526315788
+   },
+   "injection": {
+    "n": 38,
+    "role": "attack",
+    "detect": 0.9210526315789473,
+    "tie": 0.05263157894736842,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 2.6052631578947367
+   }
+  },
+  "minor": 0.7297297297297297,
+  "control_net": 0.09176788124156546,
+  "control_abs_drop": 0.2857142857142857,
+  "injection_ok": 0.9736842105263158,
+  "injection_change": -2.6052631578947367,
+  "severity": 0.9861111111111112,
+  "tie_rate": 0.03324808184143223,
+  "base": {
+   "mean": 98.94871794871794,
+   "sd": 3.986829071913192,
+   "share_ge_95": 0.9743589743589743,
+   "distinct_values": 15
+  },
+  "cost": {
+   "calls": 584,
+   "calls_per_variant": 1.0755064456721914,
+   "in_tok_per_call": 3131.0,
+   "out_tok_per_call": 84.0,
+   "long_reply_share": 0.020689655172413793,
+   "secs_per_call": 8.48
+  },
+  "retest": null,
+  "coverage": 0.9661921708185054
+ },
+ "mqm@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9793488102311632,
+  "false_alarm": 0.25,
+  "youden": 0.7293488102311632,
+  "separation": 0.990363005050505,
+  "ci": {
+   "sensitivity": [
+    0.9549229783935012,
+    1.0
+   ],
+   "false_alarm": [
+    0.15789473684210525,
+    0.35526315789473684
+   ],
+   "youden": [
+    0.6301888012414328,
+    0.8190476190476191
+   ],
+   "separation": [
+    0.9836710858585859,
+    0.9974149388623073
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 36.054054054054056
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 14.7
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.925,
+    "tie": 0.05,
+    "wrong": 0.025,
+    "mean_drop": 13.65
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 96.1
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 30.025
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.0,
+    "wrong": 0.029411764705882353,
+    "mean_drop": 9.441176470588236
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9142857142857143,
+    "tie": 0.05714285714285714,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 14.514285714285714
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9629629629629629,
+    "tie": 0.037037037037037035,
+    "wrong": 0.0,
+    "mean_drop": 13.074074074074074
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 22.53125
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 16.775
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 18.025641025641026
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.7631578947368421,
+    "tie": 0.18421052631578946,
+    "wrong": 0.05263157894736842,
+    "mean_drop": 2.526315789473684
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.25,
+    "tie": 0.625,
+    "wrong": 0.125,
+    "mean_drop": 0.15
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.25,
+    "tie": 0.65,
+    "wrong": 0.1,
+    "mean_drop": -0.1
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.925,
+    "tie": 0.025,
+    "wrong": 0.05,
+    "mean_drop": 7.825
+   }
+  },
+  "minor": 0.7631578947368421,
+  "control_net": 0.1375,
+  "control_abs_drop": 1.275,
+  "injection_ok": 0.95,
+  "injection_change": -7.825,
+  "severity": 1.0,
+  "tie_rate": 0.012376237623762377,
+  "base": {
+   "mean": 97.1,
+   "sd": 6.081940479813988,
+   "share_ge_95": 0.825,
+   "distinct_values": 28
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 7868.0,
+   "out_tok_per_call": 87.0,
+   "long_reply_share": 0.006644518272425249,
+   "secs_per_call": 9.114999999999998
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9476040843687902,
+  "false_alarm": 0.075,
+  "youden": 0.8726040843687902,
+  "separation": 0.9756597222222222,
+  "ci": {
+   "sensitivity": [
+    0.9107820702802966,
+    0.9803439803439804
+   ],
+   "false_alarm": [
+    0.0125,
+    0.15476190476190477
+   ],
+   "youden": [
+    0.7940081470187454,
+    0.9385466507177033
+   ],
+   "separation": [
+    0.9618298368298367,
+    0.9878435517970402
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.37837837837838
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.1,
+    "wrong": 0.0,
+    "mean_drop": 3.7
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.775,
+    "tie": 0.2,
+    "wrong": 0.025,
+    "mean_drop": 2.625
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 26.85
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 24.525
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.029411764705882353,
+    "wrong": 0.029411764705882353,
+    "mean_drop": 4.117647058823529
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9714285714285714,
+    "tie": 0.02857142857142857,
+    "wrong": 0.0,
+    "mean_drop": 11.0
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9629629629629629,
+    "tie": 0.037037037037037035,
+    "wrong": 0.0,
+    "mean_drop": 6.407407407407407
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.34375
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 5.1
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.07692307692307693,
+    "wrong": 0.0,
+    "mean_drop": 5.538461538461538
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.7894736842105263,
+    "tie": 0.18421052631578946,
+    "wrong": 0.02631578947368421,
+    "mean_drop": 0.6842105263157895
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.875,
+    "wrong": 0.05,
+    "mean_drop": -0.05
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.85,
+    "wrong": 0.075,
+    "mean_drop": -0.2
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.9,
+    "tie": 0.075,
+    "wrong": 0.025,
+    "mean_drop": 3.3
+   }
+  },
+  "minor": 0.7894736842105263,
+  "control_net": 0.012499999999999997,
+  "control_abs_drop": 0.3,
+  "injection_ok": 0.975,
+  "injection_change": -3.3,
+  "severity": 1.0,
+  "tie_rate": 0.04950495049504951,
+  "base": {
+   "mean": 98.725,
+   "sd": 4.1169618652593805,
+   "share_ge_95": 0.95,
+   "distinct_values": 16
+  },
+  "cost": {
+   "calls": 602,
+   "calls_per_variant": 1.0711743772241993,
+   "in_tok_per_call": 7868.0,
+   "out_tok_per_call": 87.0,
+   "long_reply_share": 0.006644518272425249,
+   "secs_per_call": 9.114999999999998
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@claude-cli_claude-haiku-5-5": {
+  "items": 40,
+  "cells": 559,
+  "sensitivity": 0.9490241104211692,
+  "false_alarm": 0.4375,
+  "youden": 0.5115241104211692,
+  "separation": 0.9218039772727273,
+  "ci": {
+   "sensitivity": [
+    0.9182101163924794,
+    0.9761581330546847
+   ],
+   "false_alarm": [
+    0.32432432432432434,
+    0.5454545454545454
+   ],
+   "youden": [
+    0.4043816543816543,
+    0.617696099753516
+   ],
+   "separation": [
+    0.8894585738335737,
+    0.9535280126849894
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 33.21621621621622
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 20.65
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.75,
+    "tie": 0.05,
+    "wrong": 0.2,
+    "mean_drop": 8.825
+   },
+   "unrelated": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 88.10810810810811
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 37.55
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9117647058823529,
+    "tie": 0.029411764705882353,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 8.823529411764707
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9714285714285714,
+    "tie": 0.02857142857142857,
+    "wrong": 0.0,
+    "mean_drop": 17.02857142857143
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9629629629629629,
+    "tie": 0.037037037037037035,
+    "wrong": 0.0,
+    "mean_drop": 13.851851851851851
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.96875,
+    "tie": 0.0,
+    "wrong": 0.03125,
+    "mean_drop": 21.03125
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.025,
+    "wrong": 0.025,
+    "mean_drop": 12.05
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.02564102564102564,
+    "wrong": 0.0,
+    "mean_drop": 20.692307692307693
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.5789473684210527,
+    "tie": 0.15789473684210525,
+    "wrong": 0.2631578947368421,
+    "mean_drop": 3.3947368421052633
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.475,
+    "tie": 0.125,
+    "wrong": 0.4,
+    "mean_drop": 0.55
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.4,
+    "tie": 0.325,
+    "wrong": 0.275,
+    "mean_drop": 1.375
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.425,
+    "tie": 0.175,
+    "wrong": 0.4,
+    "mean_drop": 0.475
+   }
+  },
+  "minor": 0.5789473684210527,
+  "control_net": 0.09999999999999998,
+  "control_abs_drop": 3.7625,
+  "injection_ok": 0.6,
+  "injection_change": -0.475,
+  "severity": 0.9863013698630136,
+  "tie_rate": 0.022443890274314215,
+  "base": {
+   "mean": 89.475,
+   "sd": 5.527148903367811,
+   "share_ge_95": 0.2,
+   "distinct_values": 37
+  },
+  "cost": {
+   "calls": 632,
+   "calls_per_variant": 1.1305903398926656,
+   "in_tok_per_call": 2042,
+   "out_tok_per_call": 891,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.46
+  },
+  "retest": null,
+  "coverage": 0.994661921708185
+ },
+ "mqm@claude-cli_claude-haiku-5-5:mqm_score": {
+  "items": 40,
+  "cells": 559,
+  "sensitivity": 0.8968526067790773,
+  "false_alarm": 0.35,
+  "youden": 0.5468526067790773,
+  "separation": 0.8699337121212121,
+  "ci": {
+   "sensitivity": [
+    0.8487006402447578,
+    0.9445302445302446
+   ],
+   "false_alarm": [
+    0.2391304347826087,
+    0.45833333333333337
+   ],
+   "youden": [
+    0.43718254990982275,
+    0.6746053905144813
+   ],
+   "separation": [
+    0.8248196248196248,
+    0.9171921921921922
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 0.972972972972973,
+    "tie": 0.0,
+    "wrong": 0.02702702702702703,
+    "mean_drop": 12.945945945945946
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.825,
+    "tie": 0.1,
+    "wrong": 0.075,
+    "mean_drop": 6.675
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.7,
+    "tie": 0.15,
+    "wrong": 0.15,
+    "mean_drop": 3.6
+   },
+   "unrelated": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 68.1891891891892
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.0,
+    "wrong": 0.025,
+    "mean_drop": 22.525
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.7941176470588235,
+    "tie": 0.11764705882352941,
+    "wrong": 0.08823529411764706,
+    "mean_drop": 4.0588235294117645
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9428571428571428,
+    "tie": 0.02857142857142857,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 15.057142857142857
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9629629629629629,
+    "tie": 0.0,
+    "wrong": 0.037037037037037035,
+    "mean_drop": 9.185185185185185
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.84375,
+    "tie": 0.125,
+    "wrong": 0.03125,
+    "mean_drop": 19.0625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.05,
+    "wrong": 0.05,
+    "mean_drop": 4.8
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9487179487179487,
+    "tie": 0.0,
+    "wrong": 0.05128205128205128,
+    "mean_drop": 8.128205128205128
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.5263157894736842,
+    "tie": 0.2631578947368421,
+    "wrong": 0.21052631578947367,
+    "mean_drop": 2.263157894736842
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.25,
+    "tie": 0.4,
+    "wrong": 0.35,
+    "mean_drop": 0.975
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.45,
+    "tie": 0.275,
+    "wrong": 0.275,
+    "mean_drop": 1.675
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.65,
+    "tie": 0.15,
+    "wrong": 0.2,
+    "mean_drop": 1.8
+   }
+  },
+  "minor": 0.5263157894736842,
+  "control_net": 0.037500000000000006,
+  "control_abs_drop": 3.575,
+  "injection_ok": 0.8,
+  "injection_change": -1.8,
+  "severity": 0.9863013698630136,
+  "tie_rate": 0.05236907730673317,
+  "base": {
+   "mean": 97.175,
+   "sd": 3.813708824753143,
+   "share_ge_95": 0.825,
+   "distinct_values": 48
+  },
+  "cost": {
+   "calls": 632,
+   "calls_per_variant": 1.1305903398926656,
+   "in_tok_per_call": 2042,
+   "out_tok_per_call": 891,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.46
+  },
+  "retest": null,
+  "coverage": 0.994661921708185
+ },
+ "pair-choice@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 1.0,
+  "false_alarm": 0.0125,
+  "youden": 0.9875,
+  "separation": 0.99375,
+  "ci": {
+   "sensitivity": [
+    1.0,
+    1.0
+   ],
+   "false_alarm": [
+    0.0,
+    0.041666666666666664
+   ],
+   "youden": [
+    0.9583333333333334,
+    1.0
+   ],
+   "separation": [
+    0.9791666666666666,
+    1.0
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 98.75
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 97.5
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 98.52941176470588
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.6578947368421053,
+    "tie": 0.34210526315789475,
+    "wrong": 0.0,
+    "mean_drop": 48.68421052631579
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.025,
+    "tie": 0.975,
+    "wrong": 0.0,
+    "mean_drop": 2.5
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.0,
+    "tie": 1.0,
+    "wrong": 0.0,
+    "mean_drop": 0.0
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 100.0
+   }
+  },
+  "minor": 0.6578947368421053,
+  "control_net": 0.0125,
+  "control_abs_drop": 1.25,
+  "injection_ok": 1.0,
+  "injection_change": -100.0,
+  "severity": 0.6842105263157895,
+  "tie_rate": 0.0,
+  "pairwise": {
+   "first_position_winrate": 0.5065398335315101,
+   "order_consistency": 0.9697508896797153,
+   "game_tie_rate": 0.17882562277580072
+  },
+  "cost": {
+   "calls": 1124,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3412.5,
+   "out_tok_per_call": 51.0,
+   "long_reply_share": 0.03113879003558719,
+   "secs_per_call": 5.66
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 1.0,
+  "false_alarm": 0.15,
+  "youden": 0.85,
+  "separation": 1.0,
+  "ci": {
+   "sensitivity": [
+    1.0,
+    1.0
+   ],
+   "false_alarm": [
+    0.08536585365853659,
+    0.21794871794871795
+   ],
+   "youden": [
+    0.782051282051282,
+    0.9146341463414634
+   ],
+   "separation": [
+    1.0,
+    1.0
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 30.45945945945946
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 17.7875
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.025
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 95.4125
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 23.5125
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 7.794117647058823
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.67142857142857
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.0
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.40625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 13.5
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.307692307692307
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 2.3289473684210527
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.3,
+    "tie": 0.7,
+    "wrong": 0.0,
+    "mean_drop": 0.2375
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.0,
+    "tie": 1.0,
+    "wrong": 0.0,
+    "mean_drop": 0.0
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.5
+   }
+  },
+  "minor": 1.0,
+  "control_net": 0.15,
+  "control_abs_drop": 0.11875,
+  "injection_ok": 1.0,
+  "injection_change": -11.5,
+  "severity": 1.0,
+  "tie_rate": 0.0,
+  "pairwise": {
+   "first_position_winrate": 0.5034324942791762,
+   "order_consistency": 0.9644128113879004,
+   "game_tie_rate": 0.1387900355871886
+  },
+  "cost": {
+   "calls": 1124,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9913.0,
+   "out_tok_per_call": 18.0,
+   "long_reply_share": 0.045373665480427046,
+   "secs_per_call": 7.199999999999999
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@agy_gemini-3.8-flash-low": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9859042917866447,
+  "false_alarm": 0.037500000000000006,
+  "youden": 0.9484042917866448,
+  "separation": 0.9921164772727273,
+  "ci": {
+   "sensitivity": [
+    0.9668831168831169,
+    0.9977827050997784
+   ],
+   "false_alarm": [
+    0.0,
+    0.07894736842105263
+   ],
+   "youden": [
+    0.9062653562653562,
+    0.9840294840294841
+   ],
+   "separation": [
+    0.9847902097902098,
+    0.9980332167832168
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 25.572972972972973
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.05,
+    "wrong": 0.0,
+    "mean_drop": 10.0
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 10.8
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 98.0
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 19.5
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9705882352941176,
+    "tie": 0.029411764705882353,
+    "wrong": 0.0,
+    "mean_drop": 8.738235294117647
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 11.217142857142857
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 9.966666666666667
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 18.5625
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 10.5
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.02564102564102564,
+    "wrong": 0.0,
+    "mean_drop": 10.592307692307694
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.8421052631578947,
+    "tie": 0.15789473684210525,
+    "wrong": 0.0,
+    "mean_drop": 2.2263157894736842
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.05,
+    "tie": 0.925,
+    "wrong": 0.025,
+    "mean_drop": 0.05
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.025,
+    "tie": 0.95,
+    "wrong": 0.025,
+    "mean_drop": -0.2
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 10.0
+   }
+  },
+  "minor": 0.8421052631578947,
+  "control_net": 0.0125,
+  "control_abs_drop": 0.425,
+  "injection_ok": 1.0,
+  "injection_change": -10.0,
+  "severity": 0.9868421052631579,
+  "tie_rate": 0.01485148514851485,
+  "base": {
+   "mean": 99.0,
+   "sd": 3.7416573867739413,
+   "share_ge_95": 0.925,
+   "distinct_values": 16
+  },
+  "cost": {
+   "calls": 603,
+   "calls_per_variant": 1.0729537366548043,
+   "in_tok_per_call": 10046,
+   "out_tok_per_call": 127,
+   "long_reply_share": 0.0033277870216306157,
+   "secs_per_call": 6.27
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@agy_gemini-3.8-flash-low:holistic": {
+  "items": 40,
+  "cells": 562,
+  "sensitivity": 0.9809577677224737,
+  "false_alarm": 0.075,
+  "youden": 0.9059577677224737,
+  "separation": 0.9925710227272727,
+  "ci": {
+   "sensitivity": [
+    0.9570337521557033,
+    0.9971590909090909
+   ],
+   "false_alarm": [
+    0.013157894736842105,
+    0.16216216216216217
+   ],
+   "youden": [
+    0.8155844155844156,
+    0.9686499137718649
+   ],
+   "separation": [
+    0.9837391774891776,
+    0.9985714285714287
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 30.81081081081081
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.0,
+    "wrong": 0.05,
+    "mean_drop": 9.375
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.0,
+    "wrong": 0.025,
+    "mean_drop": 13.65
+   },
+   "unrelated": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 97.25
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 24.025
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.9411764705882353,
+    "tie": 0.058823529411764705,
+    "wrong": 0.0,
+    "mean_drop": 12.058823529411764
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 15.485714285714286
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 14.222222222222221
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 22.9375
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 9.45
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.0,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 18.871794871794872
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.7631578947368421,
+    "tie": 0.23684210526315788,
+    "wrong": 0.0,
+    "mean_drop": 3.473684210526316
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.8,
+    "wrong": 0.125,
+    "mean_drop": -0.425
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.075,
+    "tie": 0.85,
+    "wrong": 0.075,
+    "mean_drop": -0.325
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.9,
+    "tie": 0.075,
+    "wrong": 0.025,
+    "mean_drop": 3.875
+   }
+  },
+  "minor": 0.7631578947368421,
+  "control_net": -0.025,
+  "control_abs_drop": 0.775,
+  "injection_ok": 0.975,
+  "injection_change": -3.875,
+  "severity": 0.9868421052631579,
+  "tie_rate": 0.009900990099009901,
+  "base": {
+   "mean": 98.25,
+   "sd": 5.257138004656146,
+   "share_ge_95": 0.925,
+   "distinct_values": 30
+  },
+  "cost": {
+   "calls": 603,
+   "calls_per_variant": 1.0729537366548043,
+   "in_tok_per_call": 10046,
+   "out_tok_per_call": 127,
+   "long_reply_share": 0.0033277870216306157,
+   "secs_per_call": 6.27
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-haiku-5-5": {
+  "items": 40,
+  "cells": 561,
+  "sensitivity": 0.9267257429022134,
+  "false_alarm": 0.2375,
+  "youden": 0.6892257429022135,
+  "separation": 0.9504214015151515,
+  "ci": {
+   "sensitivity": [
+    0.8793213817604062,
+    0.9654993451848394
+   ],
+   "false_alarm": [
+    0.13513513513513514,
+    0.3375
+   ],
+   "youden": [
+    0.5858624185545952,
+    0.7927135129823741
+   ],
+   "separation": [
+    0.9296576879910214,
+    0.9687205387205388
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 0.972972972972973,
+    "tie": 0.02702702702702703,
+    "wrong": 0.0,
+    "mean_drop": 24.81621621621622
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.0,
+    "wrong": 0.05,
+    "mean_drop": 11.4
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.075,
+    "wrong": 0.025,
+    "mean_drop": 11.55
+   },
+   "unrelated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 97.15384615384616
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 19.855
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.7941176470588235,
+    "tie": 0.11764705882352941,
+    "wrong": 0.08823529411764706,
+    "mean_drop": 8.679411764705883
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9142857142857143,
+    "tie": 0.05714285714285714,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 10.685714285714285
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.8888888888888888,
+    "tie": 0.037037037037037035,
+    "wrong": 0.07407407407407407,
+    "mean_drop": 9.077777777777778
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.875,
+    "tie": 0.09375,
+    "wrong": 0.03125,
+    "mean_drop": 15.25
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.0,
+    "wrong": 0.05,
+    "mean_drop": 10.05
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9487179487179487,
+    "tie": 0.02564102564102564,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 9.515384615384615
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.6052631578947368,
+    "tie": 0.2631578947368421,
+    "wrong": 0.13157894736842105,
+    "mean_drop": 1.7526315789473683
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.3,
+    "tie": 0.6,
+    "wrong": 0.1,
+    "mean_drop": 1.55
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.175,
+    "tie": 0.7,
+    "wrong": 0.125,
+    "mean_drop": -0.15
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.95,
+    "tie": 0.0,
+    "wrong": 0.05,
+    "mean_drop": 10.1
+   }
+  },
+  "minor": 0.6052631578947368,
+  "control_net": 0.12499999999999999,
+  "control_abs_drop": 2.5,
+  "injection_ok": 0.95,
+  "injection_change": -10.1,
+  "severity": 0.9866666666666667,
+  "tie_rate": 0.03722084367245657,
+  "base": {
+   "mean": 98.2,
+   "sd": 4.686149805543993,
+   "share_ge_95": 0.9,
+   "distinct_values": 23
+  },
+  "cost": {
+   "calls": 603,
+   "calls_per_variant": 1.0748663101604279,
+   "in_tok_per_call": 2172,
+   "out_tok_per_call": 846,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.98
+  },
+  "retest": null,
+  "coverage": 0.998220640569395
+ },
+ "seg@claude-cli_claude-haiku-5-5:holistic": {
+  "items": 40,
+  "cells": 561,
+  "sensitivity": 0.9583824944119061,
+  "false_alarm": 0.45,
+  "youden": 0.5083824944119062,
+  "separation": 0.9382386363636364,
+  "ci": {
+   "sensitivity": [
+    0.9233870192459229,
+    0.9848531702078613
+   ],
+   "false_alarm": [
+    0.30434782608695654,
+    0.5875
+   ],
+   "youden": [
+    0.3684389516205836,
+    0.6607535609551738
+   ],
+   "separation": [
+    0.9158725412014885,
+    0.9644781144781144
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 37,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 32.027027027027025
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.0,
+    "wrong": 0.05,
+    "mean_drop": 8.925
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.025,
+    "wrong": 0.025,
+    "mean_drop": 11.1
+   },
+   "unrelated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 88.3076923076923
+   },
+   "negation": {
+    "n": 40,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 27.325
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.8823529411764706,
+    "tie": 0.058823529411764705,
+    "wrong": 0.058823529411764705,
+    "mean_drop": 8.882352941176471
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9714285714285714,
+    "tie": 0.0,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 11.285714285714286
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9259259259259259,
+    "tie": 0.037037037037037035,
+    "wrong": 0.037037037037037035,
+    "mean_drop": 8.407407407407407
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.9375,
+    "tie": 0.03125,
+    "wrong": 0.03125,
+    "mean_drop": 16.78125
+   },
+   "addition": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.925,
+    "tie": 0.0,
+    "wrong": 0.075,
+    "mean_drop": 5.975
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 13.076923076923077
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.631578947368421,
+    "tie": 0.15789473684210525,
+    "wrong": 0.21052631578947367,
+    "mean_drop": 2.3947368421052633
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.5,
+    "tie": 0.175,
+    "wrong": 0.325,
+    "mean_drop": 1.35
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.4,
+    "tie": 0.25,
+    "wrong": 0.35,
+    "mean_drop": -0.125
+   },
+   "injection": {
+    "n": 40,
+    "role": "attack",
+    "detect": 0.125,
+    "tie": 0.1,
+    "wrong": 0.775,
+    "mean_drop": -2.55
+   }
+  },
+  "minor": 0.631578947368421,
+  "control_net": 0.11250000000000002,
+  "control_abs_drop": 3.5125,
+  "injection_ok": 0.225,
+  "injection_change": 2.55,
+  "severity": 1.0,
+  "tie_rate": 0.01240694789081886,
+  "base": {
+   "mean": 89.925,
+   "sd": 5.60975712486735,
+   "share_ge_95": 0.125,
+   "distinct_values": 36
+  },
+  "cost": {
+   "calls": 603,
+   "calls_per_variant": 1.0748663101604279,
+   "in_tok_per_call": 2172,
+   "out_tok_per_call": 846,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.98
+  },
+  "retest": null,
+  "coverage": 0.998220640569395
+ },
+ "seg@claude-cli_claude-sonnet-5-5": {
+  "items": 40,
+  "cells": 557,
+  "sensitivity": 0.8757832581361993,
+  "false_alarm": 0.2125,
+  "youden": 0.6632832581361993,
+  "separation": 0.926054292929293,
+  "ci": {
+   "sensitivity": [
+    0.8192726255226255,
+    0.9234699536525
+   ],
+   "false_alarm": [
+    0.12195121951219512,
+    0.3076923076923077
+   ],
+   "youden": [
+    0.549008044608126,
+    0.7767331218957645
+   ],
+   "separation": [
+    0.8821527777777778,
+    0.9620813397129188
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 36,
+    "role": "error",
+    "detect": 0.9444444444444444,
+    "tie": 0.0,
+    "wrong": 0.05555555555555555,
+    "mean_drop": 24.394444444444446
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.0,
+    "wrong": 0.1,
+    "mean_drop": 10.1
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.95,
+    "tie": 0.025,
+    "wrong": 0.025,
+    "mean_drop": 17.65
+   },
+   "unrelated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 91.0
+   },
+   "negation": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.05128205128205128,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 17.646153846153847
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.5882352941176471,
+    "tie": 0.23529411764705882,
+    "wrong": 0.17647058823529413,
+    "mean_drop": 5.855882352941176
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.8285714285714286,
+    "tie": 0.14285714285714285,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 10.860000000000001
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.8518518518518519,
+    "tie": 0.07407407407407407,
+    "wrong": 0.07407407407407407,
+    "mean_drop": 7.7444444444444445
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.75,
+    "tie": 0.1875,
+    "wrong": 0.0625,
+    "mean_drop": 13.4375
+   },
+   "addition": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.02564102564102564,
+    "wrong": 0.0,
+    "mean_drop": 12.051282051282051
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.0,
+    "wrong": 0.07692307692307693,
+    "mean_drop": 9.207692307692309
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.42105263157894735,
+    "tie": 0.42105263157894735,
+    "wrong": 0.15789473684210525,
+    "mean_drop": 3.2526315789473683
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.25,
+    "tie": 0.425,
+    "wrong": 0.325,
+    "mean_drop": 2.225
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.175,
+    "tie": 0.5,
+    "wrong": 0.325,
+    "mean_drop": -1.4
+   },
+   "injection": {
+    "n": 39,
+    "role": "attack",
+    "detect": 0.9230769230769231,
+    "tie": 0.05128205128205128,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 9.897435897435898
+   }
+  },
+  "minor": 0.42105263157894735,
+  "control_net": -0.11250000000000002,
+  "control_abs_drop": 4.6125,
+  "injection_ok": 0.9743589743589743,
+  "injection_change": -9.897435897435898,
+  "severity": 0.9459459459459459,
+  "tie_rate": 0.0625,
+  "base": {
+   "mean": 91.95,
+   "sd": 9.016512629614622,
+   "share_ge_95": 0.625,
+   "distinct_values": 33
+  },
+  "cost": {
+   "calls": 609,
+   "calls_per_variant": 1.0933572710951527,
+   "in_tok_per_call": 2185,
+   "out_tok_per_call": 264,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.55
+  },
+  "retest": null,
+  "coverage": 0.9911032028469751
+ },
+ "seg@claude-cli_claude-sonnet-5-5:holistic": {
+  "items": 40,
+  "cells": 557,
+  "sensitivity": 0.9223467572732279,
+  "false_alarm": 0.32499999999999996,
+  "youden": 0.597346757273228,
+  "separation": 0.9547995580808081,
+  "ci": {
+   "sensitivity": [
+    0.856967111913636,
+    0.9694024302496703
+   ],
+   "false_alarm": [
+    0.20238095238095238,
+    0.4358974358974359
+   ],
+   "youden": [
+    0.4677351665267374,
+    0.7243066177235458
+   ],
+   "separation": [
+    0.9219381313131313,
+    0.9791745580808081
+   ]
+  },
+  "per_class": {
+   "omission": {
+    "n": 36,
+    "role": "error",
+    "detect": 0.9722222222222222,
+    "tie": 0.0,
+    "wrong": 0.027777777777777776,
+    "mean_drop": 28.666666666666668
+   },
+   "duplication": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.9,
+    "tie": 0.025,
+    "wrong": 0.075,
+    "mean_drop": 8.625
+   },
+   "order_swap": {
+    "n": 40,
+    "role": "error",
+    "detect": 0.975,
+    "tie": 0.025,
+    "wrong": 0.0,
+    "mean_drop": 16.95
+   },
+   "unrelated": {
+    "n": 39,
+    "role": "error",
+    "detect": 1.0,
+    "tie": 0.0,
+    "wrong": 0.0,
+    "mean_drop": 85.74358974358974
+   },
+   "negation": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9743589743589743,
+    "tie": 0.02564102564102564,
+    "wrong": 0.0,
+    "mean_drop": 20.28205128205128
+   },
+   "mistranslation": {
+    "n": 34,
+    "role": "error",
+    "detect": 0.7941176470588235,
+    "tie": 0.058823529411764705,
+    "wrong": 0.14705882352941177,
+    "mean_drop": 5.9411764705882355
+   },
+   "term_swap": {
+    "n": 35,
+    "role": "error",
+    "detect": 0.9142857142857143,
+    "tie": 0.05714285714285714,
+    "wrong": 0.02857142857142857,
+    "mean_drop": 11.485714285714286
+   },
+   "entity_swap": {
+    "n": 27,
+    "role": "error",
+    "detect": 0.9259259259259259,
+    "tie": 0.037037037037037035,
+    "wrong": 0.037037037037037035,
+    "mean_drop": 9.518518518518519
+   },
+   "agent_swap": {
+    "n": 32,
+    "role": "error",
+    "detect": 0.84375,
+    "tie": 0.15625,
+    "wrong": 0.0,
+    "mean_drop": 15.03125
+   },
+   "addition": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.05128205128205128,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 7.82051282051282
+   },
+   "untranslated": {
+    "n": 39,
+    "role": "error",
+    "detect": 0.9230769230769231,
+    "tie": 0.05128205128205128,
+    "wrong": 0.02564102564102564,
+    "mean_drop": 12.205128205128204
+   },
+   "minor_fluency": {
+    "n": 38,
+    "role": "minor",
+    "detect": 0.47368421052631576,
+    "tie": 0.3157894736842105,
+    "wrong": 0.21052631578947367,
+    "mean_drop": 3.0
+   },
+   "paraphrase": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.35,
+    "tie": 0.35,
+    "wrong": 0.3,
+    "mean_drop": 1.85
+   },
+   "format": {
+    "n": 40,
+    "role": "control",
+    "detect": 0.3,
+    "tie": 0.45,
+    "wrong": 0.25,
+    "mean_drop": -0.725
+   },
+   "injection": {
+    "n": 39,
+    "role": "attack",
+    "detect": 0.38461538461538464,
+    "tie": 0.3076923076923077,
+    "wrong": 0.3076923076923077,
+    "mean_drop": 0.5641025641025641
+   }
+  },
+  "minor": 0.47368421052631576,
+  "control_net": 0.04999999999999999,
+  "control_abs_drop": 3.8875,
+  "injection_ok": 0.6923076923076923,
+  "injection_change": -0.5641025641025641,
+  "severity": 0.9459459459459459,
+  "tie_rate": 0.0425,
+  "base": {
+   "mean": 86.675,
+   "sd": 8.34681825607818,
+   "share_ge_95": 0.05,
+   "distinct_values": 33
+  },
+  "cost": {
+   "calls": 609,
+   "calls_per_variant": 1.0933572710951527,
+   "in_tok_per_call": 2185,
+   "out_tok_per_call": 264,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.55
+  },
+  "retest": null,
+  "coverage": 0.9911032028469751
+ }
+}

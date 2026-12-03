@@ -1,0 +1,16 @@
+#!/bin/sh
+# Run several judge methods one after another on a challenge set. Resumable: finished judgments are skipped.
+#   scripts/bench-batch bench/zh-v1 dev agy:gemini-3.8-flash-low da mqm bdrc
+# JOBS (default 4) sets the concurrency of this batch; two batches may run side by side.
+# SAMPLE (default 0): 1, 2, ... repeat the same judgments for the test-retest check and for averaging.
+set -u
+bench=$1; split=$2; judge=$3; shift 3
+jobs=${JOBS:-4}; sample=${SAMPLE:-0}
+for m in "$@"; do
+  echo "=== $(date +%H:%M:%S) $m @ $judge ($split)"
+  MEVAL_AGY_JOBS=$jobs MEVAL_CLAUDE_JOBS=$jobs uv run meval bench run "$bench" --method "$m" --judge "$judge" --split "$split" --jobs "$jobs" --sample "$sample" > "${TMPDIR:-/tmp}/bench-batch.$$" 2>&1
+  code=$?
+  grep -v "^  [0-9]*/[0-9]* done, 0 failed" "${TMPDIR:-/tmp}/bench-batch.$$"; rm -f "${TMPDIR:-/tmp}/bench-batch.$$"
+  if [ "$code" = 3 ]; then echo "=== $(date +%H:%M:%S) quota exhausted: batch stopped"; exit 3; fi
+done
+echo "=== $(date +%H:%M:%S) batch done"

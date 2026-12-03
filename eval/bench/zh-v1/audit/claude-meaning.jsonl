@@ -1,0 +1,237 @@
+{"id": "zh:T01n0001-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T01n0001-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b1:B#mistranslation", "verdict": "ok", "reason": "Clear error ('asked' → 'replied' for 問, before a question), though it is a speech-verb change rather than an ordinary content word."}
+{"id": "zh:T02n0099-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0099-zh_b4:B#mistranslation", "verdict": "doubtful", "reason": "'said to' → 'replied to' for 語…言 is a near-synonymous speech verb, and the chunk opens right after a closing quote so 'replied' is contextually plausible; the variant is barely worse."}
+{"id": "zh:T02n0099-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0142-zh_b10:B#mistranslation", "verdict": "invalid", "reason": "'diligently and hurriedly' is the literal dictionary sense of 孜孜急急 (孜孜 assiduous, 急急 hurried), so the variant is a legitimate rendering rather than an error, and two words were changed at once."}
+{"id": "zh:T02n0142-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0142-zh_b2:B#mistranslation", "verdict": "doubtful", "reason": "'brings no delight' → 'brings no profit' for 養育無味: 無味 (savourless, unrewarding) can be taken as raising a daughter being thankless or unprofitable, so 'profit' is arguably within range."}
+{"id": "zh:T02n0142-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0142-zh_b6:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T02n0142-zh_b6:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T04n0198-zh_b1:B#agent_swap", "verdict": "ok", "reason": "Clear error, but it is a possessor swap ('The daughter had a brahmin') that reads as near-nonsense rather than a fluent agent swap."}
+{"id": "zh:T08n0246-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T08n0246-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T08n0246-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b6:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T09n0273-zh_b6:B#mistranslation", "verdict": "ok", "reason": "Valid but subtle: 靜 can also mean 'quiet', though paired with 動 in 無有動靜 only 'still' fits, so 'silent' is an error."}
+{"id": "zh:T11n0316-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T11n0316-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b1:B#negation", "verdict": "ok", "reason": "Besides the intended edit the variant also appends a closing quotation mark at the end of the chunk; punctuation only, the meaning error is still single and clear."}
+{"id": "zh:T12n0374-zh_b1:B#mistranslation", "verdict": "ok", "reason": "Besides the intended edit the variant also appends a closing quotation mark at the end of the chunk; punctuation only, the meaning error is still single and clear."}
+{"id": "zh:T12n0374-zh_b6:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b6:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b6:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b7:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b7:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T12n0374-zh_b7:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b5:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b5:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b5:B#agent_swap", "verdict": "ok", "reason": "Clear error, though 'this samādhi upheld this bhikṣu' is semantically odd rather than a fluent swap."}
+{"id": "zh:T13n0417-zh_b7:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b7:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T13n0417-zh_b7:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b6:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b6:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b6:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b8:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b8:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0450-zh_b8:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b2:B#agent_swap", "verdict": "doubtful", "reason": "It reverses a containment relation ('are encompassed by' → 'encompass' for 攝於二義) rather than who-does-what, and with the subject cut off at the chunk boundary the contradiction is subtle."}
+{"id": "zh:T14n0515-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b4:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b7:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b7:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T14n0515-zh_b7:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b9:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b9:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T17n0842-zh_b9:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n0959-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n0959-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n0959-zh_b2:B#agent_swap", "verdict": "ok", "reason": "Clear error, but absurd rather than fluent: 'A blue lotus holds her right hand'."}
+{"id": "zh:T19n0959-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n0959-zh_b4:B#mistranslation", "verdict": "invalid", "reason": "青 in 其身青色 covers both 'blue' and 'green' (the editor's own note concedes this), so 'green' is a legitimate reading, not an error."}
+{"id": "zh:T19n0959-zh_b4:B#agent_swap", "verdict": "ok", "reason": "Clear error, but absurd rather than fluent: 'A five-pronged vajra holds her left hand'."}
+{"id": "zh:T19n0959-zh_b5:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n0959-zh_b5:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n1022B-zh_b11:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n1022B-zh_b11:B#mistranslation", "verdict": "ok", "reason": "Real but mild error: 'forest' for 山 in 入山."}
+{"id": "zh:T19n1022B-zh_b11:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n1022B-zh_b12:B#mistranslation", "verdict": "doubtful", "reason": "甎 (=磚) is glossed both 'brick' and 'tile', so 'of clay or of tile' is a defensible rendering of 或泥或甎."}
+{"id": "zh:T19n1022B-zh_b12:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n1022B-zh_b13:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T19n1022B-zh_b13:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b14:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b14:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b14:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b27:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b27:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1060-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b4:B#negation", "verdict": "ok", "reason": "The edit also drops 'immediately' (即) while inserting 'not'; still a single polarity flip."}
+{"id": "zh:T20n1077-zh_b4:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1077-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b0:B#mistranslation", "verdict": "ok", "reason": "Real but mild error: 'hairs' for 毛孔 ('pores')."}
+{"id": "zh:T20n1136-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1136-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b1:B#negation", "verdict": "ok", "reason": "The polarity flip ('never fail' → 'always fail') is clear, though the base's reading of the obscure 恩不已失 is itself uncertain."}
+{"id": "zh:T20n1166-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T20n1166-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b1:B#agent_swap", "verdict": "ok", "reason": "Clear error, but absurd rather than fluent: 'if a son or daughter wishes to have a woman'."}
+{"id": "zh:T21n1261-zh_b7:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b7:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b7:B#agent_swap", "verdict": "ok", "reason": "Clear error, but unidiomatic rather than fluent: 'great sovereignty attains one at will'."}
+{"id": "zh:T21n1261-zh_b8:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1261-zh_b8:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b2:B#agent_swap", "verdict": "ok", "reason": "Besides the intended edit the variant also appends a closing quotation mark at the end of the chunk; punctuation only, the meaning error is still single and clear."}
+{"id": "zh:T21n1277-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1277-zh_b4:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1305-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1305-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1305-zh_b0:B#agent_swap", "verdict": "ok", "reason": "Clear error; the swap also makes 'the practitioner', not the Eight Maidens, the one who 'will appear'."}
+{"id": "zh:T21n1305-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1305-zh_b1:B#mistranslation", "verdict": "doubtful", "reason": "'harvests' → 'granaries' for 稼穡豐饒 is a metonymic shift (abundant crops vs. full storehouses) that barely changes what is asserted."}
+{"id": "zh:T21n1305-zh_b1:B#agent_swap", "verdict": "ok", "reason": "Clear error, but nonsensical rather than fluent: 'the meaning of the Dharma will not grasp them'."}
+{"id": "zh:T21n1394-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T21n1394-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T24n1492-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b2:B#mistranslation", "verdict": "invalid", "reason": "'internal' → 'inner' are synonyms for 內; there is no meaning change."}
+{"id": "zh:T30n1568-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b5:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b5:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b8:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b8:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T30n1568-zh_b8:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T31n1614-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T31n1614-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T31n1614-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T31n1614-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1660-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b1:B#mistranslation", "verdict": "ok", "reason": "Valid but subtle: 論 can mean 'discussion', but 'debate' misses the treatise sense fixed by 廣論 two lines later."}
+{"id": "zh:T32n1666-zh_b2:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b2:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b2:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T32n1666-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T34n1725-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T34n1725-zh_b0:B#mistranslation", "verdict": "invalid", "reason": "'grove' → 'forest' are both ordinary renderings of 林 in 林間滅度; there is no meaning error."}
+{"id": "zh:T34n1725-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T34n1725-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T34n1725-zh_b1:B#mistranslation", "verdict": "invalid", "reason": "'metaphor' → 'simile' are both acceptable for 喻 in 假喻蓮花; there is no meaning error."}
+{"id": "zh:T34n1725-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b4:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T37n1762-zh_b4:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b0:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b0:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b0:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T42n1826-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1857-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1857-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1857-zh_b1:B#agent_swap", "verdict": "doubtful", "reason": "The base's 'What the good esteemed, the wicked held in contempt' is itself a questionable reading of 善人所重、惡人所輕 (more naturally 'the good were esteemed, the wicked slighted'), and the swapped sentence states a near-symmetric opposition, so the pair is not a clean test."}
+{"id": "zh:T45n1857-zh_b3:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1857-zh_b3:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1857-zh_b3:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1909-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1909-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1909-zh_b5:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T45n1909-zh_b5:B#agent_swap", "verdict": "ok", "reason": "Clear error, but garbled rather than fluent: 'the good and the wicked who reward and punish the Four World-Protecting Kings'."}
+{"id": "zh:T47n1961-zh_b5:B#mistranslation", "verdict": "ok", "reason": "Clear error ('verse' → 'chapter' for 偈), though 偈 is a genre term rather than an ordinary content word."}
+{"id": "zh:T47n1961-zh_b5:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T47n1961-zh_b6:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T47n1961-zh_b6:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T47n1961-zh_b6:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b1:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b1:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b1:B#agent_swap", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b4:B#negation", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b4:B#mistranslation", "verdict": "ok", "reason": ""}
+{"id": "zh:T48n2004-zh_b4:B#agent_swap", "verdict": "invalid", "reason": "'the assembly was walking with the World-Honored One' is equivalent to the base for 世尊與眾行次 ('walk with' is symmetric) and 'he pointed' still reads as the Buddha, so nothing contradicts the source."}

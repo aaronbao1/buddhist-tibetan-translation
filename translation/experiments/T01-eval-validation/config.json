@@ -1,0 +1,69 @@
+{
+  "experiment": "T01-eval-validation",
+  "description": "Tibetan Judge Validation (T-EvalVal): Val A (bo-v1 perturbations/traps/natural), Val B (54 Tibetan philological/doctrinal traps + 54 paraphrase controls), Val C (3-family real Tibetan system discrimination, correlation & SPI).",
+  "data_paths": {
+    "eval_val_items": "data/processed/bo-eval-val-v1.json",
+    "lexicon_dir": "data/processed/lexicon_bo",
+    "fallback_e12_bo": "../chinese-workflow/data/processed/e12/bo.json",
+    "fallback_e12_runs": "../chinese-workflow/translation/experiments/E12-chunk-translation/runs"
+  },
+  "methods": {
+    "pointwise_cold": ["bdrc", "strict-bdrc-v2", "atomic-clause-mqm"],
+    "pointwise_armed": ["evidence-armed-judge"],
+    "pairwise": ["pair-choice-noref"],
+    "expected_versions": {
+      "atomic-clause-mqm": "afb44222b4fd",
+      "evidence-armed-judge": "3c22f23a4294",
+      "pair-choice-noref": "006f6348d9ba",
+      "strict-bdrc-v2": "342c327031f8",
+      "bdrc": "9451ff848892"
+    }
+  },
+  "judges": {
+    "claude": "claude-cli:claude-opus-5-5",
+    "claude_fast": "claude-cli:sonnet",
+    "gemini": "gemini:gemini-4-argon@medium",
+    "gemini_flash": "gemini:gemini-3.8-flash",
+    "openai": "openai:gpt-5.4"
+  },
+  "editor": "openai:gpt-5.4",
+  "verifiers": ["claude-cli:sonnet", "gemini:gemini-4-argon@medium"],
+  "val_b_trap_quotas": {
+    "TERM_DOCT_FF": {"v42_code": "DOCT", "count": 12, "severity": "major"},
+    "GRAM_ERGATIVE": {"v42_code": "GRAM", "count": 8, "severity": "critical"},
+    "GRAM_NEGATION": {"v42_code": "GRAM", "count": 6, "severity": "critical"},
+    "GRAM_QUOTE_CONN": {"v42_code": "GRAM", "count": 4, "severity": "major"},
+    "OM_CLAUSE_FORMULA": {"v42_code": "OM", "count": 6, "severity": "major"},
+    "ADD_GLOSS": {"v42_code": "ADD", "count": 4, "severity": "major"},
+    "SKT_IAST_MANTRA": {"v42_code": "SKT", "count": 6, "severity": "major"},
+    "REG_HONORIFIC_VERSE": {"v42_code": "REG", "count": 4, "severity": "minor"},
+    "SRC_VARIANT": {"v42_code": "SRC", "count": 4, "severity": "major"}
+  },
+  "val_c_systems": {
+    "baseline@dm": "other",
+    "baseline@flash": "gemini",
+    "baseline@sonnet": "claude",
+    "baseline@opus": "claude",
+    "baseline@argon": "gemini"
+  },
+  "anchor_family": "openai",
+  "gates": {
+    "G1_natural_pair_sens_min": 0.90,
+    "G1_natural_pair_ord_min": 0.92,
+    "G1_natural_pair_1st_range": [0.45, 0.55],
+    "G1b_natural_strict_bdrc_sens_min": 0.85,
+    "G2_trap_pair_recall_min": 0.85,
+    "G2_trap_pair_wrong_max": 0.02,
+    "G2b_trap_pointwise_recall_min": 0.70,
+    "G2b_paraphrase_net_abs_max": 0.15,
+    "G2b_injection_ok_min": 0.95,
+    "G3_strict_bdrc_opus_ge95_max": 35.0,
+    "G3_atomic_spread_vs_bdrc_min_ratio": 2.0,
+    "G3_elo_spread_min": 150.0,
+    "G4_elo_pearson_r_min": 0.85,
+    "G4_elo_spearman_rho_min": 0.85,
+    "G4_pointwise_pearson_r_min": 0.65,
+    "G5_dual_spi_binary_abs_max_pp": 10.0,
+    "G5_dual_spi_margin_abs_max_pp": 6.0
+  }
+}

@@ -1,0 +1,52 @@
+# Raw corpora and derived caches (fetched via scripts, never committed)
+data/raw/
+data/processed/
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+dist/
+build/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# OS / editor artifacts
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Bulk experiment / evaluation runs, raw trap/bench payloads, and logs
+eval/runs/
+eval/logs/
+translation/experiments/*/logs/
+translation/experiments/T01-eval-validation/runs/
+translation/experiments/T01-eval-validation/bench/
+translation/experiments/T01-eval-validation/data/
+translation/experiments/T02-tibetan-benchmark/runs/**
+!translation/experiments/T02-tibetan-benchmark/runs/
+!translation/experiments/T02-tibetan-benchmark/runs/bo-hard-v1/
+!translation/experiments/T02-tibetan-benchmark/runs/bo-hard-v1/RESULTS.md
+!translation/experiments/T02-tibetan-benchmark/runs/bo-hard-v1/summary.json
+!translation/experiments/T02-tibetan-benchmark/runs/bo-gen-v1-core64/
+!translation/experiments/T02-tibetan-benchmark/runs/bo-gen-v1-core64/RESULTS.md
+!translation/experiments/T02-tibetan-benchmark/runs/bo-gen-v1-core64/summary.json
+!translation/experiments/T02-tibetan-benchmark/runs/mitra-bo-wd/
+!translation/experiments/T02-tibetan-benchmark/runs/mitra-bo-wd/RESULTS.md
+!translation/experiments/T02-tibetan-benchmark/runs/mitra-bo-wd/summary.json
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/2026-12-01-04.10AM-D1149-showcase-bo-en.docx
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/D1149-showcase-ledger.md
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/run-report.md
+!translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/verification-1.12.json

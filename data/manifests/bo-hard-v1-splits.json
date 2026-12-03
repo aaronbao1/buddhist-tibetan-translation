@@ -1,0 +1,806 @@
+{
+ "bo-hard-v1": {
+  "seed": 20261201,
+  "dataset_file": "data/processed/bo-hard-v1.json",
+  "dataset_sha256": "d907683461d678674c3c6a847c1d63fa154c274f9de23003d67f9502bfeff0f8",
+  "counts": {
+   "total": 60,
+   "by_hard_stratum": {
+    "H1-archaic-imperial": 10,
+    "H2-scholastic-debate": 10,
+    "H3-variants-apparatus": 10,
+    "H4-esoteric-tantra": 10,
+    "H5-verse-gatha": 10,
+    "H6-root-commentary": 10
+   },
+   "distinct_unseen_works": 60,
+   "not_found": 60,
+   "in_verse": 10,
+   "with_inline_variants": 6,
+   "with_source_footnotes": 9,
+   "with_root_commentary": 10
+  },
+  "items": [
+   {
+    "id": "bo_hard:H1:D899:f214a.4",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D899",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D899_f214a.4",
+     "D899_f214a.6"
+    ],
+    "src_sha256": "d4be864192109cf9"
+   },
+   {
+    "id": "bo_hard:H1:D1061:f193b.5",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1061",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1061_f193b.5",
+     "D1061_f193b.6"
+    ],
+    "src_sha256": "1953430f355e4933"
+   },
+   {
+    "id": "bo_hard:H1:D898:f208a.7",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D898",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D898_f208a.7",
+     "D898_f208b.4"
+    ],
+    "src_sha256": "7915001b8f66ceec"
+   },
+   {
+    "id": "bo_hard:H1:D927:f274b.3",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D927",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D927_f274b.3",
+     "D927_f274b.5"
+    ],
+    "src_sha256": "dcb0ef9e004ce1b5"
+   },
+   {
+    "id": "bo_hard:H1:D1062:f213b.6",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1062",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1062_f213b.6",
+     "D1062_f214a.1"
+    ],
+    "src_sha256": "8c46f8711984edad"
+   },
+   {
+    "id": "bo_hard:H1:D897:f199b.3",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D897",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D897_f199b.3",
+     "D897_f199b.5"
+    ],
+    "src_sha256": "dbe265b16a3e7ee0"
+   },
+   {
+    "id": "bo_hard:H1:D1081:f246b.3",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1081",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1081_f246b.3",
+     "D1081_f246b.5"
+    ],
+    "src_sha256": "baf9e04c883c7517"
+   },
+   {
+    "id": "bo_hard:H1:D240:f275a.1",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B03-mahayana-sutra",
+    "work": "D240",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D240_f275a.1",
+     "D240_f275a.4"
+    ],
+    "src_sha256": "5b7e302a4376bfcd"
+   },
+   {
+    "id": "bo_hard:H1:D1003:f163b.2",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1003",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1003_f163b.2",
+     "D1003_f163b.3"
+    ],
+    "src_sha256": "d8d608b61f494a48"
+   },
+   {
+    "id": "bo_hard:H1:D857:f79a.6",
+    "hard_stratum": "H1-archaic-imperial",
+    "stratum": "B04-tantra-dharani",
+    "work": "D857",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D857_f79a.6",
+     "D857_f79b.2"
+    ],
+    "src_sha256": "7313a4ed91e3cae4"
+   },
+   {
+    "id": "bo_hard:H2:D3835:f139a.6",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B05-madhyamaka",
+    "work": "D3835",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3835_f139a.6",
+     "D3835_f139b.1"
+    ],
+    "src_sha256": "b9759d4a22e6780b"
+   },
+   {
+    "id": "bo_hard:H2:D3832:f132a.4",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B05-madhyamaka",
+    "work": "D3832",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3832_f132a.4",
+     "D3832_f132a.6"
+    ],
+    "src_sha256": "c5877864b7a9042e"
+   },
+   {
+    "id": "bo_hard:H2:D3830:f105a.3",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B05-madhyamaka",
+    "work": "D3830",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3830_f105a.3",
+     "D3830_f105a.6"
+    ],
+    "src_sha256": "8ae5eb64112ab07c"
+   },
+   {
+    "id": "bo_hard:H2:D4204:f62b.7",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4204",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4204_f62b.7",
+     "D4204_f63a.1"
+    ],
+    "src_sha256": "0d6dcee390fa658c"
+   },
+   {
+    "id": "bo_hard:H2:D4208:f92a.2",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4208",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4208_f92a.2",
+     "D4208_f92a.4"
+    ],
+    "src_sha256": "4b3fc8613a030d7f"
+   },
+   {
+    "id": "bo_hard:H2:D4088:f190b.6",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B07-abhidharma",
+    "work": "D4088",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4088_f190b.6",
+     "D4088_f191a.1"
+    ],
+    "src_sha256": "edf13b2383248601"
+   },
+   {
+    "id": "bo_hard:H2:D4213:f252a.1",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D4213",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4213_f252a.1",
+     "D4213_f252a.3"
+    ],
+    "src_sha256": "c01bbabc31cb114b"
+   },
+   {
+    "id": "bo_hard:H2:D4072:f107b.7",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4072",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4072_f107b.7",
+     "D4072_f108a.2"
+    ],
+    "src_sha256": "16853468e4091306"
+   },
+   {
+    "id": "bo_hard:H2:D3829:f74b.1",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B05-madhyamaka",
+    "work": "D3829",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3829_f74b.1",
+     "D3829_f74b.2"
+    ],
+    "src_sha256": "40196b561448adb6"
+   },
+   {
+    "id": "bo_hard:H2:D3892:f43a.1",
+    "hard_stratum": "H2-scholastic-debate",
+    "stratum": "B05-madhyamaka",
+    "work": "D3892",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3892_f43a.1",
+     "D3892_f43a.3"
+    ],
+    "src_sha256": "8d3ee351fd6db91d"
+   },
+   {
+    "id": "bo_hard:H3:D4092:f167b.6",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B07-abhidharma",
+    "work": "D4092",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4092_f167b.6",
+     "D4092_f168a.2"
+    ],
+    "src_sha256": "d96be88827478a56"
+   },
+   {
+    "id": "bo_hard:H3:D1181:f227a.3",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1181",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1181_f227a.3",
+     "D1181_f227a.5"
+    ],
+    "src_sha256": "f601499cab238d18"
+   },
+   {
+    "id": "bo_hard:H3:D3993:f153a.4",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3993",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3993_f153a.4",
+     "D3993_f153a.6"
+    ],
+    "src_sha256": "a9d44d039da5f3e9"
+   },
+   {
+    "id": "bo_hard:H3:D3992:f84b.3",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B08-pramana-sutra-comm",
+    "work": "D3992",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3992_f84b.3",
+     "D3992_f84b.5"
+    ],
+    "src_sha256": "77c85e4ac9ff1a3b"
+   },
+   {
+    "id": "bo_hard:H3:D4151:f233b.3",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D4151",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4151_f233b.3",
+     "D4151_f233b.5"
+    ],
+    "src_sha256": "ff267fd27f91551b"
+   },
+   {
+    "id": "bo_hard:H3:D4038:f139a.1",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4038",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4038_f139a.1",
+     "D4038_f139a.3"
+    ],
+    "src_sha256": "bec9b8f730bf3b7f"
+   },
+   {
+    "id": "bo_hard:H3:D3842:f256a.2",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B05-madhyamaka",
+    "work": "D3842",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D3842_f256a.2",
+     "D3842_f256a.3"
+    ],
+    "src_sha256": "3335d67d5f242f95"
+   },
+   {
+    "id": "bo_hard:H3:D1180:f51b.2",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1180",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1180_f51b.2",
+     "D1180_f51b.4"
+    ],
+    "src_sha256": "179f9cdee7bc8efe"
+   },
+   {
+    "id": "bo_hard:H3:D1148:f128a.6",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1148",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1148_f128a.6",
+     "D1148_f128b.1"
+    ],
+    "src_sha256": "6187dad12d8370a7"
+   },
+   {
+    "id": "bo_hard:H3:D1110:f27b.2",
+    "hard_stratum": "H3-variants-apparatus",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1110",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1110_f27b.2",
+     "D1110_f27b.4"
+    ],
+    "src_sha256": "23e7e45bbc81d8c1"
+   },
+   {
+    "id": "bo_hard:H4:D1318:f245a.1",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1318",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1318_f245a.1",
+     "D1318_f245a.2"
+    ],
+    "src_sha256": "6937248e8f0abbff"
+   },
+   {
+    "id": "bo_hard:H4:D1610:f75b.5",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1610",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1610_f75b.5",
+     "D1610_f75b.6"
+    ],
+    "src_sha256": "dc638f0c8080f1df"
+   },
+   {
+    "id": "bo_hard:H4:D1341:f341a.7",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1341",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1341_f341a.7",
+     "D1341_f341b.2"
+    ],
+    "src_sha256": "efaa101cd589fea7"
+   },
+   {
+    "id": "bo_hard:H4:D1619:f157b.3",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1619",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1619_f157b.3",
+     "D1619_f157b.4"
+    ],
+    "src_sha256": "adf269e33e48e1ea"
+   },
+   {
+    "id": "bo_hard:H4:D965:f80b.4",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D965",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D965_f80b.4",
+     "D965_f80b.5"
+    ],
+    "src_sha256": "7901c7092de811ea"
+   },
+   {
+    "id": "bo_hard:H4:D1618:f150a.5",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1618",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1618_f150a.5",
+     "D1618_f150a.7"
+    ],
+    "src_sha256": "ef7b06b2f594f416"
+   },
+   {
+    "id": "bo_hard:H4:D2639:f242b.3",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2639",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2639_f242b.3",
+     "D2639_f242b.4"
+    ],
+    "src_sha256": "3f35b1bba164c3e8"
+   },
+   {
+    "id": "bo_hard:H4:D985:f127a.6",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D985",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D985_f127a.6",
+     "D985_f127a.7"
+    ],
+    "src_sha256": "fe84121255c8b78e"
+   },
+   {
+    "id": "bo_hard:H4:D1278:f130b.5",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1278",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1278_f130b.5",
+     "D1278_f130b.6"
+    ],
+    "src_sha256": "12b4b65cbd567540"
+   },
+   {
+    "id": "bo_hard:H4:D2636:f201a.1",
+    "hard_stratum": "H4-esoteric-tantra",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2636",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2636_f201a.1",
+     "D2636_f201a.2"
+    ],
+    "src_sha256": "09da41af63d72216"
+   },
+   {
+    "id": "bo_hard:H5:D4195:f142a.6",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D4195",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D4195_f142a.6",
+     "D4195_f142a.7"
+    ],
+    "src_sha256": "bb5d3a92541de7b1"
+   },
+   {
+    "id": "bo_hard:H5:D1109:f4a.2",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1109",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D1109_f4a.2",
+     "D1109_f4a.3"
+    ],
+    "src_sha256": "2c739125b8101a65"
+   },
+   {
+    "id": "bo_hard:H5:D1147:f115a.4",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1147",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D1147_f115a.4",
+     "D1147_f115a.5"
+    ],
+    "src_sha256": "9d6dc7e7bcd0f53a"
+   },
+   {
+    "id": "bo_hard:H5:D3895:f57a.1",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B05-madhyamaka",
+    "work": "D3895",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D3895_f57a.1",
+     "D3895_f57a.2"
+    ],
+    "src_sha256": "ce01e22f58caa8b4"
+   },
+   {
+    "id": "bo_hard:H5:D4189:f73b.3",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D4189",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D4189_f73b.3",
+     "D4189_f73b.4"
+    ],
+    "src_sha256": "bd6fe48bdf1419d0"
+   },
+   {
+    "id": "bo_hard:H5:D1128:f78a.4",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1128",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D1128_f78a.4",
+     "D1128_f78a.5"
+    ],
+    "src_sha256": "03ab5fddbfd29e76"
+   },
+   {
+    "id": "bo_hard:H5:D4188:f70b.4",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D4188",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D4188_f70b.4",
+     "D4188_f70b.5"
+    ],
+    "src_sha256": "1ad9fdd0f694bb65"
+   },
+   {
+    "id": "bo_hard:H5:D3946:f237b.1",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B05-madhyamaka",
+    "work": "D3946",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D3946_f237b.1",
+     "D3946_f237b.2"
+    ],
+    "src_sha256": "87aac87abecd0197"
+   },
+   {
+    "id": "bo_hard:H5:D4194:f135b.2",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D4194",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D4194_f135b.2",
+     "D4194_f135b.3"
+    ],
+    "src_sha256": "6e7d0c64862293d1"
+   },
+   {
+    "id": "bo_hard:H5:D1118:f64a.7",
+    "hard_stratum": "H5-verse-gatha",
+    "stratum": "B09-stotra-jataka-epistle",
+    "work": "D1118",
+    "en_translation": "not_found",
+    "in_verse": true,
+    "lineheads": [
+     "D1118_f64a.7",
+     "D1118_f64b.2"
+    ],
+    "src_sha256": "c54a9cf9d0e10fba"
+   },
+   {
+    "id": "bo_hard:H6:D1625:f221a.3",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1625",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1625_f221a.3",
+     "D1625_f221a.5"
+    ],
+    "src_sha256": "54ecd006b8822ed9"
+   },
+   {
+    "id": "bo_hard:H6:D4129:f36a.3",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B01-vinaya",
+    "work": "D4129",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4129_f36a.3",
+     "D4129_f36a.5"
+    ],
+    "src_sha256": "8aee5ee7df88e849"
+   },
+   {
+    "id": "bo_hard:H6:D1624:f209b.3",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1624",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1624_f209b.3",
+     "D1624_f209b.5"
+    ],
+    "src_sha256": "f9f654c339495ae6"
+   },
+   {
+    "id": "bo_hard:H6:D2690:f67a.7",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2690",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2690_f67a.7",
+     "D2690_f67b.3"
+    ],
+    "src_sha256": "57593669a39b93ce"
+   },
+   {
+    "id": "bo_hard:H6:D2691:f193a.6",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2691",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2691_f193a.6",
+     "D2691_f193b.1"
+    ],
+    "src_sha256": "2f9e2f7b8a8f797a"
+   },
+   {
+    "id": "bo_hard:H6:D1608:f49b.3",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1608",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1608_f49b.3",
+     "D1608_f49b.5"
+    ],
+    "src_sha256": "b41a341d4b18a718"
+   },
+   {
+    "id": "bo_hard:H6:D2693:f318b.2",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2693",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2693_f318b.2",
+     "D2693_f318b.4"
+    ],
+    "src_sha256": "cbcd667c2641825c"
+   },
+   {
+    "id": "bo_hard:H6:D1623:f196a.2",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D1623",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D1623_f196a.2",
+     "D1623_f196a.4"
+    ],
+    "src_sha256": "8237dd2d608854c6"
+   },
+   {
+    "id": "bo_hard:H6:D2692:f246a.2",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B04-tantra-dharani",
+    "work": "D2692",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D2692_f246a.2",
+     "D2692_f246a.4"
+    ],
+    "src_sha256": "34b5fc2e230566e5"
+   },
+   {
+    "id": "bo_hard:H6:D4071:f70b.2",
+    "hard_stratum": "H6-root-commentary",
+    "stratum": "B06-yogacara-cittamatra",
+    "work": "D4071",
+    "en_translation": "not_found",
+    "in_verse": false,
+    "lineheads": [
+     "D4071_f70b.2",
+     "D4071_f70b.5"
+    ],
+    "src_sha256": "25cff97784d6c756"
+   }
+  ]
+ }
+}

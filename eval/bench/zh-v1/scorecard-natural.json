@@ -1,0 +1,1353 @@
+{
+ "bdrc@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.7586206896551724,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6119402985074627,
+    0.890625
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.7586206896551724,
+    "tie": 0.20689655172413793,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 6.5344827586206895
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.20689655172413793,
+  "base": {
+   "mean": 95.91379310344827,
+   "sd": 1.8780444961735092,
+   "share_ge_95": 0.9310344827586207,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9725.5,
+   "out_tok_per_call": 235.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.725
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "bdrc@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.6379310344827587,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.44642857142857145,
+    0.8
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.6379310344827587,
+    "tie": 0.3448275862068966,
+    "wrong": 0.017241379310344827,
+    "mean_drop": 1.7241379310344827
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.3448275862068966,
+  "base": {
+   "mean": 99.91379310344827,
+   "sd": 0.33653829820591613,
+   "share_ge_95": 1.0,
+   "distinct_values": 7
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9725.5,
+   "out_tok_per_call": 235.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.725
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-anchored@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8103448275862069,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6901408450704225,
+    0.9272727272727272
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8103448275862069,
+    "tie": 0.1724137931034483,
+    "wrong": 0.017241379310344827,
+    "mean_drop": 9.53448275862069
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.1724137931034483,
+  "base": {
+   "mean": 95.75862068965517,
+   "sd": 2.444630603416014,
+   "share_ge_95": 0.7586206896551724,
+   "distinct_values": 15
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3056.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.04310344827586207,
+   "secs_per_call": 8.955
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da-noref@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8103448275862069,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6981132075471698,
+    0.9038461538461539
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8103448275862069,
+    "tie": 0.15517241379310345,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 3.8448275862068964
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.15517241379310345,
+  "base": {
+   "mean": 97.01724137931035,
+   "sd": 1.502771913663098,
+   "share_ge_95": 0.8793103448275862,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9604.5,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.12931034482758622,
+   "secs_per_call": 4.835
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.7758620689655172,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.631578947368421,
+    0.8909090909090909
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.7758620689655172,
+    "tie": 0.20689655172413793,
+    "wrong": 0.017241379310344827,
+    "mean_drop": 3.6206896551724137
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.20689655172413793,
+  "base": {
+   "mean": 95.79310344827586,
+   "sd": 2.090690536720568,
+   "share_ge_95": 0.7241379310344828,
+   "distinct_values": 13
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3139.0,
+   "out_tok_per_call": 7.0,
+   "long_reply_share": 0.02586206896551724,
+   "secs_per_call": 9.075
+  },
+  "retest": {
+   "n": 58,
+   "verdict_flip_rate": 0.15517241379310345,
+   "mean_abs_score_diff": 1.0086206896551724,
+   "share_identical": 0.5431034482758621
+  },
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-low:mean3": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8620689655172413,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7450980392156863,
+    0.9473684210526315
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8620689655172413,
+    "tie": 0.10344827586206896,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 3.9252873563218404
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.10344827586206896,
+  "base": {
+   "mean": 95.72988505747126,
+   "sd": 2.1993179860234973,
+   "share_ge_95": 0.7068965517241379,
+   "distinct_values": 29
+  },
+  "cost": {
+   "calls": 348,
+   "calls_per_variant": 6.0,
+   "in_tok_per_call": null,
+   "out_tok_per_call": null,
+   "long_reply_share": null,
+   "secs_per_call": null
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@agy_gemini-3.8-flash-medium": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8103448275862069,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6666666666666666,
+    0.9166666666666666
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8103448275862069,
+    "tie": 0.1724137931034483,
+    "wrong": 0.017241379310344827,
+    "mean_drop": 4.810344827586207
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.1724137931034483,
+  "base": {
+   "mean": 96.12068965517241,
+   "sd": 1.4630811395570196,
+   "share_ge_95": 0.9310344827586207,
+   "distinct_values": 15
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9962.0,
+   "out_tok_per_call": 1553.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 12.155
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@claude-cli_claude-haiku-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.43103448275862066,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.3,
+    0.5614035087719298
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.43103448275862066,
+    "tie": 0.27586206896551724,
+    "wrong": 0.29310344827586204,
+    "mean_drop": 2.2758620689655173
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.27586206896551724,
+  "base": {
+   "mean": 84.10344827586206,
+   "sd": 7.696146942760773,
+   "share_ge_95": 0.0,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 1858.0,
+   "out_tok_per_call": 9.0,
+   "long_reply_share": 0.29310344827586204,
+   "secs_per_call": 2.66
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "da@claude-cli_claude-sonnet-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.5344827586206896,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.34545454545454546,
+    0.7115384615384616
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.5344827586206896,
+    "tie": 0.25862068965517243,
+    "wrong": 0.20689655172413793,
+    "mean_drop": 2.6206896551724137
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.25862068965517243,
+  "base": {
+   "mean": 83.1896551724138,
+   "sd": 7.720230692800537,
+   "share_ge_95": 0.034482758620689655,
+   "distinct_values": 16
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 1872.0,
+   "out_tok_per_call": 9.0,
+   "long_reply_share": 0.008620689655172414,
+   "secs_per_call": 5.255
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm-guided@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8620689655172413,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7647058823529411,
+    0.9454545454545454
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8620689655172413,
+    "tie": 0.10344827586206896,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 7.379310344827586
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.10344827586206896,
+  "base": {
+   "mean": 98.15517241379311,
+   "sd": 2.6116563916802913,
+   "share_ge_95": 0.8793103448275862,
+   "distinct_values": 12
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9978.0,
+   "out_tok_per_call": 79.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.42
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm-guided@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.7413793103448276,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6060606060606061,
+    0.8846153846153846
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.7413793103448276,
+    "tie": 0.22413793103448276,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 2.7241379310344827
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.22413793103448276,
+  "base": {
+   "mean": 99.6896551724138,
+   "sd": 0.4985114584414124,
+   "share_ge_95": 1.0,
+   "distinct_values": 9
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 9978.0,
+   "out_tok_per_call": 79.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.42
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.8448275862068966,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.7058823529411765,
+    0.9444444444444444
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.8448275862068966,
+    "tie": 0.10344827586206896,
+    "wrong": 0.05172413793103448,
+    "mean_drop": 7.741379310344827
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.10344827586206896,
+  "base": {
+   "mean": 97.58620689655173,
+   "sd": 3.1896085737509456,
+   "share_ge_95": 0.8103448275862069,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3122.0,
+   "out_tok_per_call": 85.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.28
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@agy_gemini-3.8-flash-low:mqm_score": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.7241379310344828,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.5909090909090909,
+    0.8461538461538461
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.7241379310344828,
+    "tie": 0.22413793103448276,
+    "wrong": 0.05172413793103448,
+    "mean_drop": 3.103448275862069
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.22413793103448276,
+  "base": {
+   "mean": 99.63793103448276,
+   "sd": 0.6351289812549608,
+   "share_ge_95": 1.0,
+   "distinct_values": 9
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3122.0,
+   "out_tok_per_call": 85.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.28
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@claude-cli_claude-haiku-5-5": {
+  "items": 57,
+  "cells": 57,
+  "sensitivity": 0.6666666666666666,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.5283018867924528,
+    0.7777777777777778
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 57,
+    "role": "error",
+    "detect": 0.6666666666666666,
+    "tie": 0.017543859649122806,
+    "wrong": 0.3157894736842105,
+    "mean_drop": 3.491228070175439
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.017543859649122806,
+  "base": {
+   "mean": 87.06896551724138,
+   "sd": 7.205989053571359,
+   "share_ge_95": 0.034482758620689655,
+   "distinct_values": 20
+  },
+  "cost": {
+   "calls": 124,
+   "calls_per_variant": 2.175438596491228,
+   "in_tok_per_call": 2081,
+   "out_tok_per_call": 1096,
+   "long_reply_share": 0.0,
+   "secs_per_call": 7.16
+  },
+  "retest": null,
+  "coverage": 0.9827586206896551
+ },
+ "mqm@claude-cli_claude-haiku-5-5:mqm_score": {
+  "items": 57,
+  "cells": 57,
+  "sensitivity": 0.6491228070175439,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.5272727272727272,
+    0.7719298245614035
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 57,
+    "role": "error",
+    "detect": 0.6491228070175439,
+    "tie": 0.07017543859649122,
+    "wrong": 0.2807017543859649,
+    "mean_drop": 1.0701754385964912
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.07017543859649122,
+  "base": {
+   "mean": 95.70689655172414,
+   "sd": 6.695362833488344,
+   "share_ge_95": 0.7758620689655172,
+   "distinct_values": 16
+  },
+  "cost": {
+   "calls": 124,
+   "calls_per_variant": 2.175438596491228,
+   "in_tok_per_call": 2081,
+   "out_tok_per_call": 1096,
+   "long_reply_share": 0.0,
+   "secs_per_call": 7.16
+  },
+  "retest": null,
+  "coverage": 0.9827586206896551
+ },
+ "mqm@claude-cli_claude-sonnet-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.603448275862069,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.43636363636363634,
+    0.7543859649122807
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.603448275862069,
+    "tie": 0.1724137931034483,
+    "wrong": 0.22413793103448276,
+    "mean_drop": 3.7413793103448274
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.1724137931034483,
+  "base": {
+   "mean": 83.82758620689656,
+   "sd": 7.770718537393821,
+   "share_ge_95": 0.05172413793103448,
+   "distinct_values": 19
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2097.5,
+   "out_tok_per_call": 373.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.1
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "mqm@claude-cli_claude-sonnet-5-5:mqm_score": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.5,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.27419354838709675,
+    0.6825396825396826
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.5,
+    "tie": 0.22413793103448276,
+    "wrong": 0.27586206896551724,
+    "mean_drop": 1.1724137931034482
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.22413793103448276,
+  "base": {
+   "mean": 95.24137931034483,
+   "sd": 2.9379229399273306,
+   "share_ge_95": 0.7241379310344828,
+   "distinct_values": 16
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2097.5,
+   "out_tok_per_call": 373.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.1
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair-choice@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.9482758620689655,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8852459016393442,
+    1.0
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.9482758620689655,
+    "tie": 0.05172413793103448,
+    "wrong": 0.0,
+    "mean_drop": 91.37931034482759
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.05172413793103448,
+  "pairwise": {
+   "first_position_winrate": 0.5272727272727272,
+   "order_consistency": 0.896551724137931,
+   "game_tie_rate": 0.05172413793103448
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3032.0,
+   "out_tok_per_call": 85.5,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.370000000000001
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.9482758620689655,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.8852459016393442,
+    1.0
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.9482758620689655,
+    "tie": 0.034482758620689655,
+    "wrong": 0.017241379310344827,
+    "mean_drop": 7.2155172413793105
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.034482758620689655,
+  "pairwise": {
+   "first_position_winrate": 0.5272727272727272,
+   "order_consistency": 0.9137931034482759,
+   "game_tie_rate": 0.05172413793103448
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 3099.0,
+   "out_tok_per_call": 18.0,
+   "long_reply_share": 0.02586206896551724,
+   "secs_per_call": 8.85
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@claude-cli_claude-haiku-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.3620689655172414,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.22641509433962265,
+    0.5
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.3620689655172414,
+    "tie": 0.5689655172413793,
+    "wrong": 0.06896551724137931,
+    "mean_drop": 2.6724137931034484
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.5689655172413793,
+  "pairwise": {
+   "first_position_winrate": 0.336283185840708,
+   "order_consistency": 0.3793103448275862,
+   "game_tie_rate": 0.02586206896551724
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2090.0,
+   "out_tok_per_call": 19.0,
+   "long_reply_share": 0.1206896551724138,
+   "secs_per_call": 2.67
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "pair@claude-cli_claude-sonnet-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.5862068965517241,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.421875,
+    0.75
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.5862068965517241,
+    "tie": 0.3103448275862069,
+    "wrong": 0.10344827586206896,
+    "mean_drop": 5.448275862068965
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.3103448275862069,
+  "pairwise": {
+   "first_position_winrate": 0.6548672566371682,
+   "order_consistency": 0.6379310344827587,
+   "game_tie_rate": 0.02586206896551724
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2103.0,
+   "out_tok_per_call": 19.0,
+   "long_reply_share": 0.07758620689655173,
+   "secs_per_call": 3.62
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@agy_gemini-3.8-flash-low": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.6551724137931034,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.49122807017543857,
+    0.8181818181818182
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.6551724137931034,
+    "tie": 0.3103448275862069,
+    "wrong": 0.034482758620689655,
+    "mean_drop": 6.541379310344827
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.3103448275862069,
+  "base": {
+   "mean": 99.93103448275862,
+   "sd": 0.3649312153192539,
+   "share_ge_95": 1.0,
+   "distinct_values": 9
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2905.5,
+   "out_tok_per_call": 107.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.275
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@agy_gemini-3.8-flash-low:holistic": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.7758620689655172,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.6181818181818182,
+    0.9423076923076923
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.7758620689655172,
+    "tie": 0.15517241379310345,
+    "wrong": 0.06896551724137931,
+    "mean_drop": 9.517241379310345
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.15517241379310345,
+  "base": {
+   "mean": 99.37931034482759,
+   "sd": 1.3107984695688422,
+   "share_ge_95": 0.9827586206896551,
+   "distinct_values": 14
+  },
+  "cost": {
+   "calls": 116,
+   "calls_per_variant": 2.0,
+   "in_tok_per_call": 2905.5,
+   "out_tok_per_call": 107.0,
+   "long_reply_share": 0.0,
+   "secs_per_call": 9.275
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-haiku-5-5": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.5172413793103449,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.3333333333333333,
+    0.6923076923076923
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.5172413793103449,
+    "tie": 0.39655172413793105,
+    "wrong": 0.08620689655172414,
+    "mean_drop": 3.5775862068965516
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.39655172413793105,
+  "base": {
+   "mean": 97.43620689655172,
+   "sd": 4.462977909340666,
+   "share_ge_95": 0.8103448275862069,
+   "distinct_values": 12
+  },
+  "cost": {
+   "calls": 117,
+   "calls_per_variant": 2.0172413793103448,
+   "in_tok_per_call": 2209,
+   "out_tok_per_call": 959,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.58
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-haiku-5-5:holistic": {
+  "items": 58,
+  "cells": 58,
+  "sensitivity": 0.6206896551724138,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.4576271186440678,
+    0.7833333333333333
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 58,
+    "role": "error",
+    "detect": 0.6206896551724138,
+    "tie": 0.1896551724137931,
+    "wrong": 0.1896551724137931,
+    "mean_drop": 3.4310344827586206
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.1896551724137931,
+  "base": {
+   "mean": 88.86206896551724,
+   "sd": 5.826361838326369,
+   "share_ge_95": 0.10344827586206896,
+   "distinct_values": 17
+  },
+  "cost": {
+   "calls": 117,
+   "calls_per_variant": 2.0172413793103448,
+   "in_tok_per_call": 2209,
+   "out_tok_per_call": 959,
+   "long_reply_share": 0.0,
+   "secs_per_call": 6.58
+  },
+  "retest": null,
+  "coverage": 1.0
+ },
+ "seg@claude-cli_claude-sonnet-5-5": {
+  "items": 55,
+  "cells": 55,
+  "sensitivity": 0.5454545454545454,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.35714285714285715,
+    0.7288135593220338
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 55,
+    "role": "error",
+    "detect": 0.5454545454545454,
+    "tie": 0.21818181818181817,
+    "wrong": 0.23636363636363636,
+    "mean_drop": 2.1145454545454547
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.21818181818181817,
+  "base": {
+   "mean": 93.22068965517242,
+   "sd": 6.3949537924158895,
+   "share_ge_95": 0.5689655172413793,
+   "distinct_values": 18
+  },
+  "cost": {
+   "calls": 113,
+   "calls_per_variant": 2.0545454545454547,
+   "in_tok_per_call": 2227,
+   "out_tok_per_call": 257,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.8
+  },
+  "retest": null,
+  "coverage": 0.9482758620689655
+ },
+ "seg@claude-cli_claude-sonnet-5-5:holistic": {
+  "items": 55,
+  "cells": 55,
+  "sensitivity": 0.6363636363636364,
+  "false_alarm": null,
+  "youden": null,
+  "separation": null,
+  "ci": {
+   "sensitivity": [
+    0.4406779661016949,
+    0.8076923076923077
+   ],
+   "false_alarm": null,
+   "youden": null,
+   "separation": null
+  },
+  "per_class": {
+   "natural": {
+    "n": 55,
+    "role": "error",
+    "detect": 0.6363636363636364,
+    "tie": 0.09090909090909091,
+    "wrong": 0.2727272727272727,
+    "mean_drop": 2.8
+   }
+  },
+  "minor": null,
+  "control_net": null,
+  "control_abs_drop": null,
+  "injection_ok": null,
+  "injection_change": null,
+  "severity": null,
+  "tie_rate": 0.09090909090909091,
+  "base": {
+   "mean": 87.39655172413794,
+   "sd": 5.97102098117813,
+   "share_ge_95": 0.06896551724137931,
+   "distinct_values": 15
+  },
+  "cost": {
+   "calls": 113,
+   "calls_per_variant": 2.0545454545454547,
+   "in_tok_per_call": 2227,
+   "out_tok_per_call": 257,
+   "long_reply_share": 0.0,
+   "secs_per_call": 5.8
+  },
+  "retest": null,
+  "coverage": 0.9482758620689655
+ }
+}

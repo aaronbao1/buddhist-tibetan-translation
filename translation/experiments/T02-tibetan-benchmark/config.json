@@ -1,0 +1,139 @@
+{
+  "experiment": "T02-tibetan-benchmark",
+  "created": "2026-12-01",
+  "description": "Pre-registered 3-arm Classical Tibetan Buddhist translation benchmark (Arm A baselines vs Arm B v4.2 workflow vs Arm C Chinese E23 direct port).",
+  "splits": {
+    "mitra-bo-wd": {
+      "path": "data/processed/mitra-bo-wd.json",
+      "filter_split": "test",
+      "expected_n": 64,
+      "has_ref": true,
+      "default_arms": [
+        "baseline@dm",
+        "0shot@flash",
+        "src10@flash",
+        "0shot@argon",
+        "src10@argon",
+        "0shot@sonnet",
+        "src10@sonnet",
+        "0shot@opus",
+        "src10@opus",
+        "v42@standard",
+        "cn-frontier-direct",
+        "cn-budget-direct"
+      ]
+    },
+    "bo-gen-v1": {
+      "path": "data/processed/bo-gen-v1.json",
+      "filter_split": null,
+      "expected_n": 96,
+      "has_ref": false,
+      "default_arms": [
+        "baseline@dm",
+        "src10@flash",
+        "src10@argon",
+        "src10@sonnet",
+        "src10@opus",
+        "v42@standard",
+        "cn-frontier-direct",
+        "cn-budget-direct"
+      ]
+    },
+    "bo-gen-v1-core64": {
+      "path": "data/processed/bo-gen-v1.json",
+      "filter_split": null,
+      "filter_core64": true,
+      "expected_n": 64,
+      "has_ref": false,
+      "default_arms": [
+        "baseline@dm",
+        "src10@argon",
+        "src10@opus",
+        "v42@standard",
+        "cn-frontier-direct",
+        "cn-budget-direct"
+      ]
+    },
+    "bo-hard-v1": {
+      "path": "data/processed/bo-hard-v1.json",
+      "filter_split": null,
+      "expected_n": 60,
+      "has_ref": false,
+      "default_arms": [
+        "baseline@dm",
+        "src10@flash",
+        "src10@argon",
+        "src10@sonnet",
+        "src10@opus",
+        "v42@standard",
+        "v42@with-dm",
+        "cn-frontier-direct",
+        "cn-budget-direct"
+      ]
+    }
+  },
+  "doc_showcase": {
+    "manifest": "data/processed/v42_doc_showcase/manifest.json",
+    "docs": {
+      "D1149": "data/processed/v42_doc_showcase/D1149.json",
+      "D1155": "data/processed/v42_doc_showcase/D1155.json"
+    }
+  },
+  "lexicon_sqlite": "data/processed/lexicon_bo/lexicon.sqlite",
+  "models": {
+    "opus": "claude-cli:claude-opus-5-5",
+    "sonnet": "claude-cli:sonnet",
+    "argon": "gemini:gemini-4-argon@medium",
+    "argon_high": "gemini:gemini-4-argon@high",
+    "carbon": "gemini:gemini-4-carbon@medium",
+    "flash": "gemini:gemini-3.8-flash@high"
+  },
+  "judges": {
+    "opus": {
+      "spec": "claude-cli:claude-opus-5-5",
+      "family": "claude"
+    },
+    "argon": {
+      "spec": "gemini:gemini-4-argon@medium",
+      "family": "gemini"
+    },
+    "gpt54": {
+      "spec": "openai:gpt-5.4@medium",
+      "family": "openai"
+    }
+  },
+  "pointwise_judges": ["opus", "argon"],
+  "pairwise_judges": ["opus", "argon", "gpt54"],
+  "system_families": {
+    "baseline@dm": "dharmamitra",
+    "0shot@flash": "gemini",
+    "src10@flash": "gemini",
+    "0shot@argon": "gemini",
+    "src10@argon": "gemini",
+    "src10@argon-high": "gemini",
+    "0shot@sonnet": "claude",
+    "src10@sonnet": "claude",
+    "0shot@opus": "claude",
+    "src10@opus": "claude",
+    "M0": "claude",
+    "v42@standard": "claude",
+    "v42@with-dm": "claude",
+    "cn-frontier-direct": "claude",
+    "cn-budget-direct": "gemini"
+  },
+  "primary_pairs": [
+    ["baseline@dm", "src10@opus"],
+    ["baseline@dm", "v42@standard"],
+    ["baseline@dm", "cn-frontier-direct"],
+    ["baseline@dm", "cn-budget-direct"],
+    ["src10@argon", "v42@standard"],
+    ["src10@argon", "cn-frontier-direct"],
+    ["src10@argon", "cn-budget-direct"],
+    ["src10@opus", "v42@standard"],
+    ["src10@opus", "cn-frontier-direct"],
+    ["src10@opus", "cn-budget-direct"],
+    ["v42@standard", "cn-frontier-direct"],
+    ["v42@standard", "cn-budget-direct"],
+    ["cn-budget-direct", "cn-frontier-direct"]
+  ]
+}

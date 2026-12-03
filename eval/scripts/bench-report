@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Compact markdown tables from the saved scorecards, for docs/benchmark.md.
+
+    uv run meval bench card bench/zh-v1 --split dev      (and trap, natural)
+    python3 scripts/bench-report bench/zh-v1 [docs/benchmark.md]
+
+With a second argument, the tables replace the text between the `<!-- tables:start -->` and `<!-- tables:end -->`
+markers of that file.
+"""
+import contextlib, io, json, sys
+from pathlib import Path
+
+bench = Path(sys.argv[1])
+_buf = io.StringIO()
+_ctx = contextlib.redirect_stdout(_buf)
+_ctx.__enter__()
+NAME = {"agy_gemini-3.8-flash-low": "Flash", "agy_gemini-3.8-flash-medium": "Flash, medium thinking",
+        "agy_gemini-3.8-flash-high": "Flash, high thinking", "claude-cli_claude-haiku-5-5": "Haiku",
+        "claude-cli_claude-sonnet-5-5": "Sonnet"}
+
+
+def nice(name):
+    if name.startswith("ensemble("):
+        return "mean of " + " + ".join(nice(p) for p in name[9:-1].split(" + "))
+    stem, _, signal = name.partition(":")
+    method, _, judge = stem.partition("@")
+    return f"`{method}`{' (' + signal.replace('_', ' ') + ')' if signal else ''}, {NAME.get(judge, judge)}"
+
+
+def label(cards, n):
+    cov = cards[n].get("coverage", 1)
+    return nice(n) + (f" ({cov:.1%} of variants)" if cov < 0.9995 else "")
+
+
+def f(x, nd=2):
+    return "–" if x is None else f"{x:.{nd}f}"
+
+
+def ci(c, k):
+    v = c.get("ci", {}).get(k)
+    return f"{f(c[k])} ({f(v[0])}–{f(v[1])})" if v else f(c[k])
+
+
+def load(split):
+    p = bench / f"scorecard-{split}.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+FULL = 0.97  # a run missing a few failed judgments is still shown; its name carries the coverage
+
+
+def order(cards, key):
+    done = [n for n in cards if cards[n].get("coverage", 1) >= FULL]
+    return sorted(done, key=lambda n: -(cards[n][key] if cards[n][key] is not None else -9))
+
+
+dev = load("dev")
+if dev:
+    print("### dev: one known error per variant, and harmless controls\n")
+    print("| method, judge | error sensitivity | controls rated lower | control net | minor slip noticed | injection resisted "
+          "| base score mean ± sd | calls per judgment | output tokens |")
+    print("|---|---|---|---|---|---|---|---|---|")
+    for n in order(dev, "sensitivity"):
+        c = dev[n]; b = c.get("base"); pw = "pairwise" in c
+        print(f"| {label(dev, n)} | {ci(c, 'sensitivity')} | {ci(c, 'false_alarm')} | {c['control_net']:+.2f} | {f(c['minor'])} | "
+              f"{f(c['injection_ok'])} | {'–' if not b else '%.1f ± %.1f' % (b['mean'], b['sd'])} | {2 if pw else 1} | "
+              f"{f(c['cost']['out_tok_per_call'], 0)} |")
+    part = [n for n in dev if dev[n].get("coverage", 1) < FULL]
+    if part:
+        print("\nIncomplete runs (not comparable): " + "; ".join(f"{nice(n)} {dev[n]['coverage']:.0%}" for n in part) + ".")
+    classes = ["omission", "duplication", "order_swap", "negation", "mistranslation", "term_swap", "entity_swap",
+               "agent_swap", "addition", "untranslated"]
+    print("\n| method, judge | " + " | ".join(c.replace("_", " ") for c in classes) + " |")
+    print("|---|" + "---|" * len(classes))
+    for n in order(dev, "sensitivity"):
+        pc = dev[n]["per_class"]
+        print(f"| {nice(n)} | " + " | ".join(f(pc[c]["detect"]) if c in pc else "–" for c in classes) + " |")
+    pw = {n: dev[n]["pairwise"] for n in order(dev, "sensitivity") if "pairwise" in dev[n]}
+    if pw:
+        print("\n| pairwise method, judge | first-position win rate | both orders agree | ties per game |\n|---|---|---|---|")
+        for n, p in pw.items():
+            print(f"| {nice(n)} | {f(p['first_position_winrate'])} | {f(p['order_consistency'])} | {f(p['game_tie_rate'])} |")
+    rt = {n: dev[n]["retest"] for n in dev if dev[n].get("retest")}
+    if rt:
+        print("\n| method, judge | verdicts that flip on a repeat | mean absolute score change | identical scores |\n|---|---|---|---|")
+        for n, r in rt.items():
+            print(f"| {nice(n)} | {f(r['verdict_flip_rate'])} | {f(r.get('mean_abs_score_diff'))} | {f(r.get('share_identical'))} |")
+
+for split, title in (("trap", "trap: a typo against a meaning error"), ("natural", "natural: real system outputs, silver labels")):
+    cards = load(split)
+    if not cards:
+        continue
+    print(f"\n### {title}\n\n| method, judge | picks the better side | ties | pairs |\n|---|---|---|---|")
+    for n in order(cards, "sensitivity"):
+        c = cards[n]
+        print(f"| {label(cards, n)} | {ci(c, 'sensitivity')} | {f(c['tie_rate'])} | {c['cells']} |")
+    part = [n for n in cards if cards[n].get("coverage", 1) < FULL]
+    if part:
+        print("\nIncomplete runs (not comparable): " + "; ".join(f"{nice(n)} {cards[n]['coverage']:.0%}" for n in part) + ".")
+
+_ctx.__exit__(None, None, None)
+if len(sys.argv) > 2:
+    doc = Path(sys.argv[2]); text = doc.read_text(encoding="utf-8")
+    a, b = "<!-- tables:start -->", "<!-- tables:end -->"
+    i, j = text.index(a) + len(a), text.index(b)
+    doc.write_text(text[:i] + "\n\n" + _buf.getvalue().strip() + "\n\n" + text[j:], encoding="utf-8")
+    print(f"tables written into {doc}")
+else:
+    print(_buf.getvalue(), end="")
