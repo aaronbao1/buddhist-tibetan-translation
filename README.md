@@ -1,6 +1,23 @@
 # Classical Buddhist Tibetan Translation: Pipeline, v4.2 Workflow, Cross-Lingual Transfer & Evaluation
 
-An open-source research repository and production toolkit for **scholarly translation of Classical Tibetan Buddhist texts (Derge Kangyur, Derge Tengyur, and Pedurma apparatus)** into English — combining:
+An open-source research repository and production toolkit for **scholarly translation of Classical Tibetan Buddhist texts (Derge Kangyur, Derge Tengyur, and Pedurma apparatus)** into English.
+
+## Start Here — 6-File Reader's Guide
+
+New to this repository? You only need these six entry points:
+
+| What You Want | File |
+|---|---|
+| **Pretty-printed Agentic Workflow (Word & Markdown)** | [`docs/Agentic-Translation-Workflow.docx`](docs/Agentic-Translation-Workflow.docx) · [`docs/AGENTIC_WORKFLOW.md`](docs/AGENTIC_WORKFLOW.md) |
+| **Full 3-Split Benchmark Results (`T02`)** | [`translation/experiments/T02-tibetan-benchmark/RESULTS.md`](translation/experiments/T02-tibetan-benchmark/RESULTS.md) |
+| **Judge Validation vs. Forgues BDRC & 54 Traps (`T01`)** | [`translation/experiments/T01-eval-validation/RESULTS.md`](translation/experiments/T01-eval-validation/RESULTS.md) |
+| **Full-Document v4.2 Bilingual `.docx` Showcase (`D1149`)** | [`2026-12-01-04.10AM-D1149-showcase-bo-en.docx`](translation/experiments/T02-tibetan-benchmark/runs/v42_doc_showcase/D1149/2026-12-01-04.10AM-D1149-showcase-bo-en.docx) |
+| **Arm C Agentic Pipeline & Prompts** | [`pipeline/src/tibetan_workflow/translate/chinese_direct.py`](pipeline/src/tibetan_workflow/translate/chinese_direct.py) |
+| **Arm B Faithful v4.2 & `.docx` Exporter** | [`pipeline/src/tibetan_workflow/translate/v42_pipeline.py`](pipeline/src/tibetan_workflow/translate/v42_pipeline.py) · [`docx_v42.py`](pipeline/src/tibetan_workflow/export/docx_v42.py) |
+
+---
+
+### What This Repository Combines
 
 1. **Three-Arm Translation Pipeline (`pipeline/`):**
    - **Arm A (Base Chunk-Level Baselines):** Dharmamitra production Tibetan MT (`cat-translate`), plus 0-shot and 10-sentence context (`src10`) baselines for Claude Opus 5.5, Claude Sonnet, Gemini 4 Argon, and Gemini 3.8 Flash.
@@ -12,7 +29,7 @@ An open-source research repository and production toolkit for **scholarly transl
 
 > **Companion Repository:** This repository mirrors the methodology, evaluator stack, and production architecture of `buddhist-chinese-translation` (Classical Chinese CBETA Taishō studies E13–E24) to test whether a frontier Classical Chinese translation system transfers zero-shot to Classical Tibetan against a hand-crafted Tibetan philological workflow (v4.2).
 
-> **Evaluation Caveat:** All benchmark scores below are from automated multi-family evaluators across three independent model families (Claude Opus 5.5, Gemini 4 Argon `@medium`, and OpenAI GPT-5.4 `@medium`) on pre-registered, work-disjoint splits. Blind specialist human evaluation by Tibetan Buddhist-studies scholars is the remaining verification gate prior to formal publication claims.
+> **Evaluation & Corpus Scope Caveats:** (1) All benchmark scores below are from automated multi-family evaluators across three independent model families (Claude Opus 5.5, Gemini 4 Argon `@medium`, and OpenAI GPT-5.4 `@medium`) on pre-registered, work-disjoint splits; blind specialist human evaluation by Tibetan Buddhist-studies scholars is the remaining verification gate prior to formal publication claims. (2) Our two sealed unseen splits (`bo-gen-v1` and `bo-hard-v1`) currently cover Derge Kangyur/Tengyur (+ Pedurma apparatus), which reflects canonical translated-from-Sanskrit style; expanding unseen benchmarks to indigenous Tibetan genres (*gsung 'bum*, *rnam thar*, *chos 'byung*, *mgur*, native treatises) is our next corpus priority.
 
 ---
 
@@ -176,7 +193,7 @@ Classical Tibetan Chunk
 
 ## Tibetan Judge Stack Validation (`T01-eval-validation`)
 
-Before running `T02`, we audited and patched the evaluation harness (`eval/src/mitra_eval/`) for Classical Tibetan and validated every judge over **~15,200+ fresh Tibetan judgments** on the strictly work-disjoint dev/val reserve [`bo-eval-val-v1.json`](data/processed/bo-eval-val-v1.json) (`n=64`, zero overlap with `T02` test splits). Full report: [`translation/experiments/T01-eval-validation/RESULTS.md`](translation/experiments/T01-eval-validation/RESULTS.md).
+Before running `T02`, we audited and patched the evaluation harness (`eval/src/mitra_eval/`) for Classical Tibetan and validated every judge over **~15,200+ fresh Tibetan judgments** on the strictly work-disjoint dev/val reserve `bo-eval-val-v1` ([split manifest](data/manifests/bo-eval-val-v1-splits.json), `n=64`, zero overlap with `T02` test splits). Full report: [`translation/experiments/T01-eval-validation/RESULTS.md`](translation/experiments/T01-eval-validation/RESULTS.md).
 
 ### Six Tibetan Blockers Fixed in `eval/`
 1. **B1 — Tibetan Clause Splitter (`unsaturate.py`):** Added shad (`།`/`༎`) clause segmentation so `atomic-clause-mqm` no longer collapsed whole chunks into 1 clause (`n_eq_1: 50/50 → 0/400`).
@@ -198,17 +215,17 @@ Before running `T02`, we audited and patched the evaluation harness (`eval/src/m
 
 All dataset manifests are registered in [`data/eval-sets.json`](data/eval-sets.json) and verified by [`translation/scripts/verify_datasets.py`](translation/scripts/verify_datasets.py):
 
-| Dataset ID | Path | Split & Size | Role & Anti-Leakage Guarantee |
+| Dataset ID | Tracked Manifest / Build Target | Split & Size | Role & Anti-Leakage Guarantee |
 |---|---|---:|---|
-| **`mitra-bo-wd`** | [`data/processed/mitra-bo-wd.json`](data/processed/mitra-bo-wd.json) | `test=64` (`4×16`), `dev=40`, `val=24`, `pool=225` | Reference-backed work-disjoint MITRA-parallel Tibetan–English split (4 collections × 16 test). |
-| **`bo-eval-val-v1`** | [`data/processed/bo-eval-val-v1.json`](data/processed/bo-eval-val-v1.json) | `64` (`40 dev + 24 val`) | Zero-circularity judge validation pool (`T01`), drawn strictly from `mitra-bo-wd` `dev+val` ONLY. |
-| **`bo-gen-v1`** | [`data/processed/bo-gen-v1.json`](data/processed/bo-gen-v1.json) | `96` (`core64=64`, `8×8`) | Sealed general unseen Derge Kangyur/Tengyur chunks (`not_found` against 84000 & Dharmamitra English catalogs). |
-| **`bo-hard-v1`** | [`data/processed/bo-hard-v1.json`](data/processed/bo-hard-v1.json) | `60` (`6×10` `H1`–`H6`) | High-headroom unseen canonical Derge hard split (archaic, debate, Pedurma apparatus, tantra, verse, root+commentary). |
-| **`v42-doc-showcase`** | [`data/processed/v42_doc_showcase/`](data/processed/v42_doc_showcase/manifest.json) | `D1149` (16 chunks), `D1155` (21 chunks) | Complete short unseen Derge Tengyur works with attached Pedurma `Durchen` apparatus footnotes (`48` / `63` notes). |
-| **`lexicon-bo-sqlite`** | [`data/processed/lexicon_bo/lexicon.sqlite`](data/processed/lexicon_bo/lexicon.sqlite) | `238,367` entries | Offline 12-dictionary Tibetan lexicon + `61,728` Sanskrit equivalents + `49` doctrinal false friends (0 LLM calls). |
+| **`mitra-bo-wd`** | [`mitra-bo-wd-splits.json`](data/manifests/mitra-bo-wd-splits.json) *(builds `data/processed/mitra-bo-wd.json`)* | `test=64` (`4×16`), `dev=40`, `val=24`, `pool=225` | Reference-backed work-disjoint MITRA-parallel Tibetan–English split (4 collections × 16 test). |
+| **`bo-eval-val-v1`** | [`bo-eval-val-v1-splits.json`](data/manifests/bo-eval-val-v1-splits.json) *(builds `data/processed/bo-eval-val-v1.json`)* | `64` (`40 dev + 24 val`) | Zero-circularity judge validation pool (`T01`), drawn strictly from `mitra-bo-wd` `dev+val` ONLY. |
+| **`bo-gen-v1`** | [`bo-gen-v1-splits.json`](data/manifests/bo-gen-v1-splits.json) *(builds `data/processed/bo-gen-v1.json`)* | `96` (`core64=64`, `8×8`) | Sealed general unseen Derge Kangyur/Tengyur chunks (`not_found` against 84000 & Dharmamitra English catalogs). |
+| **`bo-hard-v1`** | [`bo-hard-v1-splits.json`](data/manifests/bo-hard-v1-splits.json) *(builds `data/processed/bo-hard-v1.json`)* | `60` (`6×10` `H1`–`H6`) | High-headroom unseen canonical Derge hard split (archaic, debate, Pedurma apparatus, tantra, verse, root+commentary). |
+| **`v42-doc-showcase`** | [`data/eval-sets.json`](data/eval-sets.json) *(builds `data/processed/v42_doc_showcase/`)* | `D1149` (16 chunks), `D1155` (21 chunks) | Complete short unseen Derge Tengyur works with attached Pedurma `Durchen` apparatus footnotes (`48` / `63` notes). |
+| **`lexicon-bo-sqlite`** | [`build_lexicon_sqlite.py`](translation/scripts/build_lexicon_sqlite.py) *(builds `data/processed/lexicon_bo/lexicon.sqlite`)* | `238,367` entries | Offline 12-dictionary Tibetan lexicon + `61,728` Sanskrit equivalents + `49` doctrinal false friends (0 LLM calls). |
 
 - **Zero leakage:** `0` work/cluster overlap and `0` Tibetan 6-gram overlap across `bo-eval-val-v1`, `mitra-bo-wd` test, `bo-gen-v1`, `bo-hard-v1`, and `v42-doc-showcase`.
-- **Reproducible raw inputs:** `122` fetched corpus/catalog/lexicon files verified by SHA-256 in [`scripts/CHECKSUMS`](scripts/CHECKSUMS).
+- **Reproducible raw inputs:** Raw and processed corpora (`data/raw/`, `data/processed/`) are excluded from git; `122` fetched corpus/catalog/lexicon files are verified by SHA-256 in [`scripts/CHECKSUMS`](scripts/CHECKSUMS) and rebuilt via the `scripts/fetch_*.sh` + `translation/scripts/` commands below.
 
 ---
 
@@ -216,7 +233,10 @@ All dataset manifests are registered in [`data/eval-sets.json`](data/eval-sets.j
 
 ```
 .
-├── eval/                                # Bilingual (zh + bo) mitra_eval & bdrc_eval package (4 anti-saturation judges, 3-family arena)
+├── docs/
+│   ├── Agentic-Translation-Workflow.docx  # Pretty-printed Word spec (modeled on Kurt's v4.2 instructions)
+│   └── AGENTIC_WORKFLOW.md                # GitHub-readable Markdown version of the workflow spec
+├── eval/                                  # Bilingual (zh + bo) mitra_eval & bdrc_eval package (4 anti-saturation judges, 3-family arena)
 ├── pipeline/                            # tibetan_workflow Python package (Python 3.12+)
 │   ├── pyproject.toml
 │   └── src/tibetan_workflow/
